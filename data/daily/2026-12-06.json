@@ -1,0 +1,698 @@
+{
+ "run_at": "2026-12-06T14:17:52.597238+00:00",
+ "date": "2026-12-06",
+ "runs": [
+  "2026-12-06T141752Z"
+ ],
+ "source_counts_after_filters": {
+  "jsearch": 25,
+  "remoteok": 3,
+  "weworkremotely": 41,
+  "adzuna": 0,
+  "builtin": 2
+ },
+ "new_count": 30,
+ "diagnostics": {
+  "jsearch: product manager in Toronto, ON (ca)": {
+   "returned": 17,
+   "kept": 9,
+   "error": null,
+   "rejected_by": {
+    "title": 8
+   },
+   "rejected_samples": [
+    "[title] Product Owner with Insurance | Capgemini | Toronto, ON, Canada | None",
+    "[title] Senior PM, AI-Driven Client Intake | Clio | Toronto, ON, Canada | None",
+    "[title] production operations manager | Steam Sauna Inc   This link will open in a new window | Ontario, Canada | None",
+    "[title] Senior Manager, Decisioning at Scotiabank | Scotiabank | Toronto, ON, Canada | None",
+    "[title] Directeur(trice) de production / Production Manager - Qu\u00e9bec | Sphere Media | Toronto, ON, Canada | None",
+    "[title] Director, Digital Product \u2013 Wealth Management Online | Royal Bank of Canada | Toronto, ON, Canada | None",
+    "[title] Product Marketing Manager, Cataract | Markham, Ontario, Canada | Johnson and Johnson | Markham, ON  (+1 other) | None",
+    "[title] Market Manager | JobsMedia.io | Toronto, ON, Canada | None"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "product manager in Toronto, ON",
+     "cursor": "EvcGCrcGQUREYldlYW50alAxZkdRa0Y0aEt3SW5QWnZXNWNyazk0S1ItTndzXzdzSkdIMmNaM0hRWVplX3gxNWVkbFNscHlLTTNXaDVkOEUzTUl4UmtONmVuRjQxV1BHdzdlX2FxZzU1eGt0bGtQV1piQVEyS3FrS2dVX3pybkstRnR2MTlDOXlJcFktb1FkMG4zUzRBdk8tOUxRZF9TS2ZPQTZRcFdwZmJOTkRLZzB5M1ZLejNqa1VTZ0N6THRsNkxIclI0azhuendMaGUzd2VNdVhqSmRKNDUzQ25HblBHR3RpdS1QM2V6VVdwTUVYMFVJYXZjcWc3eDJoZVdWY1p0dE1BejBrODlrU2dPRE00RFFud0c3TFNlRmthQ2Q1VnF3TXFMWEwzRzBqTUtQV1kxQkNjVTdVR3VvbGkxSHVIR01vdUVVazQwSEgxVnUxcmd5X1I0emdhYnB3RkNrLUxPX0V2SVBlNWZ5NG55ZUFWUFVXODNTX08xUVdIYTExMWZYRG8tWV9BUlFkOGI4X0JBbDMtb0ZlRENZS3ppTXg4bVdRZFVMdlNtRncybV9lNndpLUoxSnR2OTI2bjVSVzN5eDU4b1RqRFg1ZmhadTBTcmJrM2lQcnhBbURHNWZpWC1WNHdSSHZuUnNTczI0djVwbmFXdHdDQTQxdUw2RXIzUVRzQTdpNEtPMUpNTFpyRU1IVFlrS2dDN25XeGh3WDF0WVJzQWlreVdUM29PZlBGckx1bGUwbTZYekxjN0xRUm5mRU12TDJiZ1dMTERYMVJtOUxZcGNidEtpMmVqLThMYURWTHNsZ2pWTWc0ZHNRdlk4LS1vWE80dVpFQjFEUGNhTllZYnd3NmdqdVVnZnYwdVpNSmc1U2RabXFVWVlmWVhEelJDMnpJZVFZT2dWbHVMVE13aXBfQkFVNlVMb1B5a1R0SVZ2cV9NRm9iNEh4SUxXTlgzVWxvd240d0lPbU9LVGhHRzJocDFQOE43Qkp3YXhfR0ZUU1lfSlFkTmw1LWJhNVdhcXBlbERrT05Sb2twQWtoNkdJOXBnc25vTURSejkxb0k0cndPcVVvbDlxLVg2eXFrTldBeXU4ZxIXa0c0VmE4VHpNSW13NU5vUDlzTzhnUTQaIkFITjBFN0hNS0VUQ2YwZ2VpSDE4QmNrWmdYYUtwcUZSX1E",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "ca",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10,
+    7
+   ]
+  },
+  "jsearch: remote product manager Canada (ca)": {
+   "returned": 10,
+   "kept": 7,
+   "error": null,
+   "rejected_by": {
+    "location": 2,
+    "title": 1
+   },
+   "rejected_samples": [
+    "[location] Senior Product Manager, Platform - Magnet One | Magnet Forensics | Canada | None",
+    "[location] Product Manager - Geomembrane and Specialty market | Intertape Polymer Group (IPG) | Canada   (+5 others) | None",
+    "[title] Software Capability Manager at OSI Maritime: 100% Remote (Burnaby, BC, Canada) | OSI Maritime | (Remote) | None"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "remote product manager Canada",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "ca",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10
+   ]
+  },
+  "jsearch: senior product manager (us, remote)": {
+   "returned": 10,
+   "kept": 9,
+   "error": null,
+   "rejected_by": {
+    "title": 1
+   },
+   "rejected_samples": [
+    "[title] Sr Product Marketing Manager / Sr Member Engagement Manager | Cariloop | Anywhere | None"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "senior product manager",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "work_from_home": true,
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "us",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10
+   ]
+  },
+  "remoteok": {
+   "returned": 99,
+   "kept": 3,
+   "error": null,
+   "rejected_by": {
+    "title": 96
+   },
+   "rejected_samples": [
+    "[title] Technical Project Manager (Agile Delivery) | Urrly | US Only (Remote) | 2026-12-05T14:00:05+00:00",
+    "[title] Forward Deployed Engineer (Brisbane) | Assignar | Oceania (Remote) | 2026-12-05T13:40:04+00:00",
+    "[title] SaaS Onboarding Coordinator, North America | Machinio | US Only (Remote) | 2026-12-05T13:20:04+00:00",
+    "[title] LATAM - Jr Solutions Developer | Ruvixx | Latin America (Remote) | 2026-12-05T13:00:04+00:00",
+    "[title] Amazon PPC & Brand Manager | GNO Partners | Asia (Remote) | 2026-12-05T12:40:07+00:00",
+    "[title] Senior Back-End Java Engineer (CX domain) | Miratech | Canada Only (Remote) | 2026-12-05T12:20:04+00:00",
+    "[title] Site Reliability Engineer (AWS & GCP) | Miratech | Canada Only (Remote) | 2026-12-05T12:00:04+00:00",
+    "[title] Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations) | Nagarro | Canada Only (Remote) | 2026-12-05T11:20:04+00:00"
+   ]
+  },
+  "weworkremotely": {
+   "returned": 192,
+   "kept": 41,
+   "error": null,
+   "rejected_by": {
+    "title": 111,
+    "too old": 40
+   },
+   "rejected_samples": [
+    "[title] Staff Product Designer, Graphics & Motion | HighLevel | UK Only (Remote) | 2026-12-06T06:59:12+00:00",
+    "[title] Product Marketing Operations Manager | Germany | Remote | Grafana Labs | Anywhere in the World (Remote) | 2026-12-06T06:04:29+00:00",
+    "[title] Principal Technical Marketing Engineer | US | Remote | Grafana Labs | Anywhere in the World (Remote) | 2026-12-06T06:04:28+00:00",
+    "[title] Senior Product & Regulatory Counsel - Investment Products | Mercury | Anywhere in the World (Remote) | 2026-12-06T06:02:05+00:00",
+    "[title] Senior Product Partnerships Manager | Mercury | Anywhere in the World (Remote) | 2026-12-06T06:02:01+00:00",
+    "[title] Principal, Product Learning & Development | Twilio | Anywhere in the World (Remote) | 2026-12-06T06:01:45+00:00",
+    "[title] Principal Product Specialist-Web Security / SSE / Zero Trust | Zscaler | Anywhere in the World (Remote) | 2026-12-05T18:35:12+00:00",
+    "[title] Principal Product Specialist - AI Security | Zscaler | Anywhere in the World (Remote) | 2026-12-05T18:35:03+00:00"
+   ]
+  },
+  "builtin search 1": {
+   "returned": 0,
+   "kept": 0,
+   "error": null,
+   "rejected_by": {},
+   "rejected_samples": [],
+   "http_status": 200,
+   "links_found": 3
+  },
+  "builtin job pages": {
+   "returned": 3,
+   "kept": 2,
+   "error": null,
+   "rejected_by": {
+    "title": 1
+   },
+   "rejected_samples": [
+    "[title] Head of Consumer Product Development & Partnerships"
+   ]
+  }
+ },
+ "jobs": [
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-payment-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Product Manager II, Payment Experiences",
+   "company": "Coinbase",
+   "location": "Anywhere in the World (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-payment-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-06T06:04:53+00:00",
+   "salary": "",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Team/ Role Paragraph: As the Product Manager on our developer team, you will own the end-to-end vision, strategy, and execution of Coinbase\u2019s next-generation payment experiences. Our mission is to bridge traditional commerce with Web3, enabling seamless checkout and funding experiences whether users pay via fiat (cards, Apple Pay, Google Pay) or crypto (self-custodial wallets, Coinbase retail accounts, and stablecoins). You will drive the product roadmap for core offerings including our Payment Acceptance API, OAuth deep-linking integrations, and headless Onramp APIs. In this role, you will lead high-impact technical initiatives while collaborating closely with engineering, partner platforms, and payment service providers worldwide. You will play a pivotal role in expanding global merchant adoption and setting the benchmark for stablecoin and digital asset payments. What you\u2019ll do: Serve as End-to-End Product DRI: Drive the full product lifecycle for the Pay suite, overseeing both the merchant portal and checkout user experience (authorization, capture, settlement, refunds, and subscriptions). Scale Core Payment Products: Expand and optimize the headless Onramp API, Coinbase OAuth retail funding flows, and merchant payment acceptance infrastructure to power frictionless fiat-to-crypto and stablecoin payments. Manage Strategic & BD Partnerships: Collaborate with cross-chain infrastructure providers (e.g., Across, Relay) to enable seamless multi-asset routing (such as USDT to USDC) and drive integrations with major commerce and PSP platforms (e.g., PPRO, Checkout.com). Bridge Fiat & Crypto Payment Rails: Architect unified checkout experiences that connect traditional payment rails (Apple Pay, Google Pay, debit/credit cards, bank transfers) with decentralized ecosystems, DeFi applications, and self-custodial wallets. Required Skills and Experience: Proven Experience in Global Payments: 6+ years of technical product management experience with a deep understanding of payment service providers (PSPs), acquiring, authorization/settlement mechanics, and merchant acquiring ecosystems. Global Regulatory & Licensing Acumen: Solid familiarity with cross-border payment regulations, fintech compliance, and international licensing frameworks across major regions such as the US, EU, and LatAm. API & Developer Product Expertise: Demonstrated success designing, launching, and scaling developer-facing products, headless APIs, SDKs, and deep-link/OAuth integration frameworks. Cross-Chain & Web3 Knowledge: Working understanding of crypto transactions, stablecoins, self-custodial wallets, and cross-chain bridge/liquidity protocols. Executive Cross-Functional Leadership: Track record operating at an IC5 / Staff PM level, independently driving cross-functional roadmaps with engineering, business development, compliance, and tier-1 enterprise partners. Position ID: P78984 Pay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)). Annual base salary range (excluding equity and bonus): $148,835 \u2014 $171,500 USD Application Limit: Candidates may submit a maximum of 3 applications within a 6-month "
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-growth-notifications?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Product Manager II, Growth - Notifications",
+   "company": "Coinbase",
+   "location": "Anywhere in the World (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-growth-notifications?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-06T06:04:40+00:00",
+   "salary": "",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. As a Product Manager II on the Growth team within the Consumer & Business group, you'll own the end-to-end notifications platform spanning push, in-app, and email channels. This team drives user engagement and retention by delivering the right message to the right user at the right time. You'll define the strategy for how Coinbase communicates with millions of customers, leveraging ML-powered relevance to increase activation, re-engagement, and lifetime value. What you'll do: Own the product roadmap for Coinbase's notifications platform across push, in-app, and email channels, balancing infrastructure investment with growth experimentation. Drive measurable improvements in user engagement, activation, and retention through personalized, ML-powered notification strategies. Partner with Engineering, Data Science, and Marketing to build relevance models that improve targeting precision and reduce notification fatigue. Lead experimentation programs (A/B and multivariate testing) to validate notification timing, content, and channel selection at scale. Shape the long-term platform architecture to support new channels, audience segmentation, and real-time personalization capabilities. Required Skills and Experience: 5+ years of product management experience with at least 2 years focused on growth, engagement, or lifecycle products at scale (1M+ users). Proven track record shipping ML-powered personalization or relevance features, with demonstrated ability to partner with data science teams on model development and evaluation. Deep expertise in experimentation methodology, including designing A/B tests, defining success metrics, and interpreting results to inform roadmap decisions. Experience owning a multi-channel messaging or notifications platform (push, in-app, email), including deliverability, opt-in optimization, and frequency management. Fluency in SQL and data analysis tools, with a demonstrated habit of self-serving insights to drive product decisions without waiting for analyst support. Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. Pay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)). Annual base salary range (excluding equity and bonus): $180,370 \u2014 $212,200 USD Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period. Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. US Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation. Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen r"
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-director-of-product-management-platforms?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Director of Product Management, Platforms",
+   "company": "GitLab",
+   "location": "Anywhere in the World (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-director-of-product-management-platforms?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-06T06:03:27+00:00",
+   "salary": "",
+   "description": "Headquarters: Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An Overview of This Role As Director of Product, SaaS Platforms, you'll own the product direction and business outcomes for GitLab's software as a service (SaaS) environments: GitLab.com, our multi-tenant platform, and GitLab Dedicated, our single-tenant offering. You'll connect reliability, scalability, and operability with the commercial decisions that make these platforms sustainable businesses. Your scope spans both platforms, not a single feature roadmap. On GitLab.com, you'll guide growth through better customer isolation and additional cells, alongside rate limits, usage limits, and monetization. On GitLab Dedicated, you'll help scale it to hundreds of customers through automation, customer self-service, and closer alignment with GitLab's latest releases. You'll balance customer needs with operating costs and gross margin. This director-level role starts as an individual contributor. It's remote and open to candidates based in the United States or Canada, with no specific time zone preference. What You'll Do Set the product strategy and roadmap across GitLab.com and GitLab Dedicated, connecting platform capabilities to customer and business outcomes. Drive improvements in platform reliability, scalability, and operability, including better separation between customers and expansion of GitLab.com's cell-based architecture. Define GitLab.com's rate limits, usage limits, and related monetization approach. Scale GitLab Dedicated through maintenance-window automation and other operational improvements, while controlling costs and improving gross margin. Expand customer self-service through Switchboard, giving customers tools to monitor, observe, and operate their Dedicated tenants. Guide capabilities such as customer-initiated disaster recovery and geographic redundancy, and enable earlier access to beta features on GitLab Dedicated. Reduce the delay between GitLab releases and their availability on Dedicated. Own the business side of the portfolio as well as the technical product direction, developing profit and loss (P&L) ownership for both platforms and helping establish GitLab.com as a P&L business. What You'll Bring Experience leading a product portfolio at director level or with comparable scope, setting direction across multiple related products rather than a single roadmap. Technical product experience with cloud platforms, infrastructure, or SaaS environments, including the tradeoffs involved in reliability, scalability, and operations. The ability to connect product decisions to commercial outcomes, including monetization, operating costs, and gros"
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-director-of-product-management-agentic-software-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Director of Product Management, Agentic Software Delivery",
+   "company": "GitLab",
+   "location": "Anywhere in the World (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-director-of-product-management-agentic-software-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-06T06:03:17+00:00",
+   "salary": "",
+   "description": "Headquarters: Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As Director, Product Management: Agentic Software Delivery, you'll own one of GitLab's most strategic sections, spanning Continuous Integration, Artifact Management, Continuous Deployment, and Observability. You'll lead senior and principal product managers and be accountable for adoption, retention, and revenue across build, package, deploy, and monitor. Today, these are separate stages with a human making the call at each handoff. As agents take on more coding, pipeline, and deployment work, you'll set the three-year vision for how much of that judgment the system can make safely and how quickly a production signal can turn into a fix without waiting for a human to notice it first. You'll define how customers move from today's manual checkpoints toward agent-driven software delivery at a pace that fits their risk tolerance. In your first year, you'll bring four connected roadmaps into one coherent strategy, establish how investment is allocated and reallocated, deepen partnerships with Engineering and go-to-market leaders, and give customers a credible path for managing software delivery at scale. What you\u2019ll do Own the strategy, three-year vision, and business outcomes for GitLab's Agentic Software Delivery section, with a clear point of view on how artificial intelligence is changing software delivery. Lead and develop senior and principal product managers across Continuous Integration, Artifact Management, Continuous Deployment, and Observability, helping them grow as independent decision-makers. Establish the frameworks, standards, and operating rhythm that support consistent, high-quality product decisions without unnecessary escalation. Own section-level key performance indicators and adoption funnels, using the results to reallocate investment or stop work that isn't paying off. Evaluate major strategic bets, partnerships, and build, buy, or partner decisions, and develop the business cases that support them. Partner with Engineering leadership on platform investment, architectural direction, and trade-offs across the section, while connecting build, package, deploy, and monitor into one coherent customer experience. Drive pricing, packaging, go-to-market strategy, migration, and adoption with Product Marketing, Sales, Pricing, Customer Success, and Solutions Engineering across free, commercial, and enterprise offerings. Represent the section with GitLab's senior leadership, key enterprise customers, partners, and industry audiences, while modeling AI-native product management across discovery, synthesis, prototyping, roadmap "
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Senior Product Manager",
+   "company": "Maven Clinic",
+   "location": "Anywhere in the World (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-06T06:02:17+00:00",
+   "salary": "",
+   "description": "Headquarters: San Francisco, CA; Remote, US Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife \u2014 improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com An award-winning culture working towards an important mission \u2013 Maven Clinic is a recipient of over 30 workplace and innovation awards, including: TIME 100 Most Influential Companies (2023, 2026) Fortune Change the World (2024) CNBC Disruptor 50 List (2022, 2023, 2024) Fortune Best Workplaces for Millennials (2024) Fortune Best Workplaces in Health Care (2024) Fast Company Most Innovative Companies (2020, 2023) Fortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024) About the Role: Maven's consumer business gives women navigating changes in weight, hormones, and metabolism an ongoing health partner: one connected care team, a clear next step, reliable prescriptions, insurance-covered visits where eligible, and support that continues between appointments. The vision is set, and the team is moving fast to deliver it. We're looking for a Senior Product Manager with extreme ownership and deep healthcare experience to help our consumer team build and ship quickly. You'll own work end to end across the member journey and the care delivery behind it, from in-network visits and prescriptions to follow-up between appointments, working directly with consumer leadership to turn their vision into scoped, sequenced, shipped work. The role leans heavily toward execution to start, with room to grow into a deeper strategy role over time. You'll report to a Group Product Manager, be embedded in the consumer team, and stay closely connected to Maven's Care Delivery team, working with design, engineering, clinical, operations, and lifecycle partners. What You\u2019ll Do: Own key parts of the consumer member experience end to end, from problem definition through launch and iteration, across areas like the visit experience, prescriptions and refills, and follow-up between appointments. Turn leadership's vision and priorities into scoped, sequenced plans, then ship them quickly and adjust as priorities shift. Make clear product calls and communicate them confidently to senior stakeholders, including the CEO and executive leadership team. Lead with data. Know when a problem calls for test-and-learn and when it calls for conviction-led execution, and spot 0-to-1 opportunities the team should pursue. Tie your work to measurable outcomes: patient experience, follow-through between visits, repeat usage, and retention. Instrument what you ship and help define the team's OKRs with leadership. Work across the care delivery systems behind the member experience, such as provider-to-member messaging, care plans and check-ins, and scheduling, so what members see and what providers do stay connected. Engage credibly beyond your core area, including the conversion funnel, onboarding, lifecycle messaging, and membership and pricing, and pick up whatever k"
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/anthropic-product-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Product Manager, Public Sector",
+   "company": "Anthropic",
+   "location": "Anywhere in the World (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-product-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-05T18:33:54+00:00",
+   "salary": "",
+   "description": "Headquarters: Remote-Friendly (Travel-Required) | Washington, DC About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Governments do some of the most consequential work there is: deciding benefits claims, getting veterans to care, investigating financial misconduct, running unemployment insurance, and producing the analysis that world leaders act on. Anthropic's public sector team exists to put Claude in the production path of that work. In the US and some allied governments, Claude is already in daily use across major agencies and US states. The next steps need a particular kind of product manager: someone who can walk into an institution they have never worked with, sit with the people doing the work and find, alongside them, the workflow that matters. The best government products we know of started as an idea that came out of the room rather than a requirements document. The scope is large: a product portfolio here is a set of governments rather than a feature area. A year in, success looks like agencies delivering services more effectively because public servants are doing core parts of their job with Claude in the loop, and at least one thing that you learn from them shipping to every Anthropic enterprise. That is a lot of surface; you will have to choose where to go deep, and we will back the choice. We are hiring across civilian, state and local, govtech, and national security portfolios and will match you to one on background and interest. Some portfolios require eligibility for a US security clearance, though most do not. You would be among the first product managers on the team, working with a dedicated engineering and research team and with the policy, go-to-market, customer success, and applied AI leads who already spend their days inside these agencies. In this role, you will: Alongside GTM, run discovery inside government institutions to find where Claude belongs in the production path of their work, then shape the product around what you find Own product decisions for our government models and product offerings and the agency workflows built on top of them Spot the government needs worth generalizing and carry them into Anthropic's broader roadmap. Many of Anthropic\u2019s commercial features started as public-sector customer problems Help Anthropic navigate government compliance regimes Partner with our cloud and integration partners You may be a good fit if you: Have shipped successful products end-to-end. We weigh product judgment above any domain credential Can point to something you built that was your idea: it came from watching people work rather than from a requirements document Get things done through teams that don't report to you. In addition to the dedicated team, this role runs through a variety of partner teams inside Anthropic and many offices inside each agency. Move on your own clock. You have shipped in an organization with a fast cadence, or you set the pace in an environment that didn't Have built domain intuition fast in large enterprises that do not resemble each other Are a US person. We have agreements with the US Government that mandate this for these roles. Strong candidates may also have: Roughly 7+ years building and shipping products, or equivalent scope Real intuition for how government operates, earned either from the inside or at a digital services organization or by building products public servants actually use Taken a public-sector or field requirement into a commercial product that succeeded Fluency with AI products: evaluations, model behavior as part of the product surface Shipped inside a FedRAMP, classified, or comparable compliance boundary Negotiated with or steered large partners "
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-fraud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Senior Product Manager - Fraud",
+   "company": "Mercury",
+   "location": "Anywhere in the World (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-fraud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-05T18:33:54+00:00",
+   "salary": "",
+   "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Holds. Limits. Locks. Closures. The judicious use of these tools is designed to protect good customers. But if wielded maladroitly, good customers get entangled in unnecessary friction, burden our operations teams, and may become detractors and churn. At Mercury, we believe banking* should be empowering and seamless, not difficult, confusing, or stressful. As a Product Manager for Fraud, you\u2019ll build products that enable Mercury to master these tools and deftly balance customer experience with fraud prevention. You'll develop a deep understanding of our customers, their accounts, and our money movement products to build systems that protect our customers and Mercury from fraud. You\u2019ll work cross-functionally to build products for both end users and internal risk teams that enable Mercury to provide a seamless and safe banking* experience. We are looking for someone who can lead us in redefining how risk friction is used, measured, and optimized to unlock the seamless, magical banking* experience we believe is possible. *Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC. What You'll Do: Shape the strategy and roadmap for fraud prevention across your area, from account integrity or money movement to the decisions, controls, and experiences that protect customers Design and execute on the strategic vision to mitigate fraud and improve risk experience at Mercury - including holds, limit structures, step-up verification, and related friction points Craft user journeys that apply appropriate friction based on risk signals while minimizing disruption to good users Build operational and platform tooling to enable our risk and support teams to efficiently manage case volume, exceptions and high-touch cases Partner with data science to develop, deploy, and continuously improve ML models Establish and track metrics that measure both risk effectiveness, operational, and customer experience impact Support the development of Mercury's risk capabilities to scale across our expanding product suite What You Bring: 7+ years of relevant product management experience, including experience within fraud or risk in banking or fintech environments Deep customer empathy and understanding of how risk friction impacts user experience, growth and retention Experience working with complex automated decisioning systems, rules, ML models, real-time data pipelines Proficiency with analytics. An ability to understand performance or rules and ML models, trade-offs with precision/recall and translate understanding into actionable insights and priorities for your teams Strong track record of cross-functional leadership, particularly in navigating tradeoffs between risk, compliance, and customer experience priorities Exceptional communication skills that allow you to translate complex risk concepts into actionable product strategies Comfort with ambiguity and ability to make balanced decisions with imperfect information Mercury values diversity & belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance or an accommodation, please let your recruiter know once you are contacted about a role. #LI-AT3 Total Rewards The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits. Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated r"
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Forward Deployed Product Manager, Manufacturing",
+   "company": "Glean",
+   "location": "Anywhere in the World (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-05T18:33:38+00:00",
+   "salary": "",
+   "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry\u2019s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every employee. This foundation powers Glean\u2019s agentic capabilities - AI agents that automate real work across teams by accessing the industry\u2019s broadest range of data: enterprise and world, structured and unstructured, historical and real-time. The result: measurable business impact through faster onboarding, hours of productivity gained each week, and smarter, safer decisions at every level. Recognized by Fast Company as one of the World\u2019s Most Innovative Companies (Top 10, 2025), by CNBC\u2019s Disruptor 50, Bloomberg\u2019s AI Startups to Watch (2026), Forbes AI 50, and Gartner\u2019s Tech Innovators in Agentic AI, Glean continues to accelerate its global impact. With customers across 50+ industries and 1,000+ employees in more than 25 countries, we\u2019re helping the world\u2019s largest organizations make every employee AI-fluent, and turning the superintelligent enterprise from concept into reality. If you\u2019re excited to shape how the world works, you\u2019ll help build systems used daily across Microsoft Teams, Zoom, ServiceNow, Zendesk, GitHub, and many more. You'll be deeply embedded where people get things done. You'll ship agentic capabilities on an open, extensible stack, with the craft and care required for enterprise trust, as we bring Work AI to every employee, in every company. About the Role: You'll join as a founding member of Glean's forward deployed team, and operate with the autonomy and accountability of a founder. From automotive to semiconductors to chemicals, your job is to discover and build the AI products that change how the world's leading manufacturers design, build, sell, and service their products. You'll work with leaders across engineering, operations, quality, and supply chain to figure out where enterprise AI can transform how their work gets done, ship it into production, and drive ROI. Glean is a fully horizontal AI platform - and that scope is what makes this role unique. You won't be configuring existing products or optimizing within defined constraints. You'll identify the biggest unsolved business problems at our most strategic customers, and you will build entirely new products to solve them. You'll spot the patterns across these manufacturers, turn them into industry products, connectors, and playbooks for every manufacturing customer we serve, and shape how Glean builds for the industry. The best of what you build ships to every Glean customer in the world. You get founder-level ownership with Glean's resources, relationships, and scale behind you. You will: Discover and build Glean's next product surfaces for Manufacturing: Your primary job is 0-to-1 product creation. You'll find problems no product solves, and scope and build agentic products to address them - anything from accelerating product design and engineering to streamlining plant operations and field service. You will ship them with forward deployed engineers to move from ambiguous customer problem to product in production. Lead deep opportunity discovery: Before you design anything, you go deep on the business. Where do engineering hours disappear? Which quality issues reach customers before anyone connects the dots? Where is the biggest concent"
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-life-sciences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Forward Deployed Product Manager, Life Sciences",
+   "company": "Glean",
+   "location": "Anywhere in the World (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-life-sciences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-05T18:33:38+00:00",
+   "salary": "",
+   "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry\u2019s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every employee. This foundation powers Glean\u2019s agentic capabilities - AI agents that automate real work across teams by accessing the industry\u2019s broadest range of data: enterprise and world, structured and unstructured, historical and real-time. The result: measurable business impact through faster onboarding, hours of productivity gained each week, and smarter, safer decisions at every level. Recognized by Fast Company as one of the World\u2019s Most Innovative Companies (Top 10, 2025), by CNBC\u2019s Disruptor 50, Bloomberg\u2019s AI Startups to Watch (2026), Forbes AI 50, and Gartner\u2019s Tech Innovators in Agentic AI, Glean continues to accelerate its global impact. With customers across 50+ industries and 1,000+ employees in more than 25 countries, we\u2019re helping the world\u2019s largest organizations make every employee AI-fluent, and turning the superintelligent enterprise from concept into reality. If you\u2019re excited to shape how the world works, you\u2019ll help build systems used daily across Microsoft Teams, Zoom, ServiceNow, Zendesk, GitHub, and many more. You'll be deeply embedded where people get things done. You'll ship agentic capabilities on an open, extensible stack, with the craft and care required for enterprise trust, as we bring Work AI to every employee, in every company. About the Role: You'll join as a founding member of Glean's forward deployed team and operate with the autonomy and accountability of a founder. Your job is to discover and build the next generation of Glean products for the Life Sciences industry, accelerating how therapies and devices are developed, approved, and commercialized, working directly with the executive leaders of the world's leading life sciences organizations and with Glean's own executive team. Glean is a fully horizontal AI platform\u2014and that scope is what makes this role unique. You won't be configuring existing products or optimizing within defined constraints. You'll identify the biggest unsolved business problems at our most strategic customers, build entirely new products to solve them, turn repeatable patterns into industry-specific products, connectors, and playbooks for every Life Sciences customer we serve and beyond, and in doing so shape what Glean becomes. The best of what you build ships to every Glean customer in the world. You get founder-level ownership with Glean's resources, relationships, and scale behind you. You will: Build 0-to-1 Life Sciences products: Embed as part of a forward-deployed team to prototype and deploy production-ready AI products. Today, you might be working to optimize site selection for clinical trials; tomorrow, you're building an agentic \u201cwar room\u201d to de-risk new drug launches. Lead operational discovery: Go deep on how the business actually runs\u2014diagnosing where timelines stall, context breaks down, or value leaks, and validating ROI-backed bets directly with executive sponsors. Own specs, UX, and evals: Turn ambiguous business problems into crisp specs, human-in-the-loop workflows, and ground-truth evaluation criteria\u2014balancing accuracy and speed while meeting applicable GxP requirements so life sciences teams can trust the results. Drive executive alig"
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-fp-a?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Product Manager II, FP&A",
+   "company": "Coinbase",
+   "location": "Anywhere in the World (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-fp-a?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-05T18:32:53+00:00",
+   "salary": "",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. The Enterprise Applications and Architecture (EAA) team builds the internal platforms, systems, and workflows that help Coinbase operate effectively at scale. Within that space, this Product Manager role will focus on FP&A and adjacent finance workflows, with ownership across planning, forecasting, reporting, workflow automation, and the systems experience that finance teams rely on day to day. This is a high-ownership L5 PM role for a leader who can bring structure to a broad problem space and partner effectively across Finance, Engineering, Business Systems, Data, and Functional Architecture. The scope spans core planning workflows like budgeting, forecasting, headcount management, and close-adjacent processes, along with reporting, variance analysis, executive visibility, and platform-level improvements that make FP&A tooling more scalable, reliable, and AI-enabled over time. What you\u2019ll be doing (ie. job duties): Own product strategy, roadmap, and execution for FP&A product surfaces and workflows across planning, reporting, and automation. Partner closely with Finance and EAA leadership to define the future-state FP&A operating model and the product investments required to support it. Drive improvements to budgeting, forecasting, headcount planning, and finance operating rhythms through better systems, workflows, and user experiences. Improve reporting and insight delivery for finance and business leaders by shaping dashboards, variance analysis experiences, and decision-support tooling. Lead platform-level product work that improves the scalability, maintainability, and interoperability of FP&A systems and workflows. Identify and prioritize opportunities to use AI and workflow automation to reduce manual effort, improve data quality, and shorten planning and reporting cycles. Translate ambiguous stakeholder needs into clear requirements, measurable outcomes, and sequenced delivery plans. Operate as the product DRI across multiple teams, ensuring alignment on priorities, tradeoffs, timing, and business impact. Define success metrics and use quantitative and qualitative signals to continuously improve outcomes for Finance users. What we look for in you (ie. job requirements): 5+ years of Product Management experience, including ownership of complex internal platforms, enterprise software, or workflow-heavy products. Strong product judgment in cross-functional environments with multiple stakeholders, competing priorities, and high expectations for execution. Experience working on finance systems, planning platforms, enterprise workflows, or adjacent domains where process rigor and data quality matter. Ability to deeply understand user pain points across both operational workflows and executive reporting use cases. Strong analytical orientation with the ability to define metrics, evaluate tradeoffs, and use data to inform roadmap decisions. Excellent written and verbal communication skills, including the ability to influence senior stakeholders and align technical and non-technical partners. Demonstrated ability to move ambiguous problem spaces toward clear product strategy and execution. Demonstrates the ability to responsibly use generative AI tools and copilots in daily workflows, continuous"
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-defi-borrow?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Product Manager II, DeFi Borrow",
+   "company": "Coinbase",
+   "location": "Anywhere in the World (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-defi-borrow?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-05T18:32:36+00:00",
+   "salary": "",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. The DeFi Borrow team within the Consumer & Business group empowers millions of customers to unlock liquidity from their crypto assets directly inside the Coinbase Consumer app. You'll own the end-to-end product experience for crypto-backed borrowing, bridging Coinbase's centralized platform with premier onchain lending protocols to deliver simple, secure, and scalable loan flows. In this role you'll define the next generation of onchain credit products, giving customers the power to access the funds they need without selling their investments. What you'll do: Own the DeFi Borrow product area end-to-end, from vision and strategy through execution, launch, and ongoing iteration across web and mobile. Drive the multi-year roadmap for crypto-backed loans, spanning initial borrow flows, advanced loan management, refinancing, and new product surfaces. Define OKRs across workstreams (loan origination, positions management, liquidation, observability) and lead cross-functional teams to deliver against them. Partner with Engineering to ship resilient, scalable borrowing experiences, balancing speed, safety, and reliability across core loan workflows, state tracking, and liquidation monitoring. Collaborate with Risk, Compliance, Legal, and Finance to ensure products meet regulatory and controls expectations while preserving an excellent customer experience. Build operational rigor through launch runbooks, on-call preparedness, degraded-UI strategies, and incident playbooks that keep DeFi Borrow reliable during market volatility. Required Skills and Experience: 5+ years of Product Management experience shipping consumer or prosumer financial products at scale, including at least one lending, credit, or collateralized product (e.g., margin, secured loans, DeFi borrowing). Demonstrated ability to define and drive multi-quarter strategy, translate it into roadmaps and experiments, and deliver measurable results against growth and portfolio-health goals. Familiarity with onchain concepts, smart contracts, and DeFi lending protocols (e.g., Morpho, Aave, Compound) sufficient to partner effectively with engineers on integrations and loan workflows. Proven track record of using quantitative analysis (funnels, cohort behavior, risk/return tradeoffs) to inform product decisions and simplify complex financial concepts into clear, trustworthy consumer experiences. Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. Pay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)). Annual base salary range (excluding equity and bonus): $180,370 \u2014 $212,200 USD Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period. Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal historie"
+  },
+  {
+   "id": "remoteok:1138599",
+   "source": "remoteok",
+   "publisher": "remoteok",
+   "title": "Principal Product Manager - ClickStack",
+   "company": "ClickHouse",
+   "location": "US Only (Remote)",
+   "remote": true,
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599",
+   "posted": "2026-12-05T05:40:03+00:00",
+   "salary": "190000-265000 USD year",
+   "description": "ClickHouse is looking for a Principal Product Manager to join the ClickStack team and own major parts of the product end to end. This is a hands-on product role. You\u00e2\u0080\u0099ll work directly with customers, use and instrument the product yourself, develop a deep understanding of the underlying systems, and turn that understanding into a shipped product. Initial focus areas are likely to include ClickStack onboarding and cloud workflows, alerting, and the broader telemetry ingestion and integration ecosystem. What you\u00e2\u0080\u0099ll do Own major observability product areas from customer discovery through product definition, delivery, adoption, and iteration. Take ownership of areas such as alerting, anomaly detection, onboarding, provisioning, and telemetry integrations. Work directly with customers and prospects to understand observability use cases, migration requirements, operational workflows, and emerging needs. Improve the end-to-end onboarding experience, including getting telemetry into ClickStack, configuring the product, and migrating from existing observability platforms. Drive integrations across the observability ecosystem, including OpenTelemetry and common cloud, infrastructure, and logging sources. Act as user 0. Set up environments yourself, instrument applications, send telemetry, reproduce customer workflows, and use the product at a meaningful scale. Work closely with engineering and design, including prototyping workflows yourself when useful rather than relying exclusively on written requirements. Design end-to-end observability experiences with both engineers and AI agents as first-class users. Coordinate broadly across teams and products where ClickStack depends on or integrates with other parts of the ClickHouse ecosystem and external products. Work across product boundaries to shape cohesive experiences spanning ClickStack, ClickHouse Cloud, and complementary products and integrations. Stay close to customers after shipping and use adoption, product data, and direct feedback to determine what needs to improve next. What you bring Experience driving an observability product or platform in a similar-stage or later-stage company. A proven track record of shipping successful products in the observability SaaS space. Strong technical depth. You\u00e2\u0080\u0099re comfortable moving from a user workflow into telemetry pipelines, APIs, schemas, queries, databases, and infrastructure when necessary. A hands-on working style. You\u00e2\u0080\u0099re comfortable deploying software, instrumenting applications, debugging integrations, querying data, and ideally building prototypes or contributing code. Strong product judgment and the ability to turn ambiguous customer problems into concrete product decisions. Comfort working directly with technical users and enterprise customers, including during migrations and complex evaluations. Comfort operating in a dynamic environment where priorities, ownership boundaries, and the problems that need attention can change quickly. Strong written and verbal communication with engineering, design, customers, field teams, and leadership. Experience working with and enabling a large and diverse sales team, supporting enterprise customers and complex sales cycles. Experience engaging with open source communities, including managing community expectations and incorporating community-driven input and contributions. Familiarity with OpenTelemetry and the broader observability ecosystem. Perks Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries. Healthcare - Employer contributions towards your healthcare. Equity in the company - Every new eligible team member who joins our company receives equity. Time off - Flexible time off in the US, generous entitlement in other countries. A USD$500 Home office setup if you\u00e2\u0080\u0099re a remote employee. Global Gatherings \u00e2\u0080\u0093 We believe in the power of in-person connection and offer opportunities to engage with coll"
+  },
+  {
+   "id": "jsearch:NUk3dFlhOXhobXpRZEpXUUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGgwZUdkNVltWlVhVWRNVlZGamIxcFpVRW95TkZkcWNtWXlNbWR6WTIxaU1EZHZRbXhDWTFkQ2NEQTVZa0pxTmtKNVozbzNOV000ZGxKUlkyaFRRMHBTVUVOa1pFWkJVMVZwVFZOQkxWVlhValpLV2xwMWJrbGpYelo2VW1acmRFZHBSR2RYTUZCdE9URjNXRXBxYW1sS05IZ3liVEJ0VmpjMFFYb3liSEJGWTJFNGRYb1NGMnRITkZaaE9GUjZUVWx0ZHpWT2IxQTVjMDg0WjFFMEdpSkJTRTR3UlRkR0xWRnBWMUJTYlc5Rk9GVkJjMVZNTWtaMVVuSjBNR05mYmt4Ujo3YmI3ZTk5YQ",
+   "source": "jsearch",
+   "publisher": "RBC-Careers",
+   "title": "Senior Digital Product Manager",
+   "company": "Royal Bank of Canada",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000193917EXTERNALENCA/Senior-Digital-Product-Manager",
+   "posted": null,
+   "salary": "",
+   "description": "Job Description What is the Opportunity? The Senior Digital Product Manager is responsible for executing initiatives that drive acquisition, conversion, retention, and digital servicing capabilities across RBC Bank's cross-border banking and lending products. They are a key contributor in the full lifecycle of product development, including discovery, design, development, implementation, and post-launch continuous improvement. Throughout execution, they lead cross-functional squads that enhance RBC Bank's digital channel with capabilities aligned to the Digital Roadmap, accountable for quality planning and delivery, balancing client and advisor value with risk considerations. The role is responsible for performing comprehensive stakeholder engagement to orchestrate design collaboration, creating a backlog of product requirements, inform prioritization decisions, and ensure go-to-market success. Post-launch, the role monitors product performance against business case metrics, continuously identifies improvements to drive adoption and engagement, and contributes to building reusable digital product practices. The role embraces transparent and consistent delivery approaches across Digital Product Practice to ensure leadership buy-in, maintain clear stakeholder communication on progress and risks, with the ultimate goal of accelerating time to market with impactful digital capabilities that deliver real value to clients, advisors, and the bank. What will you do? Discovery & Strategy \u2022 Conduct data-driven analysis, gather client and employee feedback, and perform competitive research to identify digital opportunities and solve existing end-user pain points \u2022 Author business cases that progress from ideation through IRB (Investment Review Board) approval, enabling investment in strategic digital capabilities \u2022 Support Business Product Managers in product value proposition changes, providing input on digital channel and client experience considerations \u2022 Work with the Director of Digital Product Management and Execution to help shape the digital roadmap strategy aligned to overall Chief Client Office priorities \u2022 Define bold and clear digital enablement KPIs and benefit tracking metrics Planning & Design \u2022 Define product backlog requirements and acceptance criteria in collaboration with Business Analysts and cross-functional stakeholders (business, risk, IT, CX Design) \u2022 Partner closely with IT to shape proposed technology solutions that keep the client experience at the centre \u2022 Collaborate with Visual and Content Designers to craft delightful digital experiences that minimize exception resolution and out-of-channel off-ramps Execution & Delivery \u2022 Embrace ownership and act on accountability, be the bridge between line of business stakeholders and cross-functional squad members (developers, architects, testers, designers and business analysts) \u2022 Identify, assess, and manage risks associated with changes to digital channel functionality according to policy \u2022 Provide strategic direction to Project Managers and Scrum Masters to remove roadblocks and communicate progress, risks, and delivery issues to stakeholders \u2022 Manage digital product backlogs, prioritizing features and defects based on business impact and client value \u2022 Routinely showcase product build progress, gather feedback, and secure stakeholder approvals \u2022 Coordinate client and advisor communication, change management, post-implementation testing, and defect triage activities \u2022 Support Project Managers or Scrum Masters in on-going status communication, including regular Steering Committee for key business decisions and escalations \u2022 Partner with Go-To-Market stakeholders to develop and execute application release and client/advisor launch plans Value Realization & Continuous Improvement \u2022 Monitor digital product performance and client interactions to identify and implement opportunities for continuous improvement \u2022 Evaluate value realization against original business cases a"
+  },
+  {
+   "id": "jsearch:S3ZIZG1nVHIxaEl4WGJvR0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGs1VkdkNFNITmpWMUp0YVRWNVFsSlVRa0UxUmxSbVRWQnViak5sYzBKRlp5MHRhMFE0ZWpCVldYRjVhbVZZY2tOVmJVUkxPR3RQU25GR1RrZG5XV1ZZYlRkUGVYZEpVSFpaY1U5eWJIQmFiR3B0YldJMFFuQnNiblpZUkhweFRUQklkMjlOTlhKUU0zcDJMV0pYTmxwS01uZDRSRUZZV1hKNWQwZEhPVmhFUm1FNVoyY1NGMnRITkZaaE9GUjZUVWx0ZHpWT2IxQTVjMDg0WjFFMEdpSkJTRTR3UlRkR2JHeHlUR1ZoVjBaRlFrSmFVRzVHZUdGcFgybzFTalp3TVZaUjozZTkwYmMwMw",
+   "source": "jsearch",
+   "publisher": "Canada Motor Jobs",
+   "title": "Senior Automotive SaaS Product Manager",
+   "company": "TRADER Corporation",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://canadamotorjobs.com/en/job-listing/senior-automotive-saas-product-manager/toronto/de671e2fW1b",
+   "posted": null,
+   "salary": "",
+   "description": "About the role Drive digital growth for automotive businesses as AutoSync\u2019s Senior Product Manager, supporting Activix CRM expansion across markets and segments. Work across teams. You will own a major product area within AutoSync\u2019s portfolio, from discovery and delivery through long-term product health. The role connects dealers, marketplaces, and consumers through software supporting digital growth and buying experiences. It calls for B2B SaaS experience, business judgment, and customer-focused leadership. Use automotive SaaS experience, customer insight, AI tools, and cross-functional leadership to advance AutoSync\u2019s Activix CRM product. Responsibilities - Lead roadmap planning, prioritization, and business alignment - Advocate for customers and earn product adoption - Execute initiatives through cross-functional alignment - Apply AI tools to prototyping and story refinement - Build strategies for diverse markets and segments Requirements - Five-plus years in B2B SaaS product management - Track record of complete product ownership - Strong product management and business acumen - Proactive communication and change management thinking - Collaborative approach with accountable knowledge sharing"
+  },
+  {
+   "id": "jsearch:VDAtdGJvTURHTVBWaVdOaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa1U1Tkc1NVQwSnpUM2xCTFZOU1JFMUljRFpzT0RWb2MzVXpZV04yVTFsNmRERkVVM05UVlZSc04ybFNSemQ0WmxSU05WWTFkRFZhTUc1RlVIVkxVMGRPWnpsSGFXRTNXalZMTVRScmRrUlhOWGRET0VJek4wMHhVMmRLTkd4VlNEVmxiamhyZGprNWRVNDBibG94ZFdOcmR6UkZRelJEZEROTGIycDBSWEV5ZERJM01td1NGMnRITkZaaE9GUjZUVWx0ZHpWT2IxQTVjMDg0WjFFMEdpSkJTRTR3UlRkSE1YZFVjVVEyYTBscVoxOU5XbmRTVWxweFJrVXhjRE4yTFd4QjpmNGFhZTZiMw",
+   "source": "jsearch",
+   "publisher": "Manulife Careers",
+   "title": "Lead Product Manager - AI Engineering",
+   "company": "Manulife",
+   "location": "Toronto, ON   (+3 others), Canada",
+   "remote": false,
+   "url": "https://careers.manulife.com/global/en/job/JR26111280/Lead-Product-Manager-AI-Engineering",
+   "posted": null,
+   "salary": "",
+   "description": "Join our Global Technology & Cyber Security (GTCS) Team! The Lead Product Manager is accountable for the product strategy, roadmap, backlog, and delivery of enterprise AI, engineering, and collaboration platforms. The role connects enterprise technology strategy with the needs of developers, technology teams, and business users, ensuring our platforms evolve in ways that are scalable, integrated, secure, and aligned with business outcomes. Working across Platform Engineering, Enterprise Architecture, AI Governance and Risk, Developer Experience and DevOps, Cloud, Infrastructure, Data Platforms, and Software Asset and Vendor Management, the Product Owner will help simplify the technology ecosystem, accelerate responsible AI adoption, and create platform experiences that deliver measurable value across the enterprise. AI, engineering, and collaboration platforms are playing an increasingly important role in how our teams build, innovate, and work together. We are looking for expertise who can connect enterprise technology strategy with the practical needs of developers, technology teams, and business users. In this role, you will help shape the roadmap and priorities for a portfolio that includes Microsoft 365 and AI capabilities, GitHub and developer tooling, and cloud and data platforms. You will work across engineering, architecture, AI governance, risk, and business teams to simplify our technology ecosystem, accelerate responsible AI adoption, and create platform experiences that deliver measurable value at scale. This is an opportunity to influence how emerging technologies are adopted across the enterprise while balancing innovation, developer experience, security, governance, and long-term platform value. Position Responsibilities: \u2022 Own and prioritize the product roadmap and backlog for enterprise AI, Microsoft 365, engineering, and developer platforms, including Microsoft 365 Copilot, Copilot Studio, Microsoft Foundry, GitHub, Jira, Confluence, Azure Kubernetes Service (AKS), and MongoDB. \u2022 Translate technology strategy and architecture direction into actionable product priorities, user stories, acceptance criteria, and incremental outcomes. \u2022 Turn enterprise AI, Microsoft 365, and engineering tooling strategies into practical product roadmaps that connect technology investments with user needs and business value. \u2022 Accelerate responsible AI adoption by establishing clear platform capabilities, standards, recommended pathways, and reusable approaches that help teams adopt AI safely and efficiently. \u2022 Simplify and integrate the engineering toolchain, identifying opportunities to reduce duplication, improve interoperability, and create a more consistent developer and user experience. \u2022 Partner with business and technology stakeholders to understand demand, prioritize high-value use cases, validate outcomes, and communicate progress and impact to leadership. \u2022 Drive platform adoption and value through onboarding, documentation, enablement, and reusable usage patterns that help teams get more value from available capabilities. \u2022 Define and track meaningful product outcomes, including platform adoption and reuse, Microsoft 365 Copilot and GitHub Copilot usage, delivery of AI-enabled capabilities, developer productivity, and license utilization. \u2022 Embed Responsible AI, security, data protection, and governance considerations into product decisions, partnering with specialists across architecture, risk, identity and access, licensing, and vendor management. \u2022 Collaborate across Platform Engineering, Enterprise Architecture, AI Governance and Risk, Developer Experience and DevOps, Cloud, Infrastructure, Data Platforms, and Software Asset and Vendor Management to deliver integrated enterprise solutions. Required Qualifications: \u2022 Experience as a Product Owner, Product Manager, Technical Product Manager, or in a similar product role supporting technology platforms, engineering tooling, developer experience, or enterprise technol"
+  },
+  {
+   "id": "jsearch:MEpjQXo0dmRnWjdSSTctX0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa2RsYkdsc2JXMTRUV05WV0hCQ1QwSm5hbXRsWlVKaWIzUXRkSFE1VWpOamJVRlNPWEJKV205Vk9VbDVVRVJwYVVoS2RURlpTMHA2Tm5SNU9GTTNkbEp5Um1KRVdqRm9TMDgxZDBORGJUWTVRVTFIUTFWaVNuVnpMVmhGU1VSM1pGbHdXRTV3Y0c5TGNYTjFNMTgwVG0wNFZWaDNaWGxvTm5VMFV6QXpZM0JUV21SdFRFUVNGMnRITkZaaE9GUjZUVWx0ZHpWT2IxQTVjMDg0WjFFMEdpSkJTRTR3UlRkRlRqRllWR2Q2Tkc1dllURnVMVXBtZERSUVMwOWhYMnhuWDBwMzo2NDM3ZGExMg",
+   "source": "jsearch",
+   "publisher": "LinkedIn",
+   "title": "Product Manager, EDC",
+   "company": "Sitero",
+   "location": "Mississauga, ON, Canada",
+   "remote": false,
+   "url": "https://ca.linkedin.com/jobs/view/product-manager-edc-at-sitero-4498546734",
+   "posted": null,
+   "salary": "",
+   "description": "Sitero is an emerging leader in Clinical services and software solutions for the life sciences industry. We have experience and expertise in a diverse range of therapeutic areas and focus on innovative, technology-enabled solutions that allow our clients to focus on their core strengths. For early phase studies through Phase III clinical trials, our experienced team delivers high-touch services and technology to ensure the safety of all stakeholders across the clinical research community with an emphasis on ethics, compliance, and innovation. Job Title: Product Manager Location: United States or Ontario Function: Product Management ESSENTIAL DUTIES AND RESPONSIBILITIES: Product Strategy and Roadmap \u2022 Define and maintain product strategy across assigned clinical trial technology products, product areas, or cross-product initiatives. \u2022 Translate company goals, customer needs, market trends, regulatory expectations, and operational priorities into product opportunities. \u2022 Maintain product roadmaps that clearly communicate planned capabilities, sequencing, dependencies, risks, and business value. \u2022 Prioritize initiatives based on customer impact, business value, compliance needs, technical feasibility, usability, scalability, and delivery capacity. \u2022 Identify opportunities to improve study startup, study conduct, participant management, site workflows, data quality, monitoring, reporting, automation, and product adoption. Requirements and Product Definition \u2022 Own the creation and maintenance of product requirements, including PRDs, epics, features, user stories, acceptance criteria, and supporting documentation. \u2022 Define the problem, target users, expected outcomes, functional requirements, scope boundaries, assumptions, dependencies, risks, and success metrics. \u2022 Ensure requirements are clear, testable, aligned with business objectives, and suitable for engineering, QA, validation, implementation, support, and customer-facing teams. \u2022 Support cross-product requirements where workflows, data, integrations, reporting, compliance, or user experiences span multiple clinical trial systems. \u2022 Ensure requirements account for role-based access, audit trails, electronic signatures, workflow routing, version history, data integrity, reporting, traceability, and inspection readiness. Clinical Trial Product Responsibilities For clinical trial technology products, Product Managers may define and support capabilities across areas such as: \u2022 EDC: study build, forms, visits, subjects, data entry, edit checks, queries, source data review, SDV, medical coding, freeze/lock, signatures, exports, audit trails, and data review workflows. \u2022 Cross-product workflows: study setup, site activation, participant creation, consent-to-enrollment handoffs, randomization triggers, data collection workflows, reporting, operational dashboards, integrations, and downstream data exchange. Stakeholder Engagement \u2022 Partner with internal and external stakeholders to understand business needs, customer feedback, implementation challenges, support trends, and market demands. \u2022 Collaborate with commercial and customer-facing teams to assess high-value requests, customer commitments, competitive gaps, and market opportunities. \u2022 Communicate product direction, priorities, tradeoffs, risks, and release plans to leadership and cross-functional teams. \u2022 Facilitate alignment across Product, Engineering, QA, Validation, Clinical Operations, Data Management, Implementation, Support, Commercial, and other stakeholder groups. \u2022 Represent the product perspective in planning, governance, release readiness, customer discussions, and cross-functional decision-making forums. Delivery and Execution \u2022 Partner with Engineering and QA throughout the delivery lifecycle to ensure product requirements are understood and implemented as intended. \u2022 Participate in refinement, sprint reviews, demos, validation reviews, and release readiness activities. \u2022 Support prioritization of defects, enhancem"
+  },
+  {
+   "id": "jsearch:SmhpMS03UHVncmNfc0RaSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbUZNZEVZMGJ6Y3laRUpLT1hONmQzTTFXR0p1WDB4WmNUQlNaa2xsTm1SUVJYRkJXV0phVVV0elNXWmZOV2xxYzNwMk9Fd3lVbU5WUWpaTk1WODNUbVpJWDBkdFgzRTNTMU40UmpoTVVtOXlVVWQ1UkZwdFJrRjJka0ZuVDBsWFNWSnRPVXM1TFhORlJUZFpiWGRSTmxJeldWTmhRa0owVFZsWk1EWmlTbTB5YTIxV1oyY1NGMnRITkZaaE9GUjZUVWx0ZHpWT2IxQTVjMDg0WjFFMEdpSkJTRTR3UlRkSWNIRTNSVGxpWVd3MFNrdGFiaTE2T1VGM1QyOVlhRlZSTmxoUjoxOGMyOTBlZA",
+   "source": "jsearch",
+   "publisher": "ClicksJobs",
+   "title": "Senior Product Manager, New Products - C$110,000 - C$150,000 A Year",
+   "company": "Nesto",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://ca.clickajobs.com/jobs/senior-product-manager-new-products-c-110-000-c-150-000-a-year?id=122057909",
+   "posted": null,
+   "salary": "",
+   "description": "Lead the development of new financial products, defining vision, roadmap, and execution. Partner with cross-functional teams to bring innovative solutions to life."
+  },
+  {
+   "id": "jsearch:UkpCQndUNnpYQmxjVUxHTkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbGhzZVhoV1psZzBZMmRhVFdsWWNIUklRVXRIUTFweVZrUmpUa05OZEhORlJraHVMVXRUWm1WSVZsWnNaRVJTZDNwU05VWjRkWE0wZFZSdWNHMWZiVWQyTVdGMlZtSjJNRmw1ZW5rdGVtOUhNeTEzY25WaGNFWlVZM1ZKU0ZSSGJqWk5hMUl5Y2xSSVZqSXlWemxWWmpkVVJscFpVMFpwU20wMlEwczBibTFJU0dWRFoyUVNGMnRITkZaaE9GUjZUVWx0ZHpWT2IxQTVjMDg0WjFFMEdpSkJTRTR3UlRkR1dETlhSakpHTmpkMWEzVlpNMmwwVm1aNFpXY3hVa1pRTW1kUjplYTJkMzk4YQ",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Senior Product Manager, Advisor Hub Lead",
+   "company": "Aviso",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://www.jobleads.com/ca/job/senior-product-manager-advisor-hub-lead--toronto--e1e7d011d1f36fd8cb4071748357962b6",
+   "posted": null,
+   "salary": "",
+   "description": "Aviso Wealth in Canada is seeking a Senior Product Manager to lead the Advisor Hub product family and coach three Product Owners, reporting to the Director of Product Management. You will champion a customer-centric product model, work with a Product Designer and Tech Lead, and drive measurable outcomes while aligning with compliance, privacy and business priorities. This hands-on leadership role requires influencing across functions in a fast-paced fintech environment."
+  },
+  {
+   "id": "jsearch:ZG9SRGxYTHl3TUw5XzlTdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVnB0VVhOZlNHRjBMVXBVTkd0MFdGWkRRV1JvZWpjMk1VcFlTblkzUjBKNU4ydHRZMjA1TjI1RmNWZHNlV1pEVGtOb1FtNXlkakZqV1UxbGQxQjJTVVpaUVdOVmQxaGZXV1JZZEV0WFNGQllaVUl3V1VaNlNqZGtOMjh3ZVZoSlRHWnBURTFRWmxSRVRHWXRUMWhJWXpkTE1YWTBTR3RZUW5FNFRVWjBValpIUjNaSmFXb1NGMnRYTkZaaExVaFVUSFF0Wm5CMFVWQnhOelpZZVZGTkdpSkJTRTR3UlRkRk1rWk9RazFFTWs1TVdHcFlabVpQVFdwaGEzRnRVakpaTFVoQjoyZDAxMGIxNQ",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Construction Ops Product Manager \u2014 Remote/Hybrid, High Impact",
+   "company": "Randstad Digital",
+   "location": "Markham, ON, Canada (Remote)",
+   "remote": true,
+   "url": "https://www.jobleads.com/ca/job/construction-ops-product-manager-remote-hybrid-high-impact--markham--ed5c7738026ecf9b3b772eeaf8cb78b1c",
+   "posted": null,
+   "salary": "",
+   "description": "Randstad Digital seeks a Product Manager for Construction Operations to own the roadmap for core construction modules. You will translate field workflows into software requirements, partnering with Engineering, Design, Implementation, and Sales to ship value-adding features. The role requires 3\u20135 years in construction-based project management and 2\u20134 years in B2B SaaS product management, with hands-on experience bridging site operations and software teams."
+  },
+  {
+   "id": "jsearch:SlNkS0FIQUlIRjdiUnozZ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3B0TTI1UWNFMURaalV4TUVOM1ZsZE5XSGd3V2tZM2RreHFXVlZ6Y2pVM1JHNWhVSFUwVkVsWFVIbG9UbUl5ZUhNd1VWbGthM294WWt4TVJGRTBTMVJ6WkRWck1GaENlRFYwUlc5QmMwNDVSVGQ2YldwVloxcExZM2x1YUVwUlVVVlFjelpwUVhwTmVYWk9lRTlJYUdGNk4ySnViSE5FY1dKck1FeFhNVkJETjJJM0xVSVNGMnR0TkZaaE5Fd3lTRGN6VVd0UVNWQndYMVJDY1ZGdkdpSkJTRTR3UlRkSE1VTnVRMlZ0TnpSMlVYUlJkblpDUTBsWFYzUjZRM0ZYU2twMzo2OWRhZTI3Mw",
+   "source": "jsearch",
+   "publisher": "Indeed",
+   "title": "Remote Product Manager \u2013 Data Center Thermal Management",
+   "company": "Johnson Controls",
+   "location": "Calgary, AB, Canada (Remote)",
+   "remote": true,
+   "url": "https://ca.indeed.com/viewjob?jk=4f2391df0206bebe",
+   "posted": null,
+   "salary": "",
+   "description": "Our employees are the most important part of our business. Thank you for your interest in applying to new opportunities with us Johnson Controls is developing a thermal management ecosystem that enables continuous technical advancement and delivers reliable, scalable, and energy-efficient cooling solutions for the evolving needs of global data centers. If new product introductions and the enhancement of sustaining products in a fast-paced environment excite you, join us as a Product Manager. We are looking for talent to expand our liquid cooling platforms for data centers, with a focus on CDUs, modular liquid cooling platforms, sidecars, Secondary Fluid Networks (SFNs), manifolds, and the broader end-to-end liquid cooling portfolio. You will lead the strategy, development, and lifecycle management of these products and systems. This role combines technical expertise, market insight, and business acumen to deliver innovative solutions for hyperscale, enterprise, and edge data centers. You will focus on long-term customer satisfaction, competitive advantage, market share growth, and increased profitability across the data center thermal product portfolio. How You Do It \u2022 Manage the end-to-end lifecycle and business results of a product line. \u2022 Develop product roadmaps and strategic business plans, prioritizing the activities and actions needed to achieve growth. \u2022 Drive strategy within the assigned area of influence, with a focus on business and profit growth. \u2022 Manage legacy products, services, and offerings while developing innovative solutions and business models. \u2022 Own product profitability and drive positive financial results. \u2022 Gather and analyze economic, financial, market, and industry information, including market share, ROI, IRR, and NPV. \u2022 Apply pricing strategies within the broader business strategy, assess the impact of pricing decisions, and conduct customer segmentation, win-loss, and price-realization analysis. \u2022 Maintain a competitive database of products, services, and offerings. \u2022 Translate value propositions into compelling business cases that support growth. \u2022 Provide application information to Marketing to support collateral development and begin establishing industry relationships. \u2022 Support channel partners and foster relationships with key customers. \u2022 Drive a customer-centric approach to product, service, and offering management. \u2022 Clearly communicate findings and implications, explain why the information matters, and drive the resulting actions. \u2022 Support key business projects and programs in partnership with cross-functional teams, ensuring alignment on scope, objectives, schedule, and budget. \u2022 Support the development of project and program budgets. What You Will Bring \u2022 Bachelor\u2019s degree in business, marketing, engineering, or a related field, or equivalent experience. \u2022 Ten years of professional experience, including two to three years of product, service, or offering management experience. \u2022 Experience providing direction and leadership to highly educated engineering teams. \u2022 Experience partnering with Sales and business leadership and presenting product performance, cost, pricing, competitive benchmarking, and market trend analyses to influence strategic decisions. \u2022 Ability to gather and analyze economic, financial, market, and industry information. \u2022 Ability to take calculated risks using facts, data, and scenario-planning tools. \u2022 Demonstrated attention to detail, commitment to quality, and a results-driven, customer-focused approach. \u2022 Strong written, editing, and presentation skills, with the ability to explain complex issues and projects succinctly, logically, and persuasively. \u2022 Ability to travel. Preferred Qualifications \u2022 MBA or another graduate degree, or an equivalent combination of education and work experience. \u2022 Strong understanding of data center design, operations, and advanced thermal management technologies. \u2022 High-level understanding of market trends in the data center or a rel"
+  },
+  {
+   "id": "jsearch:MGp5VFM5MnlMWGxyZ3JfTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVnBFY0MxdVpVUlRPRUZIUzBsb1RqTjFTRUZGUVhaRE56QkVOekJvU0RVMlkxUTNTWFJ4VFZwbU5GOTRkVk5UY1V0WmEwRk1kMDlrTWpZMVZWQTJUamRETWpCNFZIaENWSFpGYzI5UmRtWlRSVWw0ZUZsWU0ydFFjelppWmswdGIzZFRaMU55T1RWTk0wcHlPVUYwVlZoc01tRlBlRlZ4VFVvelNHRjBRWGRWVm5ocVlYa1NGMnR0TkZaaE5Fd3lTRGN6VVd0UVNWQndYMVJDY1ZGdkdpSkJTRTR3UlRkSVVWaG9iM0JRU0ZwelMxcDZNbGhTVkY5WmJITkVMVTVyZWsxUjo4Y2Q3YTZhNA",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Remote Digital Product Manager - Security Platforms",
+   "company": "Allstate Insurance Company of Canada - Permanent",
+   "location": "Canada (Remote)",
+   "remote": true,
+   "url": "https://www.jobleads.com/ca/job/remote-digital-product-manager-security-platforms--canada--e63c7cd97c645fde7eaf5e0ac889ff386",
+   "posted": null,
+   "salary": "",
+   "description": "Allstate Insurance Company of Canada is seeking an experienced Digital Product Manager to lead the strategy, roadmap, and delivery of security-focused products across the enterprise. The role requires strong product management expertise, deep security knowledge, and the ability to drive secure-by-default development practices with DevSecOps and AI-enabled workflows. The ideal candidate will align product outcomes with enterprise risk posture, collaborate with engineering and security teams, and"
+  },
+  {
+   "id": "jsearch:YURXaDJNeHZMQ2xLdXcxMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa1F4VEZwQlUybHFSbWhXZURJek5HOUNNMFJyZUc5V04xTXlkMVJuTUVkdllXSTRRMDV3Y0hadU9WWjFNbTVSUmtoaVNHVTBTVXhUYm5WcVVXOVNVR1JCTWpoaVpUWnFXbWN6WjFKclJsUmpVVEpRWkZaWmNFSmZVVTh0VlY5dWJtTlJRV2swUkdwU1JVY3pSbkpJV0ZaWGNuSkRWVXBmWjBSNlgyRmxVWEJyTVRVM1drRVNGMnR0TkZaaE5Fd3lTRGN6VVd0UVNWQndYMVJDY1ZGdkdpSkJTRTR3UlRkRlVXd3hUVlZrYkZkaWIyTXdiSHBIVERKVlNUTkxjR3d4YjFGUjpiZDM2YmIyYQ",
+   "source": "jsearch",
+   "publisher": "Recruit.net",
+   "title": "Product Manager, Cloud Service Provider - Remote",
+   "company": "Lenovo Inc.",
+   "location": "Montreal, Quebec, Canada (Remote)",
+   "remote": true,
+   "url": "https://www.recruit.net/job/product-manager-cloud-service-provider-jobs/91D4AFE1CC1C7B16",
+   "posted": null,
+   "salary": "",
+   "description": "We are Lenovo. We do what we say. We own what we do. We WOW our customers. Lenovo is a US$83 billion revenue global technology powerhouse, ranked #153 in the Fortune Global 500, and serving millions of customers every day in 180 markets. Focused on a bold vision to deliver Smarter Technology for All, Lenovo has built on its success as the world\u2019s largest PC company with a full-stack portfolio of AI-enabled, AI-ready, and AI-optimized devices (PCs, workstations, smartphones, tablets), infrastructure (server, storage, edge, high performance computing and software defined infrastructure), software, solutions, and services. Lenovo\u2019s continued investment in world-changing innovation is building a more equitable, trustworthy, and smarter future for everyone, everywhere. Lenovo is listed on the Hong Kong stock exchange under Lenovo Group Limited (HKSE: 992) (ADR: LNVGY). This transformation together with Lenovo\u2019s world-changing innovation is building a more inclusive, trustworthy, and smarter future for everyone, everywhere. To find out more visit , and read about the latest news via our StoryHub . Description and Requirements About Our Team Lenovos Cloud Service Provider (CSP) segment is one of the fastest growing businesses in Lenovos Infrastructure Solutions Group (ISG), with growth outpacing our competition quarter after quarter! Every day, we are focused on moving forward, rejecting traditional limits, and always seeking a better way. Our employees challenge the ordinary and seek to innovate in learning, while also balancing execution. We are growing the team and seeking a CSP Product Manager. This individual will work with our customers to define product features and functions across various products. Location: This position allows for remote work. What You\u2019ll Do Ensure that product features and functions meet the current and future requirements of our customers Evaluate new technologies and customer requirements to determine business viability Provide continuous market analysis to include competitive landscape, market trends, and customer feedback Gather specific customer requirements for current opportunities and work across the organization to deliver a customized solutions Partner, collaborate and influence key internal stakeholders to ensure successful product strategy, design, delivery and support Lead and resolve business issues or problems that have business-wide impact Engage with various levels within the customer to effectively deliver key value proposition for Lenovo as well as our products and service Basic Qualifications: 5+ years of product experience in an IT relevant industry Experience working directly with customers and ability to understand technical requirements Preferred Qualifications Experience working in the server industry or with cloud customers is a plus Excellent communication skills and ability to travel 10-20% to customer sites We are an Equal Opportunity Employer and do not discriminate against any employee or applicant for employment because of race, color, sex, age, religion, sexual orientation, gender identity, national origin, status as a veteran, and basis of disability or any federal, state, or local protected class. Additional Locations : * United States of America PAY TRANSPARENCY The anticipated annual compensation range for this position is132,200\u2013202,745 USD . Final compensation will be based on relevant experience, skills, and business considerations. Individuals may also be considered for bonuses and/or commissions. Lenovo\u2019s various benefits can be found at In compliance with Colorado\u2019s Equal Pay for Equal Work Act (EPEWA), the expected application deadline for this position is . This requirement applies to both internal and external candidates. If you require an accommodation to complete this application, please contact #J-18808-Ljbffr"
+  },
+  {
+   "id": "jsearch:TUIyWC00QTZRLUVBYU1ZdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVUpuVjB4NmJHbHVlbTFGZWtaQ2QzSkJOR1p5TXpad2FtUktOSFoxYkRGb1ptdG1TblprYWpSbVMwb3phVkZ1Y2xSRVVXRmZSVVJMVEhGeVoxZFFTV1JFWVRrd2JrbEJSMnR6UzJSUkxXRnhja0ZDTmxKemRETnZXa1JTZFd3dGJWY3RkemR2YVhsTlRIb3pSV1pPVkRFeGFYWnpSRVJYU0RScmFUTjVSMjVRTlhWdk1sUVNGMnR0TkZaaE5Fd3lTRGN6VVd0UVNWQndYMVJDY1ZGdkdpSkJTRTR3UlRkR05WWjFZVzFWVWw5M1V6SmZWak15ZVdkQ1ZYaG5jMFJxWjBwbjo5OTdmYTRlNg",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Staff Product Leader, Cloud Database Innovation (Remote Canada)",
+   "company": "MongoDB Inc.",
+   "location": "Canada (Remote)",
+   "remote": true,
+   "url": "https://www.jobleads.com/ca/job/staff-product-leader-cloud-database-innovation-remote-canada--canada--e3dd5efad30046635be4beb21534ccc9b",
+   "posted": null,
+   "salary": "",
+   "description": "MongoDB is seeking a Staff Product Manager to lead product strategy for Atlas Infinite, its major architectural innovation within MongoDB Atlas. This individual-contributor role owns end-to-end user and database experiences, identifying opportunities, guiding multi-year bets, and translating evidence from the live AWS public preview into a credible path to general availability. The role can be based in a MongoDB office or remotely in Canada."
+  },
+  {
+   "id": "jsearch:QllaZThHVDN6UGlXcm45NEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVWg2Ykc1aE9XbG5iMnhMYkhkeWMzRjJObEoyWTFKcVgyWmZRVGhVVlhNd1RHcExaR2hVYTNwVU4yVk9VVUkxWW1wdFExbENjVEZyVHkxRlUwZFpSR3M1TWxoMFJYTk9ibkZaUVZOS1JHVmtjbUpCTjBsTE5tZFJMWHB2WTNCMWNURmpXRGR5V0RndFRHWjZZVVJRVmxZd1EydHFOVFZDTVhKcU5uZGpSRkZIWm5CWVJtZ1NGMnN5TkZaaE5XbDJTbVpxVkd0UVNWQnBiMkZEY1VGUkdpSkJTRTR3UlRkRk5ISkhhRlJPWkc5d0xWQkpNRlowV1hSaE1tMTVVRGsyYWxkQjpkYmViMWViYQ",
+   "source": "jsearch",
+   "publisher": "Toast",
+   "title": "Senior Product Manager - Segment Lead",
+   "company": "Toast",
+   "location": "Anywhere",
+   "remote": false,
+   "url": "https://careers.toasttab.com/jobs/senior-product-manager-segment-lead-remote-united-states",
+   "posted": null,
+   "salary": "",
+   "description": "Toast is driven by building the restaurant platform that helps restaurants adapt, take control, and get back to what they do best: building the businesses they love. Bready* for a change? (Team Info) Toast\u2019s product teams build for the restaurants we serve, from the first demo to the busiest night of service. As a Senior Product Manager on this team, you'll own a segment of customers end-to-end: getting close to the operators who rely on it, deciding what to build and why, and working with a dedicated engineering team to ship it. To lead your segment, you'll get fluent in what drives your operators: innovative service models, new ways for guests to order, kitchen efficiency, and how operators balance channels and labor to run a profitable location. Much of what we build for them touches the core of Toast, including POS, KDS, and many of our add-on products, so you'll work closely with the platform teams behind those products. You'll act as the category lead for the segment. You'll define who these operators are and what they need, decide where Toast should invest to win them, and lead an engineering team that ships across core areas to get it done. This is a high-ownership, high-visibility role, and you'll help set the playbook that other segment teams can follow. About this roll* (Responsibilities) \u2022 Own the strategy, roadmap and results for your segment, tying investments to business outcomes \u2022 Define the segment: who the operators are, how they buy, who we compete with \u2022 Lead a dedicated engineering team focused on operational efficiency, throughput and innovative service models. \u2022 Partner with platform and domain teams across Toast to get your segment's needs onto their roadmaps. When they can't take something on, you'll deliver it directly. \u2022 Work with Sales, Marketing, Pricing and Customer Success on packaging, positioning, go-to-market, onboarding, and support growth and retention \u2022 Spend real time with operators in your segment on-site and partner closely with Sales, bringing back what you learn back as product decisions. \u2022 Find where AI can take work off operators' plates in a fast-moving environment, and build the case for the bets worth making. Do you have the right ingredients?* (Qualifications) \u2022 Proven experience owning product strategy for a complex, operationally critical product. Experience in food and beverage, hospitality, retail or payments is a bonus. \u2022 A track record of working directly with customers and turning detailed operational workflows into product decisions that scale beyond a single logo. \u2022 Commercial fluency. You're comfortable with pricing, packaging and sizing an opportunity, and you can defend the numbers. \u2022 Engineering and design credibility. You understand technical trade-offs, have a point of view on build vs. partner, have great design sense, and write clear specs. \u2022 Strong instincts for operators who care about speed and consistency more than features. You build for what happens during the rush, not just in a demo. \u2022 Executive presence to drive alignment without authority across Engineering, Design, Sales, Customer Success and product leadership. \u2022 Bonus: GM or category-owner experience with a clearly defined customer segment, where you owned the results, not just the roadmap. AI at Toast At Toast, one of our company values is that we're hungry to build and learn. We believe learning new AI tools empowers us to build for our customers faster, more independently, and with higher quality. We provide these tools across all disciplines, from Engineering and Product to Sales and Support, and are inspired by how our Toasters are already driving real value with them. The people who thrive here are those who embrace changes that let us build more for our customers; it\u2019s a core part of our culture. Our Spread* of Total Rewards We strive to provide competitive compensation and benefits programs that help to attract, retain, and motivate the best and brightest people in our industry. Our total rew"
+  },
+  {
+   "id": "jsearch:b0Y4Sl9HbTR4ZkcwTmJrQkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbnBwTjFodFNtWjZORnBoYW5OWE1Ga3lUVnAyUlVGQ1dGTlVRek5DZG5oT05GUldPVWhQTjNaVExUWlhTSEphVUU1ZlNUUklSVGR0YkdaMVVYUkNaR1ZCVlUwMFZVcHFNVjkzZERKU05sQlpkR3d6V2twb1UzVnZabkZ2ZGxkblEwczNXa0pWUVVvNFptMUlZVVZqUm5CMVdXZGlSMDE1WDJoMVNWRTVTRTQzVDBRMlduRVNGMnN5TkZaaE5XbDJTbVpxVkd0UVNWQnBiMkZEY1VGUkdpSkJTRTR3UlRkR1dVWjNTV0kwZUVSTllqTkJXVkJWVVZWYU9YQnZkMkpMTkRCQjowNzRhOTA5Nw",
+   "source": "jsearch",
+   "publisher": "We Work Remotely",
+   "title": "Senior Product Manager- Clinical Intelligence",
+   "company": "Reveleer",
+   "location": "Anywhere",
+   "remote": false,
+   "url": "https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence",
+   "posted": null,
+   "salary": "",
+   "description": "Senior Product Manager, HIE, AI Suspecting, and Care Gap Management Remote Opportunity About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations navigating the complexity of value-based care. Trusted by 80+ customer organizations nationwide, the platform integrates data, analytics, and intelligent workflow automation into one governed system designed to support traceable documentation across diagnoses, quality measures, and submissions. With regulatory expertise and transparent, human-in-the-loop AI at its core, Reveleer supports organizations working to advance care quality, strengthen documentation integrity, and sustain the operational readiness needed to navigate audits with confidence. About the role Reveleer is hiring a Senior Product Manager to lead product for both the HIE & AI Suspecting and Care Gap Manager domains within our Clinical Intelligence Suite of VBC solutions. The HIE and AI Suspecting product involves the retrieval of unstructured clinical data from health information exchanges (HIEs) and customers and applies AI suspecting to surface diagnosis and quality opportunities from that data. Care Gap informanager provides health plans and providers a common workbench to manage quality and risk care gaps, submit clinical evidence, and track incentive progress to align on and ensure the highest performance in their value-based arrangement. The pods currently own separate links in one chain: retrieving clinical data, identifying opportunities, and closing gaps with provider evidence to support a highly effective and efficient VBC relationship. The Senior Product Manager sets the direction for how those links connect into one workflow for health plans and provider groups, then sequences work across both pods to build it. The role combines product strategy, vendor management, regulatory tracking, and provider-facing workflow design. The person in this seat becomes the subject matter expert on HIEs within Clinical Intelligence: how they're structured, what regulations govern access and exchange, and what Reveleer's platform needs to build or change to keep pace. The same person holds the product depth on Care Gap Manager: how health plans configure quality and risk programs, how provider groups close gaps, and how incentive programs motivate that work. What you'll own Cross-pod vision and unification \u00b7 Define and communicate a multi-year product vision that unifies the HIE & AI Suspecting pod and the Care Gap Manager pod, connecting data retrieval, AI suspecting, gap delivery, evidence submission, and gap closure into one workflow for health plans and provider groups. \u00b7 Sequence investments across both pods into one prioritized roadmap, make trade-offs between pod-level and platform-level work explicit, and align both pods with the Reveleer Prospective workflows so risk and quality programs reuse data and workflows instead of duplicating them. Product strategy and roadmap \u00b7 Define and prioritize the roadmap for both pods based on customer and internal operations needs, data retrieval performance, AI suspecting accuracy, and Care Gap Manager adoption and gap closure outcomes. \u00b7 Lead and participate in all agile ceremonies as the product representative for both pods, including daily standups, backlog refinement, sprint planning, biweekly and monthly product management meetings, and retrospectives. \u00b7 Partner with engineering and clinical teams to translate HIE, health plan, and provider group requirements into product requirements, maintaining accurate Product Requirements Documentation (PRDs) for all new feature development. \u00b7 Set and track success metrics for retrieval coverage, data completeness, suspecting accuracy, gap closure rate, evidence validation turnaround, provider activation, and provider satisfaction (CSAT). \u00b7 Own product documentation for both pods and work with other product "
+  },
+  {
+   "id": "jsearch:Q2hmOWVNcHlPck9oX0poYkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakZpUkd0eVMzbzNSR0ZhWnpGME5rcHdVMlV6VDJOYWFVMW9lVVJGVVd4NlJqVTRXVWhHVmpaeE1rMXVRakJYTTFsRU4yZzRVRmxqVEdKeVEwRm5TSFZ1UW5CNE5VbFpkR3RaWnpWbk1uWnFlR2xGTW5OQk5XWTFOVWhRU2t4eGFXZzVkWGhIVW5SdFEyMUdZeTFPVDJWU2JrWktPRW96TjJkdGRsTmpaVWxwZEZCbWIza1NGMnN5TkZaaE5XbDJTbVpxVkd0UVNWQnBiMkZEY1VGUkdpSkJTRTR3UlRkR2RXeFJXbmRPYWpGTlNubHFTRzU2VUVGSVpuUktOMVZmV1ZaUjoyYTcxZTliYg",
+   "source": "jsearch",
+   "publisher": "LinkedIn",
+   "title": "Senior Product Manager, Product Security Office",
+   "company": "Keysight Technologies",
+   "location": "Anywhere",
+   "remote": false,
+   "url": "https://www.linkedin.com/jobs/view/senior-product-manager-product-security-office-at-keysight-technologies-4495729812",
+   "posted": null,
+   "salary": "",
+   "description": "Overview Keysight is at the forefront of technology innovation, delivering breakthroughs and trusted insights in electronic design, simulation, prototyping, test, manufacturing, and optimization. Our ~16,800 employees create world-class solutions in communications, 5G, automotive, energy, quantum, aerospace, defense, and semiconductor markets for customers in over 100 countries. Learn more about what we do. Our award-winning culture embraces a bold vision of where technology can take us and a passion for tackling challenging problems with industry-first solutions. We believe that when people feel a sense of belonging, they can be more creative, innovative, and thrive at all points in their careers. This role will be a cornerstone of the newly-formed Product Security Office (PSO) which ensures Keysight products meet global regulatory obligations and customer security expectations on an ongoing basis. We do this by embedding product security into every step of the product lifecycle: design, development, order fulfillment, customer use, support, updates/upgrades, and eventual deprecation. As a Senior Product Manager on this team, you will own the definition & lifecycle of the Compliance Operations enterprise system of record that powers Compliance Assurance, Vulnerability Lifecycle Management, and Security Engineering workflows. You will start by redefining / redesigning the MVP version of the toolkit, scaling & maturing core capabilities, and ultimately taking ownership over the long-term strategic roadmap of the platform. Your day-to-day will involve deeply understanding global product security regulations and their impact on your key stakeholders (ex. Compliance Operations, R&D, Order Fulfillment, etc.), turning that understanding into product requirements & roadmaps, shepherding execution from ideation to deployment, supporting change management & adoption, and managing communications ranging from userbase email blasts to executive briefs. The successful candidate will be a superb communicator, excel at leading with influence in highly cross-functional collaborative settings, maintain a flexible / \u201cperpetual student\u201d mind-set, and operate with a high degree of ownership & independence. Responsibilities \u2022 Own strategy and roadmaps for ongoing development of the Compliance Operations platform \u2022 Translate deep understanding of global product security regulations & Product Security Office needs into value-add features and tool capabilities \u2022 Engage with stakeholders, partners, consultants, industry experts, and researchers to validate hypotheses & gather ideas \u2022 Drive successful feature launches in partnership with engineering, QA, SMEs, and user enablement teams. This may include hands-on involvement in design, trade-off decisions, demoes, knowledgebase collateral, training, etc. as needed \u2022 Pull, analyze, and communicate data to inform decision-making, create fact-based narratives, identify improvement opportunities, and root-cause complex issues \u2022 Lead and contribute to cross-functional working groups solving some of Keysight\u2019s most complex and broad-reaching product security challenges \u2022 Manage expectations, communication, and conflict resolution across stakeholders at multiple levels, from peer-partners to executive sponsors \u2022 Conduct primary and secondary research to identify opportunities for optimization, simplification, and automation \u2022 Manage KPIs related to your product health, development velocity, adoption / usage, etc.; empower operations teams to manage their own operational metrics, grounded in data stored within your platform \u2022 Contribute to team process improvement & prodOps maturation projects Qualifications \u2022 Bachelor's or master's degree in information systems, computer science, engineering, or related STEM field. \u2022 7+ years of experience in product management, program management, and/or leading enterprise-level cross-functional initiatives \u2022 Deep understanding of regulatory operations, compliance assurance, "
+  },
+  {
+   "id": "jsearch:ZkozSklUc1V2SkhyUTlqVUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVXRDYlV4blNEVlVTbVZQZHpGRlkwUlpaVTFYZFV0VWFuTTRUMEl6YTBwME9GcDRUa2hVY1VZdGJWTnJVbXB4WmxGaU5XRjFVbUkxVW5OS1lYQTJTREJXU21SbFZuaEZaMXBOVFhoMFJqZEtkSFUwTFdGWmNIZFJjeTAwT1ZsRVNrOHdZa3hHWjFremExRnhlRlZ3WlhKc1UwUjJNSEpVY3pNd1l6UnBRWGM0UW5SNk5IZ1NGMnN5TkZaaE5XbDJTbVpxVkd0UVNWQnBiMkZEY1VGUkdpSkJTRTR3UlRkSVEyNVFkVEUwZFc1UWJYTnJZbXR2WmxSTmJIZEVkVXQyY3kxQjoyZDcwODBkNQ",
+   "source": "jsearch",
+   "publisher": "Ladders",
+   "title": "Sr. Product Manager, Innovation",
+   "company": "frontdoor, Inc.",
+   "location": "Anywhere",
+   "remote": false,
+   "url": "https://www.theladders.com/job/sr-product-manager-innovation-frontdoor-inc-virtual-travel_90181720",
+   "posted": null,
+   "salary": "",
+   "description": "Responsibilities Summary: The Senior Product Manager, Innovation / Agentic Commerce will lead the strategy, discovery, development, and commercialization of experiences that enable artificial intelligence agents to acquire, renew, negotiate, modify, and cancel home-service plans on behalf of customers. As a key member of the Agentic Commerce team, this role will define how Frontdoor's agentic platform safely connects with personal AI assistants and other third-party agents while protecting customer trust, pricing discipline, brand attribution, and the economics of the business. The role will translate emerging agentic-commerce capabilities into a prioritized innovation roadmap spanning product discovery, quote and comparison, enrollment, renewal, retention, cancellation, consent, identity, approvals, and human escalation. Working in partnership with the Innovation Team, Legal, and External Technology Partners, this leader will launch controlled experiments, measure commercial impact, and build reusable capabilities that can scale across platforms and create new acquisition channels and business models. \u2022 Lead the Agentic Commerce product vision, strategy, roadmap, and measurable outcomes across acquisition, renewal, retention, negotiation, cancellation, and reactivation. \u2022 Define agent-to-agent customer journeys that allow authorized personal AI agents to research plans, request quotes, compare coverage, purchase or renew protection, negotiate within approved parameters, and initiate cancellation or save flows. \u2022 Translate commercial policies into product requirements, including eligibility, pricing, approved offers, customer disclosures, delegated authority, consent, approval thresholds, auditability, and human escalation. \u2022 Identify and define new acquisition and retention propositions for agent-originated demand. \u2022 Work with Engineering and Architecture to define reusable Agent Gateway capabilities, APIs, event models, capability manifests, authentication, and orchestration patterns that support multiple external AI platforms. \u2022 Lead discovery and design-partner engagements with companies such as Meta, Google, Amazon, OpenAI, emerging agent platforms, and OEM/Vendor platforms without creating dependence on any single partner. \u2022 Develop product requirements and acceptance criteria for plan discovery, quote, purchase, renewal, negotiation, cancellation, payment authorization, status updates, exception handling, and customer confirmations. \u2022 Establish clear hypotheses, pilot designs, success metrics, and go/no-go criteria for proofs of concept and production pilots. \u2022 Collaborate with Legal, Privacy, Security, Compliance, and Responsible AI partners to ensure customer identity, authorization, data minimization, disclosure, recurring-charge approval, and recordkeeping requirements are incorporated from the start. \u2022 Create executive-ready recommendations that clearly communicate customer value, business economics, strategic risk, technical readiness, and investment needs. \u2022 Define operating rhythms and decision rights across Innovation and enterprise delivery teams, proactively resolving dependencies that slow sandbox, integration, pilot, and production work. \u2022 Maintain a platform-first approach so that capabilities created for one partner or use case can be reused across channels, brands, products, and future business models. \u2022 May assume other duties as assigned. Qualifications Required Skills \u2022 7+ years of product management, digital commerce, platform product, insurance, subscription, fintech, marketplace, or related experience, including ownership of complex cross-functional products. \u2022 Extensive knowledge of generative AI, agentic systems, large language models, APIs, identity and authorization, tool calling, data privacy, and human-in-the-loop controls. \u2022 Ability to convert ambiguous market shifts and emerging technology into clear product strategies, roadmaps, hypotheses, requirements, and business cases. \u2022 Demonstrated "
+  },
+  {
+   "id": "jsearch:OTFBZWtlNFE3NXZZVmxWNUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV1ZqVVhwa1prSlJhSEJ6VkhOTGNHWmZTVmxXU1Y5c2RubzRRVVJvZVZSQ1ZTMU1YMmxMYXpZM1lXbGhjRWhtZG1kTlRsQnlWR2MyVUVSRWVGUlhVbEp5WkUwMU5XWnFhWFJrV1VsTWRXbFRNVUl4YmpaZlFUUlRjMGxNYVVaWlFXMXVOR2QyY21sd2JHWnllRTV3Ymxnek5FUjFSbEZtZGt0d05WUkxRMk5GTlZsQmNtUVNGMnN5TkZaaE5XbDJTbVpxVkd0UVNWQnBiMkZEY1VGUkdpSkJTRTR3UlRkSE4zQnBZM3A1UzJWVVF6ZGhWRlphZW0xbFVFYzFNbFUyYzIxUjo0NGM2MGYwNQ",
+   "source": "jsearch",
+   "publisher": "ZipRecruiter",
+   "title": "[Senior/Principal] Product Manager, AI Product Operations & Enablement",
+   "company": "Macmillan",
+   "location": "Anywhere",
+   "remote": false,
+   "url": "https://www.ziprecruiter.com/c/macmillan/Job/[Senior-Principal]-Product-Manager,-AI-Product-Operations-&-Enablement/-in-New-York,NY?jid=c93a38e9fd3afb27",
+   "posted": null,
+   "salary": "",
+   "description": "Macmillan is one of the Big 5 Publishers, home to imprints including Farrar, Straus and Giroux, St. Martin's, Flatiron, Celadon, Henry Holt and Tor. More of what we build now faces readers, authors, librarians and booksellers directly, and AI is changing how fast a small team can build, test and learn. We want to be at the forefront of that change, not catching up to it. This is a rare opportunity to help shape how a product and engineering team works in the AI era, and to make sure the time it saves goes into getting closer to our customers. This is a role for someone who is already building with AI, in their work and beyond it, has a clear point of view on where it's going, and knows when to experiment and when to invest in getting the foundations right. A link to something you have built (GitHub, a demo, or a write-up) that changed your or your team's workflow is required. If it's private, tell us and be ready to show us. In a few sentences, also tell us your point of view on how product management will evolve in 18 months. THE ROLE As a [Senior / Principal] Product Manager, AI Product Operations & Enablement, you will build what makes Macmillan's product team work better in the AI era: the agents, skills and loops the team relies on every day, and, in partnership with engineering leadership, some of what engineering relies on too. You will own what you build (its roadmap, its quality, and whether it actually makes us better) and bring a strong point of view on how product management works when AI is part of every step. You will report to the VP of Product. This role is new, and it will change. What it looks like in a year will depend partly on you. We are looking for someone who wants to help define it, is comfortable when the ground moves, and has opinions about where it should go next. The goal is not more output. It is more time with customers, better decisions, and faster, measured learning. Some of what you build will be an experiment: try it this week, keep it if it works. Some will become something the team depends on every day, and that needs more care: tested, versioned, and built to last. Part of the job is knowing which is which, and moving things from one to the other. This is a product management role. It is not project management or a training role, and it is not building models or core AI infrastructure: we build on leading models and tools, and put them to work. We do not expect candidates to match every qualification below, but the first three are essential. What You'll Do: \u2022 Shape how we work: bring a point of view on how product works when AI is part of every step, from intake and shaping to decisions, launches and look-backs, and build what supports it. \u2022 Find what to build: study how product managers, designers and engineers actually work, find where time and judgment are lost, and decide which agents, skills and loops to build, adopt, buy or skip. \u2022 Build them: agents, skills and loops that turn a raw request into a sharp problem, synthesize customer research, prepare launches, review specs and keep status current. Thought partners, not autopilots that produce more documents. \u2022 Build customer feedback loops: bring signal from research, support contacts and reviews to the team automatically, so customer evidence reaches decisions faster. \u2022 Run it like a product: version it, test before release, roll out in stages, keep a changelog, roll back when something breaks, and retire what isn't used. Keep a portfolio view of what is an experiment, what is a team tool, what is a shared workflow, and what could become a product in its own right. \u2022 Prove it works: lightweight evals and real usage data, and a clear read on how the team's speed and quality change. \u2022 Build the guardrails: permissions and review for anything that touches sensitive business data, such as royalties, contracts and rights, with Legal and Security. \u2022 Make it stick: coach, teach and run office hours, work with engineering leadership on engi"
+  },
+  {
+   "id": "jsearch:M0plbWJQNlZYdlRoYWtaMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa0p2WkRObmN6aExPWEZpZUhwSVFuRTRTbEJoYjJwRVFrWnZVVmR2Y0VSdldGVkJTME5DTVdwRFJXRnFlRXR0VkdsdWRXdHlWRk13YVhGUFRrTlpSM2hwT0Y4eGQwZzBWMmhFZVV4dmFGUm5SWFl5WkRNM2RUZERSMWRQUm5velVqaEdOSE4zWnpkNk5GUmFlblJTYURWaFZFNXVkazFzVm0xUVFUUlBTRGh0WlZvMFNqZ1NGMnN5TkZaaE5XbDJTbVpxVkd0UVNWQnBiMkZEY1VGUkdpSkJTRTR3UlRkSVlsSTRkbXhSZVhWVGJsTmhZMDExTWsxcWNGOUNUVU4wTkVwMzpiYzM1ZTI1NQ",
+   "source": "jsearch",
+   "publisher": "EU Remote Jobs",
+   "title": "Sr Product Manager \u2013 KYT / Travel Rule",
+   "company": "Kraken",
+   "location": "Anywhere",
+   "remote": false,
+   "url": "https://euremotejobs.com/job/sr-product-manager-kyt-travel-rule/",
+   "posted": null,
+   "salary": "",
+   "description": "BUILDING THE FUTURE OF OPEN FINANCE Payward \u2013 the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks \u2013 has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world\u2019s longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients. The Risk Product team builds the fraud, transaction monitoring, and Travel Rule capabilities that keep Kraken\u2019s platform secure, compliant, and trusted. Within Risk, the KYT and Travel Rule team owns the transaction and blockchain monitoring infrastructure that surfaces illicit activity, the tuning that keeps it accurate, and our Travel Rule implementation. The team partners closely with Engineering, Design, Compliance, Legal, and Operations to make sure our controls are effective, explainable, and scalable. THE OPPORTUNITY \u2013 Own the product vision and delivery for transaction and blockchain monitoring (KYT) and Travel Rule, translating the needs of Compliance, Legal, and Operations into a clear, prioritized roadmap for Engineering. \u2013 Partner directly with Compliance, Legal, and Operations to gather and validate requirements before work is scoped, so that specs reflect what the business and regulators actually need. \u2013 Effectively and ruthlessly balance trade-offs between risk cover and business growth. \u2013 Lead sensitivity and threshold tuning: define how we measure detection efficacy and false positives, run experiments, and make clear tradeoffs between risk coverage, operational load, and client friction. \u2013 Own Travel Rule implementation end to end, from interpreting requirements and selecting partners and protocols to launch and monitoring across jurisdictions. \u2013 Create specs and prototypes precise enough that Engineering can build from them without repeated back-and-forth, and sequence dependencies so foundational work happens before the work that depends on it. \u2013 Drive day-to-day execution: unblock engineers quickly, keep commitments on deadlines and scope, anticipate problems before they materialize, and follow up on gaps surfaced during build-outs and testing. \u2013 Set goals, metrics, and KPIs for KYT and Travel Rule so the performance of our products is clear over time, and track the regulatory, blockchain analytics, and threat landscape to inform strategy. WHAT YOU BRING \u2013 Proven experience as a Product Manager (4+ years, including 2+ on risk, compliance, monitoring products, or Travel Rule) owning a technical, data-heavy product area. \u2013 Hands-on experience with transaction monitoring, KYT, AML, or fraud detection systems. \u2013 Experience tuning detection systems with data, balancing coverage against false positives and operational cost. \u2013 Experience partnering directly with Compliance and Legal to translate regulatory requirements into scalable technical solutions, ideally including Travel Rule. \u2013 Strong technical acumen and a track record of delivering complex products with Engineering, including data pipelines and monitoring infrastructure. Familiarity with blockchain analytics tooling is a plus. \u2013 Strong follow-through: a demonstrated habit of resolving blockers quickly and being reliably responsive when the team is stuck. \u2013 Alignment with Kraken\u2019s mission to accelerate the global adoption of crypto. Professional experience at a crypto exchange, fintech, or payments company (fiat funding, on/off-ramp rails) and personal conviction in crypto are preferred. Unless a specific application deadline is stated in the job posting, applications are accepted on an ongoing basis. Please note, applicants are permitted to redact or remove information on their resume that identifies age, date of birth, "
+  },
+  {
+   "id": "jsearch:bzc5cWNoTm52am5Jemd2TkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVXRCUTBVNVF6ZzVRbFZsTkRGbldHSk9UemhUUjNWSVVtRTVSVkpTUjFGZmJEQXhVR3hJYmpsVk9HOXZUREJ3VDFGalFuaFZOSFU0TW1kblVHOVZVbEp5Y0VGSk9DMVlPVlJ4U2xkR01Xd3RhSGRpV1c5WlVURTFXV0pVVmkwdGFsVTBNRzVYTWpKQ1FsOXNkR2Q1ZDBoMGVHbFZabWhmUWtSNVVVMTVTM2hwU1V4UlNsZ1NGMnN5TkZaaE5XbDJTbVpxVkd0UVNWQnBiMkZEY1VGUkdpSkJTRTR3UlRkSFRFbE9OVUZDTFdReGFHMUNkV2MxVkhFNWRXUkZaVTVFUzFWUjplODFhNzEzZg",
+   "source": "jsearch",
+   "publisher": "LinkedIn",
+   "title": "Senior Digital Product Manager (Remote NY, NC, AZ)",
+   "company": "First Citizens Bank",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://www.linkedin.com/jobs/view/senior-digital-product-manager-remote-ny-nc-az-at-first-citizens-bank-4498287657",
+   "posted": null,
+   "salary": "",
+   "description": "Overview This is a remote role that may be hired in only in North Carolina, New York, or Arizona. The Enterprise Digital team is transforming how clients and bankers engage through innovative digital experiences across commercial banking. We are focused on delivering secure, intuitive, and scalable solutions that support client onboarding, compliance, servicing, and regulatory workflows. The Digital Product Manager is responsible for coordinating strategic initiatives, enabling organizational readiness through training and communications, and ensuring client needs remain at the center of product evolution. The role requires strong stakeholder management, cross-functional collaboration, and the ability to influence decisions across a complex enterprise environment. Additionally, this position supports continuous improvement efforts through customer feedback analysis, production issue management, and partnership with Agile delivery teams. This is an excellent opportunity for a product leader who thrives in a fast-paced environment and is passionate about delivering exceptional digital experiences for commercial banking clients. Responsibilities & Qualifications Duties & Responsibilities: \u2022 Manage and support multiple digital products across the commercial banking portfolio, ensuring alignment with business objectives and client needs. \u2022 Partner with stakeholders across Sales, Operations, Compliance, Risk, Technology, and Product organizations to influence product strategy, priorities, and execution. \u2022 Collaborate closely with Agile delivery teams and Product Managers to understand upcoming changes, features, and strategic initiatives. \u2022 Develop and deliver training programs, user enablement materials, and adoption strategies for major product launches and enhancements. \u2022 Lead release communication activities to ensure stakeholders and clients are informed of new capabilities, enhancements, and operational impacts. \u2022 Analyze client feedback received through Medallia and other channels, identify trends, and recommend actionable improvements to enhance customer experience. \u2022 Produce recurring product performance, customer experience, and feedback metrics for leadership and stakeholder review. \u2022 Serve as an escalation point for active client issues, coordinating cross-functional teams to drive timely resolution and communication. \u2022 Support product testing, validation, and release readiness activities, including serving as backup for other Product Managers when needed. \u2022 Facilitate alignment among stakeholders on product direction, design decisions, business requirements, and strategic roadmap initiatives. Position Specific Skills \u2022 Strong product management experience supporting multiple enterprise digital products in a regulated financial services environment. \u2022 Exceptional stakeholder management skills with the ability to build partnerships and influence decisions across diverse organizations. \u2022 Expertise in developing and executing training, change management, and communication strategies for large-scale digital initiatives. \u2022 Strong analytical skills with experience interpreting customer feedback, identifying trends, and translating insights into product improvements. \u2022 Experience creating executive-level metrics, dashboards, reporting, and business performance updates. \u2022 Working knowledge of Agile methodologies and product delivery processes, including collaboration with scrum teams and Agile pods. \u2022 Familiarity with tools such as Jira, Confluence, Figma, Visio, and other product management and collaboration platforms. \u2022 Ability to coordinate user acceptance testing, release validation, and production readiness activities across multiple initiatives. \u2022 Understanding of digital banking platforms, compliance-related workflows, client servicing solutions, and enterprise application ecosystems. \u2022 Excellent verbal and written communication skills with the ability to translate complex business and technical concepts for diverse audie"
+  }
+ ]
+}
