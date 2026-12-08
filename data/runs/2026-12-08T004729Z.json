@@ -1,0 +1,399 @@
+{
+ "run_id": "2026-12-08T004729Z",
+ "run_at": "2026-12-08T00:47:29.545897+00:00",
+ "date": "2026-12-08",
+ "source_counts_after_filters": {
+  "jsearch": 20,
+  "remoteok": 4,
+  "weworkremotely": 46,
+  "adzuna": 0,
+  "builtin": 0
+ },
+ "new_count": 7,
+ "diagnostics": {
+  "jsearch: product manager in Toronto, ON (ca)": {
+   "returned": 18,
+   "kept": 10,
+   "error": null,
+   "rejected_by": {
+    "title": 8
+   },
+   "rejected_samples": [
+    "[title] Product Builder | BioRender | Toronto, ON, Canada | 2026-12-06T00:00:00+00:00",
+    "[title] Manager, Product Transitions & Process Optimization | Connor, Clark & Lunn Financial Group (CC&L) | Toronto, ON, Canada | 2026-12-06T00:00:00+00:00",
+    "[title] Chef de Produit D\u00e9veloppement Senior (H/F) | Grass Valley | Toronto, ON, Canada | 2026-12-06T00:00:00+00:00",
+    "[title] Retail Product Operations Lead | Indigo-Books- | Toronto, ON, Canada | 2026-12-06T00:00:00+00:00",
+    "[title] Growth PM, Activation & Onboarding for SMBs | Relay | Toronto, ON, Canada | 2026-12-07T00:00:00+00:00",
+    "[title] Associate Manager, New Concepts (Product Development) | HelloFresh | Toronto, ON, Canada | 2026-12-07T00:00:00+00:00",
+    "[title] Sr. Product Owner, Trading & Market Data | Royal Bank of Canada | Toronto, ON, Canada | 2026-12-07T00:00:00+00:00",
+    "[title] Ing\u00e9nieure/ Ing\u00e9nieur production | Capgemini | Toronto, ON, Canada | 2026-12-06T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "product manager in Toronto, ON",
+     "cursor": "EvcGCrcGQUREYldlYWIwSnRQMEF5blVlR2VEbHdRdzB3dmxEdWFKN2xxMGNmR19IQS1HQmxwZGhvdTJoUkJuUFdJWWNWc3l5TExuMTJnUC00eVNoeENaRnRTcXM3SzdNNm1selAxVktXOEVOb2RQOGk3U2tyZmllcFdaTjBNOGFRN3JmTmx4SENTSmpSX25PT2xOM2d5SV9XYlJKRmxJLXpmVzhBc0RKVEMtRFEzMVlMTi1uR3pfaDZlclZ0am9sNGF5TEsySFZZcmR5TUtGdWFIMXl0V0VCcjA2WnllRzUwSk93SVhrWFJiRUpVR0M5VUd0dFV5UGp3OHEtbDRyb1pfU2M5OTZ6VndNSi1hbVUtaW1LYUtjd1VuYzdWWTVwaG5odFduNEtKeG0zLU9GWTV2WnpSeUNPNVlIVERreVFLTmY5UFJHR1ZvcTVtdnhpTVI4dXFuUlJaX0NfNjhKcmdxWWZwQ01yX2I5bksyZE9Hd3BtaDJCN2VweE5qdFQ0OGRETFhjQ3NyX2Vwc1A0dmozYmhvaDV0eEhZVzVGbnVoVWcwLWw4bldzOHh2SHg2U3JONW5HSWR6VnIwR0l3alJ5U0ZYemx5VXotYXBadjE0bnpTUlgxdklZX0VRV1VfWjZsTEU5cXZ1Vi1UMm9sSjRTZG5ieDlaa3lUSFpsT0w3VEVFSjhkUzhOXzNtUjRDRVgySGozeVZZbElQbnJ2MlpLRFNVVVgxUERzeldfcDRGNE9EWW1LWjV4Uk95UXcwN25XaER5aEduMk5DUWFpZ094RTJUWkNWbU12WUxOLWRlSjV1VmtZVEJTMHBPN0NKNU1yZkhvcTdoTERLeVZ0WW1qbmQwaVg1QkRnekFqdUd3ekY1eGZBd3UyWGJMQVJpSlhkMkE5WjFZUGRTV0labHBRckpVSGRibkV6T256amUwdDE2b1d2bXo0S1Y4Q010dFB2Y3Bhdk5vWFNpUzBZZ3d3WGQ5Wmpxa09tS3IxU2lnNlJiX0tEazROYlV1TnZBUlRSaTdYZk1iU1hVRHJLeEZ4bDRGUzA5TEhTZnBCVVNDeGdSYllmVVpxcFJXNjZNTFNVZnFCN0F0VklKZxIXb2xNWGE4N0lCZk9oMXNRUHlPM3VpQXMaIkFITjBFN0ZacTlERlIzZ0xoR2MzMkl4bGtJV1NYLTN1ZXc",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "ca",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10,
+    8
+   ]
+  },
+  "jsearch: remote product manager Canada (ca)": {
+   "returned": 9,
+   "kept": 2,
+   "error": null,
+   "rejected_by": {
+    "location": 4,
+    "title": 3
+   },
+   "rejected_samples": [
+    "[location] Responsable produit / Product Manager | OPAL-RT TECHNOLOGIES India Pvt. Ltd. | Montreal, Quebec, Canada | 2026-12-06T00:00:00+00:00",
+    "[title] Associate Product Builder, AI Marketing Product \u00b7 Full-Time Vancouver, CA \u00b7 Remote \u2192 | Yokegtm | Vancouver, BC, Canada (Remote) | 2026-12-06T00:00:00+00:00",
+    "[title] Market Manager New Toronto \u00b7 Remote | A Consultant | Toronto, ON, Canada (Remote) | 2026-12-07T00:00:00+00:00",
+    "[title] Product Marketing Manager, Infrastructure Platforms (Remote - Canada, select locations) | IllTip | Winnipeg, MB  (+1 other) (Remote) | 2026-12-06T00:00:00+00:00",
+    "[location] Principal Data Product Manager | GetFlexJobs | Netherlands | 2026-12-06T00:00:00+00:00",
+    "[location] Product Manager, AI-First EdTech | GetFlexJobs | South Africa | 2026-12-06T00:00:00+00:00",
+    "[location] [Remote] Senior Product Manager (2x YC founder mentorship) | GetFlexJobs | Australia (Remote) | 2026-12-06T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "remote product manager Canada",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "ca",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    9
+   ]
+  },
+  "jsearch: senior product manager (us, remote)": {
+   "returned": 10,
+   "kept": 8,
+   "error": null,
+   "rejected_by": {
+    "aggregator": 1,
+    "title": 1
+   },
+   "rejected_samples": [
+    "[aggregator] Remote Product Manager Jobs Worldwide | JobsHives | Anywhere (Remote) | 2026-12-06T00:00:00+00:00",
+    "[title] Sr Manager Product Support | Harris | Anywhere | 2026-12-06T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "senior product manager",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "work_from_home": true,
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "us",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10
+   ]
+  },
+  "remoteok": {
+   "returned": 99,
+   "kept": 4,
+   "error": null,
+   "rejected_by": {
+    "title": 95
+   },
+   "rejected_samples": [
+    "[title] Senior Integration Engineer | \u00c5\u008cURA | US Only (Remote) | 2026-12-07T00:40:04+00:00",
+    "[title] Staff AI Engineer - Grafana AI/ML | Sweden | Remote | Grafana Labs | Europe (Remote) | 2026-12-07T00:00:06+00:00",
+    "[title] Senior Security Engineer AI and Cloud | SimSpace Corporation | Remote | 2026-12-06T16:00:27+00:00",
+    "[title] Software Engineer | BHG Financial | Remote, Florida | 2026-12-06T16:00:20+00:00",
+    "[title] Quality Assurance Engineer (Enterprise Solutions) | CFRA Research | Asia (Remote) | 2026-12-06T15:40:04+00:00",
+    "[title] Sr. Product Designer | Tithely | US Only (Remote) | 2026-12-06T15:20:07+00:00",
+    "[title] Data Scientist, Equity Research | CFRA Research | Asia (Remote) | 2026-12-06T14:40:06+00:00",
+    "[title] Staff DevOps Engineer | ProphetX | US Only (Remote) | 2026-12-06T14:20:09+00:00"
+   ]
+  },
+  "weworkremotely": {
+   "returned": 221,
+   "kept": 46,
+   "error": null,
+   "rejected_by": {
+    "title": 129,
+    "too old": 46
+   },
+   "rejected_samples": [
+    "[title] Procurement Manager, Procurement Integrations | agiloft | USA Only (Remote) | 2026-12-07T22:20:08+00:00",
+    "[title] Sales Engineer | Instacart | Anywhere in the World (Remote) | 2026-12-07T18:33:12+00:00",
+    "[title] Senior Software Engineer, Home Lending | Upstart | Anywhere in the World (Remote) | 2026-12-07T18:31:33+00:00",
+    "[title] Security Technology Deployment Specialist | Anthropic | Anywhere in the World (Remote) | 2026-12-07T18:31:33+00:00",
+    "[title] Partner Solutions Engineer, Ecosystem | Stripe | Anywhere in the World (Remote) | 2026-12-07T18:31:27+00:00",
+    "[title] Production Coordinator | CommonLit | USA Only (Remote) | 2026-12-07T10:20:06+00:00",
+    "[title] Senior UI/UX Designer | Intermedia | Europe Only (Remote) | 2026-12-07T09:20:05+00:00",
+    "[title] Project Manager - AI Launch Manager | Intermedia | USA Only (Remote) | 2026-12-07T09:00:07+00:00"
+   ]
+  },
+  "builtin search 1": {
+   "returned": 0,
+   "kept": 0,
+   "error": null,
+   "rejected_by": {},
+   "rejected_samples": [],
+   "http_status": 200,
+   "links_found": 0
+  },
+  "builtin job pages": {
+   "returned": 0,
+   "kept": 0,
+   "error": null,
+   "rejected_by": {},
+   "rejected_samples": []
+  }
+ },
+ "jobs": [
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/tailscale-product-manager-workload-connectivity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Product Manager, Workload Connectivity",
+   "company": "Tailscale",
+   "location": "Anywhere in the World (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-workload-connectivity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-07T18:33:24+00:00",
+   "salary": "",
+   "description": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. About the Role We're hiring a Product Manager to own Tailscale's Workload Connectivity product area \u2014 making it effortless for applications, services, and infrastructure to securely connect to the resources they depend on. Networks are increasingly made up of machines talking to machines. CI/CD pipelines, Kubernetes workloads, AI agents, and cloud services all need secure connectivity, often across environments and without human intervention. Tailscale provides the building blocks for these connections. Your job is to turn them into a cohesive product experience and a standalone line of business. You'll own the product strategy across several key areas: Kubernetes operator: Making Tailscale a natural part of Kubernetes infrastructure, enabling secure connectivity to and from clusters. Ephemeral workloads: Enabling CI/CD runners, containers, and automated jobs to securely connect at scale. Agent connectivity: Enabling AI agents to securely connect to the tools, services, and private infrastructure they need to operate. Cloud and infrastructure integrations: Making Tailscale easy to deploy and operate within the cloud platforms and infrastructure tools developers already use. Workload Connectivity as a business: Defining how machine-to-machine connectivity is packaged, measured, and monetized independently of traditional user-based VPN subscriptions. You'll work closely with engineering, design, and go-to-market teams to make Tailscale the obvious choice for workload connectivity, from a developer's first integration to production deployments at scale. Key Responsibilities Own the vision, strategy, and roadmap for Workload Connectivity, including Kubernetes, ephemeral workloads, agent connectivity, and cloud integrations. Define the end-to-end developer experience for connecting workloads, from authentication and deployment through monitoring and troubleshooting. Drive the Kubernetes operator roadmap and establish reference architectures and integrations for common cloud-native connectivity patterns. Partner with product, engineering, operations, and go-to-market teams to develop workload connectivity pricing and packaging, driving adoption and revenue growth. Define and own success metrics for workload adoption, activation, retention, and revenue, using data to guide product investments. Build deep customer insight by working directly with developers, platform engineers, and infrastructure teams. Collaborate across product teams on shared foundations, including identity, access controls, networking, and developer tooling. What We Are Looking For 7+ years in product management, with experience owning developer-facing infrastructure products such as cloud platforms, Kubernetes tooling, CI/CD systems, or developer platforms. Strong technical fluency in cloud-native infrastructure, including Kubernetes, containers, networking, infrastructure automation, and workload identity. Experience building products for developers and platform engineers, with a strong appreciation for APIs, documentation, and operational experience. Demonstrated ability to own a product area "
+  },
+  {
+   "id": "jsearch:clZVc1cxbDdXYmszc0VmNEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVlpqUkRCa1NFSlFWVjlOYkc5VVJtUm1TazgyZWpGVFprUkpRalE0VVZWc1YzTTRaRk5zYVhWd1MwNXBjSEpWZERKM09VSXdVVGxWYTFjd2QzaFJlRWRMY0haSFZuQjZSR1JqVVVwS2RYUlpTWFUzTFZOR04zZEJSelpGVm05ZldGUkJiMVpuY0hwa2JGaERhMUp5TVhGbldIbHlUemxPVEhZMGVsVmlkVEF6YnpOSGR6VVNGM0ZXVFZoaE9XRk5RMDlQV1doMlkxQnFOWEZ0YVVFd0dpSkJTRTR3UlRkRmRWTjJjRXhqTmw5bE5XUXRTbk53WXpoWmIwSnBOM1J6TTFOUjphZmU4ZWQyNw",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Senior Product Manager, Book Discovery & Reader Experiences",
+   "company": "Macmillan",
+   "location": "Anywhere",
+   "remote": false,
+   "url": "https://www.jobleads.com/us/job/senior-product-manager-book-discovery-reader-experiences--new-york--eaf40b70c25af562072694419bea700cb",
+   "posted": "2026-12-07T00:00:00+00:00",
+   "salary": "",
+   "description": "Macmillan is hiring a Senior Product Manager, Reader Experiences, to build products that connect readers with stories they will love. The role owns the roadmap for existing reader products, identifies new opportunities, and takes concepts from discovery and validation through launch, measurement, and improvement. You will work with imprints and teams across editorial, marketing, publicity, commerce, author products, and engineering."
+  },
+  {
+   "id": "jsearch:MWdiRURoay1iejlfUjE3YkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbWR6UjBKQ1JHVkxObVZTV0hwMVdHVjNOMk5TY0ZFdFkxaElSMDUzVVROclJXcDJXRmxCTVRobU4wUkxVMEl5TVVFeFJEWjJjM052VkVKclZtMDVNbXcyUTBOU00wMUJRMUpMU0ZkQllsSlRkV2xtYUZCd1V6bElYMmcyTmpsV01sYzJlVW94U2taME4wRXdXVlJ1WTBOSmRYaHFhVkZaY2kxMVJHNW9WVjlxUlV0UFp6Y1NGMjlzVFZoaE9EZEpRbVpQYURGelVWQjVUek4xYVVGekdpSkJTRTR3UlRkRlprMWlObVZmWTBsb2VXSjRVRlpRWW5aMldYVTBWR2R0VUU1QjoyNjI3MTUzZg",
+   "source": "jsearch",
+   "publisher": "Recruit.net",
+   "title": "Remote Product Leader, APIs & Data Integrations",
+   "company": "Vena Solutions",
+   "location": "Toronto, ON, Canada (Remote)",
+   "remote": true,
+   "url": "https://www.recruit.net/job/product-leader-apis-data-integrations-jobs/84027A605A93AC2A",
+   "posted": "2026-12-06T00:00:00+00:00",
+   "salary": "",
+   "description": "Vena is seeking a Product Manager, Integrations to lead the strategy, vision and roadmap for APIs and data integrations. The role works closely with product, engineering, design, sales, marketing, customers and partners. It calls for product management experience, knowledge of APIs, ETL pipelines, iPaaS tools, agile development and data research. The position is full time and can be based in the Toronto office, hybrid, or entirely remote within Canada. #J-18808-Ljbffr"
+  },
+  {
+   "id": "jsearch:SjJSd2ttZWtmMWVGQm0xSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbDh3T1MxU1p6bFBRVGhsZEU0eFJHcHhOSFpEUjFabFdVTmZVMmc0UTBwb1dFZHRUMFZSU1ZoTk1EbFVaelZhWldGNmVHMXJNSEJVUkhWbVJYUXpkR2xSYWxFNU1VRTFaVzlYTXpCWFZHWXpXRXhxVmtKcU1EZzRZMVJ3TjBwSllWRlFWVGhoVmpCVlNWVXlMVEkyVURZM2RUQnlSMnRrTlZRMWRVWnpRbEJWWjBka2MwOFNGM0JHVFZoaE9UWnpUSEpmTFhCMFVWQm9aRWRYZVZGUkdpSkJTRTR3UlRkSFpWSkxSR1JUY0ZKQllVdEZTVTFwTWpKNmNsZFNUbVpJTUVwMzowY2Q3YTcwNw",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Echo MS+ Product Lead \u2014 Drive Mass Spec Platform Launch",
+   "company": "SCIEX",
+   "location": "Vaughan, ON, Canada",
+   "remote": false,
+   "url": "https://www.jobleads.com/ca/job/echo-ms-product-lead-drive-mass-spec-platform-launch--vaughan--e6090118ea9bc4e18ececd2895ce21416",
+   "posted": "2026-12-06T00:00:00+00:00",
+   "salary": "",
+   "description": "SCIEX, a Danaher operating company, seeks a Senior Product Manager for Echo MS in Toronto to own the Echo MS+ product strategy, roadmap, and lifecycle. You will translate customer needs into requirements and launch-ready solutions to drive success in high-throughput screening. You will partner with R&D, Digital Software, and Market Vertical Units to develop business cases, pricing, and launch readiness, while coordinating with marketing and regional teams to ensure adoption and ongoing product Qualifications \u2022 Bachelor's degree in chemistry, biochemistry, analytical science, engineering, or related field (advanced degree is a plus). \u2022 5+ years in product management, applications, or technical marketing for mass spectrometry or analytical instrumentation. \u2022 Knowledge of mass spectrometry workflows and drug discovery applications (high-throughput screening, ADME, or QC). \u2022 Experience owning a product through stage-gate development including ROI and launch readiness. \u2022 Experience managing OEM/supplier relationships, pricing, and agreements for instrument systems. Responsibilities \u2022 Own Echo MS+ product strategy, roadmap, and lifecycle from concept to launch. \u2022 Define specifications and data processing needs in collaboration with R&D and other units. \u2022 Lead pricing, supply, and contract terms, and drive product health and adoption. \u2022 Collaborate with marketing, vertical units, and regional teams on launches and reference accounts."
+  },
+  {
+   "id": "jsearch:U01BekxKekNVSTNVMXdicUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa0pLWnkxV2VFWkhVazlEUW1KMmJqVmZMVm8yV2taVk5ESnVWM3BZZG1kbk1tdExMV2RzVDNsUVdWQnhkWGxSVFhaVVRXZE9lamxITkZOelVHcFNkRFZwVWtWc1NGVXRWRmMwZFdOVFpqQjZRekZQU21KMmJVcFZaMjV4VlZjNFgxTTVWQzFDTjJNemJXWjBUbWhCUTNCa1pqVlJhVkk1YkdWcFRIVkRPR2xtVTA0MlRrZ1NGM0ZXVFZoaE9XRk5RMDlQV1doMlkxQnFOWEZ0YVVFd0dpSkJTRTR3UlRkRmRXZFNVMGg2VWsxUFVETkdWSE5QTkRSRk5IUjROMWxOWVhSQjplMThhNjNiMw",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Remote Senior Product Manager: Data Observability & Dashboards",
+   "company": "Acxiom",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://www.jobleads.com/us/job/remote-senior-product-manager-data-observability-dashboards--columbus--ed3f248fa1609059aacbcee70cd9eb3ce",
+   "posted": "2026-12-06T00:00:00+00:00",
+   "salary": "",
+   "description": "Acxiom is seeking a Senior Product Manager to own execution for Observability capabilities\u2014metrics, benchmarks, context, and visualization\u2014across identity, data, activation, and measurement products. You will translate client and sales needs into buildable requirements and work daily with engineering and data science to deliver automated capabilities. A background in data products or marketing data is preferred. This is a remote/homebased role with primary location at Conway, Arkansas."
+  },
+  {
+   "id": "jsearch:UlRFS2d2VmV1N3E4eklnU0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXUzFyZEVKWlNHbzRjVW96Y2t0U09HcERUMU40UVhFM2RHSkdibTVUYVZadlRsRmtaMlI1YlRSVVVHMXpVRXRYU0ZVNVRGUkZhVTFFYkU5YVlVNXVObFZ2U3pkNmJWSTBTRlo0VVVwVFRXeEdkRWwxVmt4T1NUQlpSMkl0UWpobFowSkpabVJaVG5ab01EWlBhM1ptWlhKbE9HTnpjRmhTUzFkck5EaDRUWGhwUWxwYVRHTVNGM0ZXVFZoaE9XRk5RMDlQV1doMlkxQnFOWEZ0YVVFd0dpSkJTRTR3UlRkR2VUZDROVVZQVDFCeFZUSnNTbU5YTkVrM2NGTjVZWEp6T1VKbjpmMjQ1ODE4Mw",
+   "source": "jsearch",
+   "publisher": "Jobgether",
+   "title": "Senior Product Manager II, Platform",
+   "company": "Redox",
+   "location": "Anywhere",
+   "remote": false,
+   "url": "https://jobgether.com/offer/6b15017cbd1e5d52d399b797-senior-product-manager-ii-platform",
+   "posted": "2026-12-06T00:00:00+00:00",
+   "salary": "",
+   "description": "This is a fully remote job, the offer is available from: United States Redox is on a mission to accelerate healthcare\u2019s transformation with useful data. Redox Engine, a flexible interoperability platform, connects and powers real-time healthcare data exchange. With just one connection, data can be orchestrated across a growing network of 12,000+ systems and organizations, including 100+ electronic health record systems (EHRs). Redox processes over 1.2 billion messages per month across our health tech vendor, provider, payer, EHR, and life sciences customers. Opportunity & Impact: As a Senior Product Manager, you will be a key leader in reducing friction in healthcare integration and building the strategy for how our largest customers scale & build on the Redox platform. Our largest customers now run whole integration programs on Redox. They need to manage many organizations and environments, control access for people and agents, and report on performance without asking us. Systems integrators want to deliver Redox projects on their own, and partners want to resell Redox under their own brand. Customers also want cleaner, more usable data, and we partner with companies that normalize code sets and de-identify data to deliver it. As the Senior PM for Enterprise Platform, you will own the product strategy and roadmap that makes Redox work for these customers. You will report to the Director of Product and work closely with Engineering, Design, Marketing, Sales, Customer Success, and Security. This role is a unique blend of technical execution and strategic partnership and is ideal for a candidate who is comfortable moving from technical trade-offs with Engineering to shaping the go-to-market plan for a new data partner. What You Will Be Doing: Platform scale for health systems, payers, enterprise vendors, and systems integrators (50%) \u2022 Define what \"enterprise-ready\" means on the Redox platform for large health systems, payers, enterprise vendors, and systems integrators, and drive a multi-quarter strategic roadmap to close those gaps based on market opportunity & cross-functional buy-in. \u2022 Build out multi-tenancy so growing customers can run many organizations, business units, environments, and downstream clients on Redox, with clear data separation between them. \u2022 Expand role-based access control so customers and our partners can decide exactly who, and which agents, can see and change what across their data integrations. \u2022 Partner with Engineering on the platform requirements behind enterprise growth, such as tenancy, volume, reliability, and data segregation. Reseller and partner experience (25%) \u2022 Own the end-to-end experience for partners who resell or embed Redox, from onboarding through day-to-day operations. \u2022 Drive white-label and co-branded capabilities, including branded dashboards, partner-managed permissions, and single sign-on. \u2022 Define the partner operating model in product terms: who can see and configure what, how partners support their own customers, and where Redox stays involved. \u2022 Make systems integrators successful at delivering Redox projects for their clients without heavy support from our team. Data Enrichment Partnerships (25%) \u2022 Assume ownership of our existing data enrichment partnerships and grow their adoption and revenue. \u2022 Set the direction for how customers enrich their data on Redox, such as code set normalization and de-identification. \u2022 Build the roadmap for which data enrichment partners to add next, and how. What You Bring: \u2022 7+ years of product management experience, including B2B platform, API, or infrastructure products. \u2022 Experience building for enterprise buyers: multi-tenant architecture and administration, role-based access control, SSO, auditability, and the security reviews that come with large customers. \u2022 Experience with partner, reseller, OEM, or white-label products, or with channel partners such as systems integrators. \u2022 Experience making build versus buy trade-off decisions fo"
+  },
+  {
+   "id": "jsearch:djVsN1Nla1RKRmVlQ2ZjWEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWFJXTVdGZlNVZGZOV0Y2ZUhwVmVUUnJZbXhFVVhwTmRUUlJhVTVqVFhSTFNVTnpkVUpQZUd0V1ZVUlplREZpVHpaVFFVTnpORWRRU1hGQ1pGZ3hWMHBwVXpOb09GTjNSMFZYYUVKc1MxQmpOVFl4UjFCWlZuWnNXbHB5WWtWbk4xRk5iSFpOV1dGc1RHdFlOVWw2VDIxelZWZDNUMEl6ZUZwVlRtY3pMWG8yZFROaVVWa1NGM0JHVFZoaE9UWnpUSEpmTFhCMFVWQm9aRWRYZVZGUkdpSkJTRTR3UlRkSWJVdENjVUpoTkhadE1tNHdXalZhUlRadVlVZEdVMjQzV1ZWbjpiNjA5NzllOQ",
+   "source": "jsearch",
+   "publisher": "Eluta.ca",
+   "title": "Confluent - Senior Product Manager, Cluster Linking",
+   "company": "IBM Canada Ltd.",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://www.eluta.ca/spl/confluent-senior-product-manager-cluster-linking-77b50e776606e057eb2240e40e434201",
+   "posted": "2026-12-05T00:00:00+00:00",
+   "salary": "",
+   "description": "About the Role: Cluster Linking is how Kafka clusters are replicated, and it sits at the very core of Confluent. When a global bank architects zero-data-loss disaster recovery, when an enterprise migrates petabytes off open-source Kafka, or when a multinational replicates event streams across three continents, they're running on Cluster Linking. This role will define the future of Cluster Linking: how we deliver seamless disaster recovery for Kafka workloads, how we build self-service migration paths into Confluent Cloud, and how we enable cross-organization data sharing to power real-time, operational data exchanges. Cluster Linking is one of Confluent's fastest-growing platform products and you'll own that growth. Our largest customers depend on it, and because it cuts across Kafka, cloud infrastructure, networking, and security, your work will have visibility and influence across the company. What You Will Do: \u2022 Launch and drive adoption for our one-click DR initiative. Take disaster recovery from a manually configured capability to a seamless, productized experience that customers can adopt with confidence. \u2022 Define the future of real-time stream sharing across organizations, including its security model, networking, access controls, and how it scales across organizations and use cases. \u2022 Power capabilities that let customers migrate to Confluent in a few clicks or API calls. Define the art of the possible and make the migration path a reason to choose Confluent. \u2022 Segment and re-package Cluster Linking. The product serves Disaster Recovery, migrations, data sharing, and cross-cloud replication, each with different customer needs and pricing dynamics. Define how we package, price, and position each so the offering works for customers and drives growth. \u2022 Partner closely with your engineering manager counterpart as a strategic partner. Use that partnership to understand tradeoffs, make decisions fast, and keep the product moving forward. \u2022 Work directly with customers. You'll be pulled in many directions, customers will ask a lot of you. Your job is to steer them toward the right architectures and models, get them excited about what's coming, listen to what they need next, and balance the present opportunity with where the product is headed. \u2022 Drive results. Run campaigns with sellers and solutions engineers, lead webinars, assemble teams of subject matter experts, and do what it takes to move your priorities forward. \u2022 Influence and energize the people around you. Confluent moves fast and people are ready to help. Harness that, get teams excited, rally cross-functional support, and turn organizational momentum into product momentum. Required education Bachelor's Degree Preferred education Master's Degree Required technical and professional expertise \u2022 5+ years of product management experience, ideally in infrastructure, data platforms, or cloud products. You've shipped technical products and driven measurable outcomes. \u2022 Genuine interest in distributed systems and cloud infrastructure. Kafka is not simple. You don't need prior Kafka expertise, but you need to be energized by technical depth, not put off by it. \u2022 A results-driven mindset. You don't wait for things to happen, you make them happen. You get on calls with sellers, you pull in the right people, and you keep pushing until the work is done. \u2022 Proven ability to influence. You get people excited and aligned, across engineering, field, sales, finance, and leadership, often without formal authority. \u2022 Strong ownership mentality. You take responsibility from day one. You drive ambiguous problems to clarity, remove blockers, and treat the product like your own business. \u2022 Business thinking beyond the backlog. You think about segmentation, packaging, pricing, and market impact, not just features. You understand that how a product is offered matters as much as what it does. \u2022 Clear communication. You can make technical topics understandable for executive audiences, write "
+  }
+ ]
+}
