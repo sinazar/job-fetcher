@@ -1,0 +1,422 @@
+{
+ "run_id": "2026-12-10T001013Z",
+ "run_at": "2026-12-10T00:10:13.651663+00:00",
+ "date": "2026-12-10",
+ "source_counts_after_filters": {
+  "jsearch": 32,
+  "remoteok": 3,
+  "weworkremotely": 45,
+  "adzuna": 0,
+  "builtin": 0
+ },
+ "new_count": 9,
+ "diagnostics": {
+  "jsearch: product manager in Toronto, ON (ca)": {
+   "returned": 18,
+   "kept": 16,
+   "error": null,
+   "rejected_by": {
+    "title": 1,
+    "location": 1
+   },
+   "rejected_samples": [
+    "[title] Relationship Manager - Product Partners | Moneris Solutions Corp | Toronto, ON, Canada | 2026-12-08T00:00:00+00:00",
+    "[location] Digital Product Manager (Temporary-12 months) | Co-operators Career | Regional Municipality of Peel, ON, Canada | 2026-12-09T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "product manager in Toronto, ON",
+     "cursor": "EvcGCrcGQUREYldlWk9TbzdjM01TSXk2YllnUWJsWmpkckxBNm1LcDJBdk1RRmdkb0VpelJiZ083VVJCOU0xVUpfbGFBOUZoSUp6V1c4MUFycGJ6TzZWcmlsYlh0dm5ZaXM4Uk5nUlZGSnZBd2pmTEk5cXFmQ2twaG5JekpuNzNsanRSU05mV2lna2ZiUWpTM1F3R3JZWG5GdTh2X3NKNEZUNVdPM3NlbUF5ZTl6bXcwOWhLZnhGYjFrRzhTaFdRRHFmaUZldVZKVFpGVzVGdTJBQnoyNzNwVjFKRndXM2h6OUVRQ0pyNlNoaFhMcEpOS05OeURPVTVmOTNGWXBYY0dxREE0RHplWHVNNndsbkdoT09IbkF2Wnlid1ZBbl9EdGlPc3NRVWhFbWl6ZW9tUFFMdkotdDg4ZDc4a2hfZC1Ga2tZN3Nlb25BOE5kemtNU01nd1JFMGE4VUlZeFctbkg4ZHowMWotdUt0cXZyWS0zTkJ5ZXR0d1hXTzk4R0hMejJPcG5SS2dYTUZmVTNRLVhxaVJzbkJObFpyUDdPOVE4QUY2QmpwVE43eXdZdWtzOXNLZmdYUE1NNG0zRnZSelZILXVtUlpQbHpqOWZ1ZnVBLTRCR2htZnRielE5MnNxX0RFT2VtdUpZQkZQRFhjdHU4NFFfbVlseERZSnJodFIwMGJRaEROdDNRZG5TSzROR2dOYTBJek5yNnIwUlZablJBbWF5aGJzSzN6X2NqY2dFRnJhdVZXZ2hRdWJpYWFIQmRJdnAzbDZjQmo3RTE2NV9XUlhzZmpUeEx4MVFlZVJnMEx4eXNrUG9rZnI4NXZzUFFoa1p0V280eHNGeGVTM3FQRnNaVzZtbHBvNmlPc3RDcFVkbGd6ZFVjcld2V293VEo1TTFnNFpmQ2RlaU4yLWdvNWxUb1I2NXpJMWgtY3NEbC1ZY3hYdlJMWngtZjhldnE0WE1RYUlFV3pVd1dYQlRVTk4ycDRBSVpONmJmX1VUN3JJUHNjTlF2Q0IwLXlBeXRRakNCeU9lN2pZZGFtcFlHT0dfWWNzTmUzeVJBMkM2YjNpS0V2azg0ZmlTRE1ueENuRU02NWhFWV9UTRIXNXUwWmE5ZlJGOFN2aS1nUG9KQzJ3UUkaIkFITjBFN0VvRWJPQUtZVUJ2S0taNjF0bDIySURuMGtwQmc",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "ca",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10,
+    8
+   ]
+  },
+  "jsearch: remote product manager Canada (ca)": {
+   "returned": 10,
+   "kept": 6,
+   "error": null,
+   "rejected_by": {
+    "location": 3,
+    "title": 1
+   },
+   "rejected_samples": [
+    "[location] Product Manager High-Tech | Enza Zaden Canada, Inc. | Leamington, ON, Canada | 2026-12-09T00:00:00+00:00",
+    "[location] Snr Product Manager (B2B Wellness) | Pacer Health, Inc. | Canada | 2026-12-09T09:00:00+00:00",
+    "[location] Director of Product Management / Directeur de la gestion des produits | Insurity |  | 2026-12-08T00:00:00+00:00",
+    "[title] Territory Manager- North York/ Thornhill | Tree of Life Canada | Mississauga, ON, Canada | 2026-12-09T08:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "remote product manager Canada",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "ca",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10
+   ]
+  },
+  "jsearch: senior product manager (us, remote)": {
+   "returned": 10,
+   "kept": 10,
+   "error": null,
+   "rejected_by": {},
+   "rejected_samples": [],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "senior product manager",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "work_from_home": true,
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "us",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10
+   ]
+  },
+  "remoteok": {
+   "returned": 100,
+   "kept": 3,
+   "error": null,
+   "rejected_by": {
+    "title": 95,
+    "location": 2
+   },
+   "rejected_samples": [
+    "[title] Compliance Analyst Licensing & Records | Vega | Atlanta (Remote) | 2026-12-09T00:00:23+00:00",
+    "[title] People & Organizational Researcher | Veeva Systems | US Only (Remote) | 2026-12-09T00:00:21+00:00",
+    "[title] Partnerships Manager | Deblock | Remote | 2026-12-09T00:00:17+00:00",
+    "[title] Head of Design Growth | Owner.com | San Francisco (Remote) | 2026-12-09T00:00:11+00:00",
+    "[title] Paid Media Specialist | Noventra Group Europe | Remote | 2026-12-08T18:15:49+00:00",
+    "[title] Senior Sales Analyst | DeepHealth | US Only (Remote) | 2026-12-08T17:40:23+00:00",
+    "[title] Production Manager (English Speaking) | ElevenLabs | US Only (Remote) | 2026-12-08T17:20:18+00:00",
+    "[title] Player Experience Coordinator | TransPerfect | US Only (Remote) | 2026-12-08T17:00:24+00:00"
+   ]
+  },
+  "weworkremotely": {
+   "returned": 230,
+   "kept": 45,
+   "error": null,
+   "rejected_by": {
+    "title": 136,
+    "location": 1,
+    "too old": 48
+   },
+   "rejected_samples": [
+    "[title] Product Quality Manager, Unsecured Lending | Upstart | Anywhere in the World (Remote) | 2026-11-17T17:11:55+00:00",
+    "[title] Technical Support Product Specialist (Voice) | Intermedia | USA Only (Remote) | 2026-12-10T00:00:19+00:00",
+    "[title] Manager, Software Engineering (Identity) | Affirm | Anywhere in the World (Remote) | 2026-12-09T06:03:31+00:00",
+    "[title] Engineering Manager, Rewards | MetaMask | Anywhere in the World (Remote) | 2026-12-09T06:03:08+00:00",
+    "[location] Technical Product Manager, P2P Core (100% Remote) | Tether Operations Limited | UK Only (Remote) | 2026-12-08T19:20:21+00:00",
+    "[title] Senior Machine Learning Manager, Video Ranking | Reddit | Anywhere in the World (Remote) | 2026-12-08T18:33:48+00:00",
+    "[title] Manager, Software Engineering (Capacity Modeling) | Affirm | Anywhere in the World (Remote) | 2026-12-08T18:33:48+00:00",
+    "[title] Partner Development Manager, Link - Payments Partnerships | Stripe | Anywhere in the World (Remote) | 2026-12-08T18:31:05+00:00"
+   ]
+  },
+  "builtin search 1": {
+   "returned": 0,
+   "kept": 0,
+   "error": null,
+   "rejected_by": {},
+   "rejected_samples": [],
+   "http_status": 200,
+   "links_found": 6
+  },
+  "builtin job pages": {
+   "returned": 6,
+   "kept": 0,
+   "error": null,
+   "rejected_by": {
+    "title": 6
+   },
+   "rejected_samples": [
+    "[title] Senior Manager, Capital Markets Data Products",
+    "[title] Senior Digital Product Owner, Open Banking - Business Banking",
+    "[title] Senior Manager, Client Data & Intelligence Platforms",
+    "[title] GM, New Bets (0-1 products)",
+    "[title] Lead Technical Product Owner, Salesforce",
+    "[title] Senior Manager, AI Product Strategy"
+   ]
+  }
+ },
+ "jobs": [
+  {
+   "id": "jsearch:bi1NOGtHTmg4MG9YYkE0Q0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa2RIU1RWeFFpMXhNbDlDTUdrd1pGTjFPRGx3YkdSUlpXbzBTbDlmVWxOeUxYZEVjMHhRT0MxT1duQnpUMkpXWjIweFVrRmxkRloxUTJjeVJpMXJWVmwwTms1R2RqVnhVVEJoYlhSYVlrRk1ZMHRPZDJKdVluUmliRzB3YW5SRU1ISXpOSGc0TFRCSE5XbEhkRVpXUTBwc1luTmFhR0ZmU21sM2NHVkxSRGxKTkdwcFkwVVNGell0TUZwaE5GZE9Ua2xNYUhObFRWQnhaUzExYlZFNEdpSkJTRTR3UlRkSFVHNTNTRkF0ZVZSM1RteEZMVGx1V25GSGFFRXhja3N6UzNabjo1MjQzYmQ1OQ",
+   "source": "jsearch",
+   "publisher": "Jobgether",
+   "title": "Senior Product Manager, Shopping",
+   "company": "Babylist",
+   "location": "Anywhere",
+   "remote": false,
+   "url": "https://jobgether.com/offer/6b18cbbd0665d8902638828f-senior-product-manager-shopping",
+   "posted": "2026-12-09T03:00:00+00:00",
+   "salary": "",
+   "description": "This is a fully remote job, the offer is available from: United States, Canada What the Role Is Babylist guides nearly a million expectant parents every year through a major life change: adding a baby to their home. They need to make hundreds of decisions about the gear they will or won\u2019t need and how it fits into their lives and Babylist is there each step of the way. Today, our users love us not just for our registry, but also for the advice and guidance they receive for all the items they will need before birth. Shopping is the next chapter, extending our purchasing relationship with parents beyond the registry and into postpartum, enabling parents to buy the items they need without waiting for someone to gift it to them. Our Shopping PM will own the conversion funnel covering almost $1B in revenue from search results pages to product detail pages to cart and checkout. The role is unique because Babylist\u2019s universal registry supports purchasing across all retailers, creating opportunities to transform how users shop for all their parenting needs, not just purchases they make on Babylist. It sits within Babylist's Commerce organization and reports to the Senior Director of Product. You'll run it like a general manager: accountable for the customer experience and the business it builds. This is a multifaceted job. Be the best Senior PM your team has ever worked with: opinionated, customer-obsessed, outcome-owning, force-multiplying. And help Babylist make the transition into AI-native product development by modeling what an AI-native PM does every day \u2014 in your own work and in the standards you set for the team around you. Who You Are \u2022 You've built something from 0 to 1 \u2014 a product, a company, or a line of business. You've lived the uncertainty, the false starts, and the iteration, and you don't need a playbook to get moving. \u2022 You have sharp product sense and judgment. You know what's worth building and what isn't, what the right UX is, and what will delight users. You can point to shipped work that proves it - both features you added for a better experience and ones you cut for simplicity. \u2022 You think like a general manager, not a feature owner. You understand how a business like Babylist makes money and which levers actually move it, and you make roadmap calls with the unit economics in mind. \u2022 You build engagement and growth loops. You understand activation, retention, and the push/pull triggers that bring users back around moments that matter. \u2022 You're obsessed with customers. You talk to users directly, synthesize fast, and let what you hear actually change what you build. \u2022 You default to action in ambiguity. Faced with an unclear problem, your instinct is to try something and learn quickly. People who've worked with you would say you just get things done. \u2022 You're comfortable getting hands-on when it's the fastest path to an answer \u2014 light SQL, Figma, or AI-assisted prototyping to test an idea or unblock a decision \u2014 and you know when to hand off to a specialist instead. \u2022 You naturally reach for AI in your work. At Babylist, every team uses AI daily. You're already using it to move faster and improve your output, and you stay curious about what's coming next. You also stand up working prototypes yourself, query the data and codebase directly, and contribute to code execution when that\u2019s the most valuable use of your time. \u2022 You learn visibly and adapt. The next 18 months won't look like the last. You reflect on what's working, change course when it isn't, and bring curiosity to ambiguity rather than anxiety. You're humble, low-ego, and work across team boundaries without waiting for permission. How You Will Make An Impact \u2022 Make parents' lives easier by ensuring they have the gear they need for each stage of the new baby\u2019s journey - from pregnancy through the fourth trimester and beyond. \u2022 Extend Babylist's relationship with parents from the 40 weeks of pregnancy into the many weeks of early childhood that follow. \u2022"
+  },
+  {
+   "id": "jsearch:M040NmJiU3E5OS1kYUVRa0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV1kxWjI5M1VrUXlOVlJSV2xOc2FrRXpVazF3VTBWQ01HcEllbUp1ZGxsS2RHaFhkVXh0ZFZwTmNIZEVTSGhrWTNKMFpGTlViRk5aY0ZwTWVIQnBUWFpKWlRCM1JUSjNVbEJKYVdGMFVraDFWekp2VmxseGJtUjBTMEpuU3pVMVdrSkNNMjVsY0RoS2FXazJUMTlLZEhKeFNsTlNWbXRKTVd0NmJYWkxkWEUyZWpaM1ptd1NGelYxTUZwaE9XWlNSamhUZG1rdFoxQnZTa015ZDFGSkdpSkJTRTR3UlRkR1ZrTXllRk10VUhGS2RIUkZVMlJGT0RCWFFrVnVYMmRWT1RCbjo1Yzk4YTIyZQ",
+   "source": "jsearch",
+   "publisher": "Recruit.net",
+   "title": "Enterprise Gainsight Platform Product Manager",
+   "company": "Equinix",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://www.recruit.net/job/enterprise-gainsight-platform-product-manager-jobs/F2F9F2C42F6F809F",
+   "posted": "2026-12-09T00:00:00+00:00",
+   "salary": "",
+   "description": "Shape Equinix\u2019s enterprise Gainsight platform through roadmap leadership, data governance, and Agile delivery. This role is available in Dallas, Tampa, or Toronto. The Senior Product Manager owns Gainsight\u2019s assigned product scope and acts as its senior product voice. You will coordinate engineering, administrators, delivery teams, Sales, Marketing, Support, Finance, and Data Lake partners. Your work will connect customer data, platform capabilities, and business outcomes. Key Responsibilities: Prioritize product capabilities tied to retention and expansion goals Coordinate Agile sprints, remove blockers, and deliver commitments Govern releases, permissions, documentation, and data quality standards Define test cases, allowable configurations, and release UAT Manage vendor escalations and identify platform enhancement partners Requirements: Bachelor\u2019s degree in business, computer science, engineering, or related field 8+ years of product management or product owner experience 5+ years of Gainsight platform configuration and optimization experience Working knowledge of APIs and Salesforce integration patterns Experience with Agile/Scrum, user stories, and acceptance criteria Use enterprise product leadership, Gainsight governance, and technical integration knowledge to advance Equinix\u2019s Customer Success platform. #J-18808-Ljbffr"
+  },
+  {
+   "id": "jsearch:MDRrQzFWaGl2dE9ORWc4cEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa2RMYkhFMFNUUndXbUZ3YlhaYWFFRTBSM2t3UjNoNFNYUlNhVlZrY2twck1FcDBSWGhRTmpWa2RrNVNkRzh3TVdocFNrSkxhVVZhU0dWNWJWSkxjRlZLVlhsWVpFdFVZVmw2UlMxcGRWVnBYMU40Ym1oM1UzSTBOVXRuV201d2JWTnNkMFZ0UkhrMFZXRnZXakJtUmtZMFpuWTVkMDAyUlZkRlUwcEJabmQ2U21jeU5pMFNGelpQTUZwaFgxUjRURFJ0TjNoak9GQm5jbDlYYzBGWkdpSkJTRTR3UlRkSWF6UnJSSEEwV1ZaMWExTk9RazVSWmxkMmFUSjJhVmhhWVZkMzowYmQ0NWQ4Yw",
+   "source": "jsearch",
+   "publisher": "Jooble",
+   "title": "Chef de Produit - Product Manager #T\u00e9l\u00e9travail H/F",
+   "company": "Nexasphere",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://ca.jooble.org/rjdp/-4347563749428168098",
+   "posted": "2026-12-09T00:00:00+00:00",
+   "salary": "",
+   "description": "Description du poste Lieu : Montr\u00e9al Date de d\u00e9but : 17 novembre 2026 Dur\u00e9e du mandat : 12 f\u00e9vrier 2027 Horaire de travail : 35 heures semaine Mode de travail : 100% T\u00e9l\u00e9travail Prendre en charge un cas d'usage IA de son identification jusqu'\u00e0 la d\u00e9monstration de sa valeur, en faisant le pont entre le besoin d'affaires, les \u00e9quipes technologiques et les diff\u00e9rentes parties prenantes. Le PO IA n'est pas simplement un PO technologique. C'est le chef d'orchestre du cas d'usage. Responsabilit\u00e9s : Comprendre le besoin avec le porteur du cas d'usage. Transformer le probl\u00e8me d'affaires en cas d'usage IA clair et testable. Pr\u00e9ciser les utilisateurs, le processus touch\u00e9, la valeur recherch\u00e9e et les crit\u00e8res de succ\u00e8s. \u00c9valuer avec les experts concern\u00e9s la valeur, la faisabilit\u00e9, les risques et la maturit\u00e9 des donn\u00e9es. Orchestrer la r\u00e9alisation Construire et piloter le plan de r\u00e9alisation. Coordonner affaires, donn\u00e9es, technologie, architecture, s\u00e9curit\u00e9, conformit\u00e9 et gestion du changement. G\u00e9rer les d\u00e9cisions, d\u00e9pendances, risques et actions. Maintenir une cadence rapide d'exp\u00e9rimentation et de validation. Travailler en tandem avec le d\u00e9veloppeur IA Traduire les besoins en sc\u00e9narios r\u00e9alisables. Identifier avec les \u00e9quipes les patrons et composants r\u00e9utilisables. Faire tester rapidement les premi\u00e8res versions par les utilisateurs. Ajuster le cas d'usage en fonction des r\u00e9sultats. D\u00e9montrer la valeur D\u00e9finir les indicateurs de succ\u00e8s. R\u00e9aliser l'analyse co\u00fbts-b\u00e9n\u00e9fices avec les responsables concern\u00e9s. Mesurer les b\u00e9n\u00e9fices obtenus. Recommander de poursuivre, ajuster, industrialiser ou arr\u00eater le cas d'usage. Capitaliser Documenter le cas d'usage et les apprentissages. Enrichir les playbooks de la P\u00e9pini\u00e8re. Pr\u00e9parer le transfert vers les \u00e9quipes qui prendront en charge la solution. Alimenter l'am\u00e9lioration continue du mod\u00e8le de la P\u00e9pini\u00e8re. Exigences et qualifications requises Forte capacit\u00e9 \u00e0 structurer un probl\u00e8me ambigu; Exp\u00e9rience de PO, conseil, strat\u00e9gie num\u00e9rique ou transformation; Bonne compr\u00e9hension de l'IA g\u00e9n\u00e9rative et des agents IA, sans n\u00e9cessairement \u00eatre d\u00e9veloppeur; Capacit\u00e9 \u00e0 travailler directement avec des d\u00e9veloppeurs et architectes; Capacit\u00e9 \u00e0 quantifier la valeur et \u00e0 construire un cas d'affaires simple; Excellente capacit\u00e9 d'animation et de communication avec des \u00e9quipes d'affaires; Capacit\u00e9 \u00e0 faire avancer rapidement plusieurs parties prenantes; Jugement suffisant pour distinguer une bonne id\u00e9e d'un cas d'usage r\u00e9ellement viable. #J-18808-Ljbffr"
+  },
+  {
+   "id": "jsearch:NURUT2YwN25UUUpsWE10M0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmhaT1dGaWQzQmthR1owTlVSQ2QxRk9YMnBaWVhkR2FreFdPRFZhY21KeVMyRjNTa0l5WTFkdlJXaDRSbkZUYUdkWk1sVnRSbWR5VlU1Rk5FRTJkMWhmUzBkRGFVUllRemh5VmxsQmVVVjBNRlJrYVZsM2IwdENUMmREVm0xUFMzQkRhVlJSTWtzemNqSlpXRmM1YzNKQlVtdEJTblI0YzFCbWVHcG1iVFJZY0hKR2FtNFNGell0TUZwaE5GZE9Ua2xNYUhObFRWQnhaUzExYlZFNEdpSkJTRTR3UlRkSE5rdGlaVnBrVEc1b0xXcEZXbTVzWDBGelIwZFplalExTFRKUjo5MGRkOTg4NQ",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Senior Product Manager - EMEA - Remote",
+   "company": "Pencil",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://www.jobleads.com/us/job/senior-product-manager-emea-remote--united-states--e6f5bf7f287e50047b96d5a0fba5ae841",
+   "posted": "2026-12-09T00:00:00+00:00",
+   "salary": "",
+   "description": "At Pencil, we are driving innovation in advertising technology through our state-of-the-art SaaS product, which harnesses Generative AI to redefine content creation. Our mission is to make AI the default in advertising without replacing creative people. To achieve this, we need to make sure that our technology isn't just in the hands of big brands - we need to try to help small businesses and creative individuals too. The role: Pencil's agents produce advertising creative at scale - video, adaptation and multiple formats, orchestrated by our agentic system, Scribble. The product only works if the output is right first time. This role owns measuring quality and improving it. You'll own evals end to end. Internally, that means the systems that measure whether agents, skills and workflows produce work a client would ship. Externally, it means how we demonstrate quality to customers and the market: the evidence behind client RFP responses, creative enablement packages, and adevals.ai, our public evals site. Measuring creative quality is hard because there is no single right answer. Your job is to build reliable measurement anyway: rubrics that define what good means, calibration between human reviewers and automated judges, and a golden dataset that stays representative as the product and client base evolve. You'll then make those metrics central to how the business operates and sells. Key responsibilities: \u2022 Own the charter for Evals & Quality: the durable problem, success metrics, and an explicit in/out scope list. \u2022 Define the core quality metrics - first-pass-right, coverage, regression detection - and drive them up. \u2022 Own the judging methodology: rubrics for creative quality, and the calibration process that keeps automated judges and human raters aligned over time. \u2022 Design and run the human QC mechanism: where humans review output, how their judgements feed the automated layer, and how it scales. \u2022 Own the golden dataset: curation, coverage across formats and client contexts, and versioning. \u2022 Build eval loops that other teams use themselves. A team shipping a new video skill should be able to set up evals without your involvement. \u2022 Own adevals.ai as a product, including its design quality. The site needs to meet a high design bar to be credible. \u2022 Provide the evidence layer for commercial work: client RFP responses and creative enablement packages. \u2022 Partner with Agent Architects on client-specific quality bars, delivered through configuration and rubrics rather than custom eval code. \u2022 Run the full product lifecycle: Discovery through post-launch audit, with a written hypothesis before every ship and a review 14 days after launch. Your background: You might be a great fit if you can walk us through: \u2022 A quality, evals or ML measurement problem you owned as a product, with its own roadmap and users. \u2022 Measurement you shipped in a subjective domain: how you defined quality, and how you kept the signal reliable as it scaled. \u2022 Direct experience with the mechanics: golden datasets, rubric design, judge calibration, inter-rater reliability. Where they failed and what you did. \u2022 A product decision you derived from evidenced customer need in a domain you had to learn. If your instinct is to start with a solution, this isn't the role. \u2022 A metric you owned that changed decisions outside your own team. \u2022 Time spent in front of clients: presenting or defending methodology to buyers. You\u2019ll Thrive Here If You\u2026 \u2022 Move Fast. You're comfortable making decisions with imperfect information, iterating quickly, and fixing things before they become fires; \u2022 Stay Human. You care deeply about users and teammates, and design with empathy for real workflows; \u2022 Act Like an Owner. You take responsibility for outcomes, not just outputs. You spot problems early and take initiative to fix them. \u2022 Keep It Simple. You fight unnecessary complexity, design reusable patterns, and make hard things feel intuitive. \u2022 Love to Surprise. You enjoy finding unex"
+  },
+  {
+   "id": "jsearch:bG15VnFBbThhNV9FVGpIZ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVUozVGpSeVlURlBaVlV6ZDNaNFQwUm1lVU5MVTJkMlRqRnZaVFJzVVhGbGEwaFRkSFpvT0U5aWNtaGhjbU5HVm1rM2NWOHdTalp3Y2pGc0xXeHNjM0Z5VVV0TE1FUldibVpTYm5JM1NFUktOM3BtZWtaV1RuTndiM2hYYWpnNGVEaEtjWGc1VGtOSmVtSkNOVkphYTNSbFZEVjBPWEJqWkdjeVdVeElhemRLWW0weE9GVVNGelYxTUZwaE9XWlNSamhUZG1rdFoxQnZTa015ZDFGSkdpSkJTRTR3UlRkRk4wczNURFUyZGxVNFJIaFFiVWs0ZFdoeVNTMTZaelJsVkUxbjpmYTFkYWQ3ZA",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Senior Ad Tech Product Manager \u2014 AI & ROI Growth",
+   "company": "Ebay",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://www.jobleads.com/ca/job/senior-ad-tech-product-manager-ai-roi-growth--toronto--ee7634cd39ffdae66d7795c80a263e2a9",
+   "posted": "2026-12-08T00:00:00+00:00",
+   "salary": "",
+   "description": "eBay is seeking a Senior Technical Product Manager, Advertising, to lead high-impact ad technologies and drive speed and efficiency in advertiser spending. You will steer AI-driven innovations and collaborate with commercial and finance teams to align technical roadmaps with business goals. You will guide the product requirements, partner with engineering and analytics, and champion experimentation to unlock growth in a billion\u2011dollar ad portfolio across ecommerce platforms."
+  },
+  {
+   "id": "jsearch:UHhDRnRmdUdSUVRNOGI0dkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbXBUTVhsdmJuUTJjRGhpU0ZsdWFUZzJkMEoyTjBkZk1VSmFTR0ZKZWtwR2QyVm5SRzlVUnkxc2VURm9UekpCUVhWRmRXWTJNMEV0Y1VRd1lXOXpSVEUzTnpsNE5VWkJjbVUzTkRVM01GOXlMVzlVY0V0eVEwRjZXbFJRU1ZSbGFGcHRZV281ZFdwblZGZG9Reko1TmpsR2JWbHpjWGxaYW0weVlWTm5ZV2xCVW5SdVZVZ1NGelpQTUZwaFgxUjRURFJ0TjNoak9GQm5jbDlYYzBGWkdpSkJTRTR3UlRkSWNrTjJhVXhwZWpOc04xUk9VbEEwYURWQ1JVdDZOVkU1TTFaQjoyZGNkOGE5NA",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Product Manager, Credit & Risk \u2014 Scale Safely & Grow",
+   "company": "Float",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://www.jobleads.com/ca/job/product-manager-credit-risk-scale-safely-grow--toronto--ed15857134aacc600a6731fb96a3b2432",
+   "posted": "2026-12-08T00:00:00+00:00",
+   "salary": "",
+   "description": "Float is seeking a Product Manager, Credit & Risk to own and scale our credit offerings while keeping losses low. You will work with engineers, data scientists, and risk leaders to shape a data-centric product roadmap and robust risk controls. The role emphasizes hands-on ownership, fast iteration, and measurable AI-driven decision tools. Hybrid Toronto-based position with strong growth opportunities."
+  },
+  {
+   "id": "jsearch:bENsNHF3di1hYmRTTU90cEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2hHWWpZMFFrSkJlbXhmTURVMldrbFlZMk55TjBadlkxWmhOR3RNVG1Fd1luQk5aV2x2UjNBNWJ5MVlWVVZxVlVWbWFHNUNTM0ZKYm1oSlMyRnNNVTB3VFU0MFVqZ3lORGREVW01bVJUZEZWRUZLTFhkRFVGQndjbkpmTjFJM2NYSnNZbTluZG1GeVlrbEdkRkJuVG0xQmNVUk5lRFZWTkhnMVJYbGxNVEZVYUhWVk5td1NGelpQTUZwaFgxUjRURFJ0TjNoak9GQm5jbDlYYzBGWkdpSkJTRTR3UlRkR2JTMW1kRVpVWjFoWFptczJNbXhrYTBka2FWcFJlRkJxZUd4Mzo0NGVmNzQwNw",
+   "source": "jsearch",
+   "publisher": "Recruit.net",
+   "title": "Senior Product Manager: AI Insights & Action (Remote)",
+   "company": "Axonify",
+   "location": "Toronto, ON, Canada (Remote)",
+   "remote": true,
+   "url": "https://www.recruit.net/job/product-manager-ai-insights-action-jobs/171EE9A991F7F7B6",
+   "posted": "2026-12-08T00:00:00+00:00",
+   "salary": "",
+   "description": "Axonify is hiring a Senior Product Manager (Insights & Action) to lead AI-powered product initiatives that connect research, data, and practical frontline outcomes. You will partner with engineering, data science, and design to move concepts to production, defining success through rigorous evaluation and measurable business impact. The role emphasizes data fluency, experimentation, and a strong ability to translate complex problems into actionable roadmaps, with opportunities for hybrid #J-18808-Ljbffr"
+  },
+  {
+   "id": "jsearch:Y3BvS1NTVTBTOWtwU0NGLUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWFJhVVZsTVRWaGtjVVo0VkhVeE0yNTVjSGRIYkdremJsOUpTMkUyT1U5bU16STRaMVI0Tm5GdVNUWnpNa05ZVGtKS09WWXpOMlJCTjNCQlFWUkVTWEZIY0hKRlNXeDFkRnBwTVVGWWJWQk1YMmhaTmpCNlVWSkdSbFZVVWxGME1XaEphVWx2ZFdSTWFFUkhTWEZxV2tKR1NXbGhSRmt6TUdWeWEyRkxWbkpTTUROVmNWUVNGelpQTUZwaFgxUjRURFJ0TjNoak9GQm5jbDlYYzBGWkdpSkJTRTR3UlRkR2JFbzRZMnBwTm5wUVZuWlFiRjh4V2tKd1MyOXFXbWxmZFRKbjpkM2RmYWM3NA",
+   "source": "jsearch",
+   "publisher": "ClicksJobs",
+   "title": "Staff Product Manager, Affirm Bank - $178,000 - $228,000 A Year",
+   "company": "Affirm",
+   "location": "Oshawa, ON, Canada",
+   "remote": false,
+   "url": "https://ca.clickajobs.com/jobs/staff-product-manager-affirm-bank-178-000-228-000-a-year?id=124163601",
+   "posted": "2026-12-08T00:00:00+00:00",
+   "salary": "",
+   "description": "Seeking a Staff Product Manager to own and build Affirm's new"
+  },
+  {
+   "id": "jsearch:X3A1YTlJQTBScHNkemxhUEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblpsVlRCUFUxUnRhMVZ4VVRoM1RGTkZjRWR2UXpCcWFrbFBhMmh3V0VJNFQyOWtSMHAwWldZMFZXZzJPVE55YkhKdE4xaFpVM1pYU2trdGQzQTFNMlZxYm1WWWFYZFRaRnBNTFVOYWNtVmFVV3RIT0d0NVlsY3liMU5vWjI1MFVYTnBUemxsV0RaSFRVRXRiVEpsVkdGM1VHMVBSVGRDVjA1Q1oxUjVVWFpTY21Sa2VGY1NGelpQTUZwaFgxUjRURFJ0TjNoak9GQm5jbDlYYzBGWkdpSkJTRTR3UlRkRk5qZzBOVGhLU1dVNVNURk9lSHBwVHpCeVNqSlRkMDUzYjB4bjowNDIyZTgwMA",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Life Sciences Data & Analytics Product Manager",
+   "company": "Veeva Systems",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://www.jobleads.com/ca/job/life-sciences-data-analytics-product-manager--toronto--e0789befb7f5aa3c2dfa0a3d2e6644c41",
+   "posted": "2026-12-08T00:00:00+00:00",
+   "salary": "",
+   "description": "Veeva Systems is hiring a Product Manager to shape how HCP Access data supports brand teams and field representatives. You will own the roadmap for analytics, target-list metrics, and insights in Vault CRM, working directly with global pharmaceutical customers and Veeva\u2019s data, legal, and commercial teams. The role includes customer discovery, defining data metrics, improving product quality and privacy practices, and enabling sales and services teams. Qualifications \u2022 3+ years of product management experience on a data, analytics, or SaaS product with external customers. \u2022 Hands-on SQL skills and comfort working directly with large datasets. \u2022 Experience conducting enterprise customer discovery and turning findings into a prioritized, defensible roadmap. \u2022 Clear, concise writing skills. \u2022 Willingness to develop deep knowledge of pharmaceutical field operations. \u2022 Willingness to travel for customer meetings and industry events. \u2022 Must be legally authorized to work in Canada or the US; employment visa sponsorship is not anticipated. Responsibilities \u2022 Own the roadmap for HCP Access metrics and in-CRM experiences. \u2022 Conduct discovery with global pharmaceutical customers and turn findings into engineering specifications. \u2022 Define new metrics, insights, channels, cadence, and timing with data science. \u2022 Partner with data engineering on identity matching, coverage and quality measurement, anonymization rules, and releases. \u2022 Work with Legal and Privacy to design products within market-specific limits. \u2022 Enable Sales, Business Consulting, and Services with positioning, demos, competitive responses, and deal support. \u2022 Own product documentation and release notes. \u2022 Build the commercial case, including packaging, pricing input, and evidence of customer impact."
+  }
+ ]
+}
