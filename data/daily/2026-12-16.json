@@ -1,0 +1,452 @@
+{
+ "run_at": "2026-12-16T01:00:07.643904+00:00",
+ "date": "2026-12-16",
+ "runs": [
+  "2026-12-16T010007Z"
+ ],
+ "source_counts_after_filters": {
+  "jsearch": 25,
+  "remoteok": 2,
+  "weworkremotely": 9,
+  "adzuna": 0,
+  "builtin": 3
+ },
+ "new_count": 11,
+ "diagnostics": {
+  "jsearch: product manager in Toronto, ON (ca)": {
+   "returned": 18,
+   "kept": 16,
+   "error": null,
+   "rejected_by": {
+    "title": 2
+   },
+   "rejected_samples": [
+    "[title] Manager, Product Control | Royal Bank of Canada | Toronto, ON, Canada | 2026-12-14T00:00:00+00:00",
+    "[title] Senior Manager, AI Product Strategy | eBay | Toronto, ON, Canada | 2026-12-15T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "product manager in Toronto, ON",
+     "cursor": "EvcGCrcGQUREYldlYTEwRTRVQzd0RnY4Q3dFTTZEeG1xQVhtTXRqWTcyMVdodkZVeXBxWHlfNmxiVmhGYnVHZDRSeVVGcUx5c2pUWVBCcTlPdUdIOGJMc2ZTTmtLQ2lKV0k3bzJzSmpXTHJOUzVpdXZHdDNLaHZadExwekFubm1QRk44TFdKVE5qbmVRdkJVdkxKdWdSRGFCU3ZCVXBteFo4X0IxZnhYYlVKOWFjUi0yUzQ2NFJ0MmpkcWxGV1pJV1JPOU90VDB1OGhMT2syUFhlaGw1R1VFYXhjS25OZVRRRm0zT3NMNXR4Y0FraE9DNFkxZTlkV0pfbTlXenJUcFNMT1ZMVmZJSGc5TndmMFVYbldpUWNXM2RqUk8yOXNRMThMZHltTExnMUM0ODlGZ21wX1Q5VHExWnNBZHFjTm5FTWVuSFJ4cFJ2eGt4UmdoVFBYb0FGYmM2N1U1a3dXeUJxNFVjQ0Fna2FwOHcxanlTMnpXQWdXdGNsT24xREZNUGNFUy1xb0o5TVBpaEJ6MFB2a08tcXBKRFZ6dDhTelFqZzR4Y21SRXBUNWNKREtaNUZTNzBCZ3FQOHZYUXBaYXBicjIzbWV6dThJOFpsLVpySjlXc05rQVhybGYtcm40NVd1UkphM19TZFlwSFVSN01ENzVVZGotb1owT29wVEZrNkF5ek83dzRwbE9MU2l2UXFfNFRCa1lWQWllempmbm5HeVNPdlI0c3FiX3VnTldBLWdXWGE2UmoxVF9SanFwZU5uWEdqQXF3WDdTU01xbkFTVEN1UGNna051d1ZkeHhYQUFPbzJlV1VnUlprYXlRZW5YMWQ3ZHBod2hfNmozOGx3bTRtQUlGVzh6UTRnRExFb19zLXM1RXh5ekF2OHI2SzluSUd3WUh3TURDNzRWb2FXV2VIR3BqNGxtcTl0RzF1SzRobDJOVG5TNS1uWVlWY3RnS0phb0pfOWhQN0xWWTRGRUZBX3psQlE0R29zVE5adER5alNZdFc4UkpnNV9mWXJsWEYwMld3dEVGck9mNmxYV3hBZVpjdDNVV0JNSnFCRFV5b3hmZ3BGdWFmbnRpVlE4ZFBtYWU1RkI4MBIXbU9JaGE1UFFDN3lWd2JrUDUtLUdzQWMaIkFITjBFN0hPMEdHSzBIUFRFZEJfWWE3RjZ1cDFiQjFWcmc",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "ca",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10,
+    8
+   ]
+  },
+  "jsearch: remote product manager Canada (ca)": {
+   "returned": 9,
+   "kept": 4,
+   "error": null,
+   "rejected_by": {
+    "location": 2,
+    "title": 3
+   },
+   "rejected_samples": [
+    "[location] Principal Product Manager (Design) | Wisdom | Canada   (+51 others) | 2026-12-15T04:00:00+00:00",
+    "[location] Senior Product Manager, Demand Planning | Kinaxis | Qu\u00e9bec City, Quebec, Canada | 2026-12-14T00:00:00+00:00",
+    "[title] Remote Senior Technical Program Manager - Utilities | Accurant International | Canada (Remote) | 2026-12-14T00:00:00+00:00",
+    "[title] Remote-First Engineering Manager, Marketing & Privacy | Affirm, Inc. | Toronto, ON, Canada (Remote) | 2026-12-15T00:00:00+00:00",
+    "[title] Product Owner, Integration Hub | Sherweb |  | 2026-12-14T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "remote product manager Canada",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "ca",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    9
+   ]
+  },
+  "jsearch: senior product manager (us, remote)": {
+   "returned": 10,
+   "kept": 5,
+   "error": null,
+   "rejected_by": {
+    "title": 5
+   },
+   "rejected_samples": [
+    "[title] Remote Senior Product Manage, AI | Tekmetric | Anywhere (Remote) | 2026-12-14T00:00:00+00:00",
+    "[title] Remote Senior Product Manage, AI | Tekmetric | Anywhere (Remote) | 2026-12-14T00:00:00+00:00",
+    "[title] Remote Senior Product Manage, AI | Tekmetric | Anywhere (Remote) | 2026-12-14T00:00:00+00:00",
+    "[title] Remote Senior Product Manage, AI | Tekmetric | Anywhere (Remote) | 2026-12-14T00:00:00+00:00",
+    "[title] Remote Senior Product Manage, AI | Tekmetric | Anywhere (Remote) | 2026-12-14T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "senior product manager",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "work_from_home": true,
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "us",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10
+   ]
+  },
+  "remoteok": {
+   "returned": 100,
+   "kept": 2,
+   "error": null,
+   "rejected_by": {
+    "title": 98
+   },
+   "rejected_samples": [
+    "[title] Splunk SOAR Engineer II | UV Cyber | US Only (Remote) | 2026-12-15T00:20:23+00:00",
+    "[title] Accounting Specialist Philippines | Cloudbeds | Philippines (Remote) | 2026-12-15T00:00:30+00:00",
+    "[title] Product Owner, Integrations | agiloft | US Only (Remote) | 2026-12-15T00:00:21+00:00",
+    "[title] SMB Onboarding Coach | Cloudbeds | Indonesia (Remote) | 2026-12-15T00:00:18+00:00",
+    "[title] Director of Marketing - Clinical Data | Veeva Systems | US Only (Remote) | 2026-12-14T22:40:20+00:00",
+    "[title] Technical Support Manager - Clinical Research Sites | Veeva Systems | US Only (Remote) | 2026-12-14T22:20:21+00:00",
+    "[title] Inside Sales Representative 2 - Own Quota | Adobe | Asia (Remote) | 2026-12-14T22:00:21+00:00",
+    "[title] Full-Stack Engineer (Frontend Leaning) - ElevenAI | ElevenLabs | UK Only (Remote) | 2026-12-14T21:40:20+00:00"
+   ]
+  },
+  "weworkremotely": {
+   "returned": 215,
+   "kept": 9,
+   "error": null,
+   "rejected_by": {
+    "title": 129,
+    "location": 1,
+    "too old": 76
+   },
+   "rejected_samples": [
+    "[title] Senior Engineering Manager, AI Foundations | Coinbase | Anywhere in the World (Remote) | 2026-12-13T18:33:50+00:00",
+    "[title] Senior Engineering Manager | Coinbase | Anywhere in the World (Remote) | 2026-12-13T18:33:44+00:00",
+    "[title] Staff Software, Engineering \u2013 Analytics Engineering, Core Data Science | Pinterest | Anywhere in the World (Remote) | 2026-12-13T18:31:35+00:00",
+    "[title] Staff Software Engineer, Infrastructure Data Engineering | Pinterest | Anywhere in the World (Remote) | 2026-12-13T18:31:35+00:00",
+    "[title] People Systems Recruiting Administrator | Stripe | Anywhere in the World (Remote) | 2026-12-12T18:32:55+00:00",
+    "[title] Sales Enablement Manager | Coinbase | Anywhere in the World (Remote) | 2026-12-11T18:34:25+00:00",
+    "[title] Senior Technical Program Manager | Upstart | Anywhere in the World (Remote) | 2026-12-11T18:33:00+00:00",
+    "[title] Global Partner Program Director | LaunchDarkly | Anywhere in the World (Remote) | 2026-12-11T18:32:34+00:00"
+   ]
+  },
+  "builtin search 1": {
+   "returned": 0,
+   "kept": 0,
+   "error": null,
+   "rejected_by": {},
+   "rejected_samples": [],
+   "http_status": 200,
+   "links_found": 4
+  },
+  "builtin job pages": {
+   "returned": 4,
+   "kept": 3,
+   "error": null,
+   "rejected_by": {
+    "title": 1
+   },
+   "rejected_samples": [
+    "[title] Director-Product Strategy"
+   ]
+  }
+ },
+ "jobs": [
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/crossfit-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "weworkremotely",
+   "publisher": "weworkremotely",
+   "title": "Director, Product & Design",
+   "company": "CrossFit",
+   "location": "USA Only (Remote)",
+   "remote": true,
+   "url": "https://weworkremotely.com/remote-jobs/crossfit-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "posted": "2026-12-15T13:20:13+00:00",
+   "salary": "",
+   "description": "Headquarters: Remote CrossFit is looking to hire a Director, Product & Design to lead digital product strategy, design, and execution across our Affiliate, Sport, and Education lines of business. In this role, you will lead a team of Product Managers and Product Designers while maintaining hands-on product ownership of a designated line of business. You will translate CrossFit's business priorities and the needs of our global community of affiliates, coaches, athletes, and members into compelling digital experiences, clear product roadmaps, and measurable business outcomes. The ideal candidate is a strategic, hands-on leader who thrives at the intersection of product, design, technology, and business. You will partner with cross-functional leaders to prioritize investments, drive innovation, and ensure our digital products deliver meaningful value to our customers and support CrossFit's long-term growth. Responsibilities Product Strategy & Roadmap: Define and co-own the software product vision, strategy, and roadmap, in alignment with company priorities and business objectives. Develop and maintain a prioritized portfolio and roadmap, sequenced against the broader CrossFit product ecosystem. Establish clear product goals, success metrics, and KPIs and regularly evaluate product performance against expected outcomes. Use customer insights, product analytics, market trends, and business data to identify opportunities and guide product decisions. Balance customer experience, business impact, technical investment, operational needs, and available resources when establishing priorities. Make and communicate clear trade-off decisions when priorities, resources, or timelines compete. Look for opportunities with repeatable patterns and identify opportunities to streamline current product surfaces to relieve maintenance burdens over time. Product Execution: Lead the product development lifecycle from discovery and validation through development, launch, adoption, measurement, and iteration. Partner closely with Engineering to establish priorities, scope initiatives, and deliver high-quality product experiences. Ensure product requirements clearly define the customer problem, business need, expected outcome, and measures of success. Establish operating rhythms that create visibility into roadmap progress, product performance, dependencies, risks, and decisions. Identify and resolve barriers to execution across teams and functions. Ensure launches are supported by appropriate go-to-market, communication, training, and adoption plans in partnership with business stakeholders. Support Product intake processes that keep the business informed and the product team operating with the right knowledge at the right time. Partner with Engineering, Legal, and Marketing on product initiatives so that appropriate business units have insights on and POVs on feature delivery. . Customer & Business Impact: Develop a deep understanding of CrossFit's customers, including Affiliates, coaches, athletes, members, and internal stakeholders. Establish mechanisms for incorporating customer feedback, research, analytics, and direct engagement into product decisions. Identify opportunities for technology and digital products to improve customer experience, strengthen user and customer value, drive engagement, increase revenue, or improve operational efficiency. Monitor product adoption and performance and use results to inform future investment and prioritization. Leadership & Team Management: Develop business cases for product initiatives that can guide decisions and alignment at the executive level. Lead, develop, and manage Product Managers and Product Designers , establishing clear expectations, accountability, and priorities across the product and design functions. Provide coaching, feedback, and development opportunities that strengthen product management and user experience design capabilities across the team. Establish consistent product and design practi"
+  },
+  {
+   "id": "jsearch:OU9HcjJtcUVqdU44S08xT0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblZaUzA4MloxWndOemRJZFV4TVZUTkJUSFJITlZKMVZuQkhOVzk0U2treFYzaFBjVlV5TkRWT2FVcDVOSGR6TldwcGJGZEJha05RYjFWWFh6Y3RlRTV5TkZKRllUa3hTRzF6TUdkYU4wY3dTbVZ4Y0VKWGFsOUJWMHBrWlZaM2QwSm1OUzFwT0V3M1ptdEZPRU4wUmpOTlkyUmhWVzVxVlZwWmNHNUlVV1JsU1hSV2FFWVNGMjFQU1doaE5WQlJRemQ1Vm5kaWExQTFMUzFIYzBGakdpSkJTRTR3UlRkSE1FeFNhWGt4T0dsMlYzQTRkRk5UV2t0Q1dVb3dTVGMzYjFkbjphNDZmMzZkNg",
+   "source": "jsearch",
+   "publisher": "Canada Motor Jobs",
+   "title": "Automotive CRM Product Manager",
+   "company": "AutoTrader.ca",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://canadamotorjobs.com/en/job-listing/automotive-crm-product-manager/toronto/a6616888GsK",
+   "posted": "2026-12-15T00:00:00+00:00",
+   "salary": "$1\u2013$3 an hour",
+   "description": "About the role Drive CRM product initiatives for automotive dealerships at AutoSync, combining customer discovery with backlog prioritization and delivery planning. Hybrid and remote options are available. As Product Manager for Activix CRM, you will translate dealership needs into clear requirements and shipped solutions. You will manage multiple initiatives, dependencies, and trade-offs while partnering with engineering, design, data, sales, support, and product marketing. Your work will help validate usability across markets and customer segments. AutoTrader.ca \u2014 Toronto, Ontario. Use customer insight, backlog leadership, and clear communication to improve Activix CRM for automotive dealerships. Responsibilities - Learn directly from customers and advocate for dealership needs - Refine and prioritize the Activix CRM backlog - Manage initiatives, dependencies, progress, and delivery risks - Prepare launches and enable internal teams - Communicate plans, decisions, and trade-offs to stakeholders Requirements - 1\u20133 years of product management experience - Experience gathering customer and stakeholder input - Experience defining success metrics and post-launch improvements - Experience managing backlogs with Jira or similar tools - Ability to manage projects and cross-functional dependencies"
+  },
+  {
+   "id": "jsearch:SmhYNW1zTXhLTkNHYW1OS0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVXBWVFRjeE9XeHFNRGxOZWxSMGFXNUZUa0ZuV21rMFVVOUhhazVPZWxsdGRsWkhhSGRCUW5GVU1HMTZkVXB5WlU5NGN6bGFRM1ZwZVZORFltTktkV2sxY1VOdVJXTTVSM1J0VjB0aFpHMXRXRUpMZEU1Q01USlNlVU16WWxCamVuSm5aakJxY0U5d1dHOTNlVm8zUVhjeE1teFJObUUzUkVKTWEzRkJRVEZUYkRkcUxVY1NGMjFQU1doaE5WQlJRemQ1Vm5kaWExQTFMUzFIYzBGakdpSkJTRTR3UlRkRlREUkJjaTF6Um1WalptRTJPSEE0Y0V4NWNEUTFkMGRwYUVaUjpmYWM2OTljMw",
+   "source": "jsearch",
+   "publisher": "Recruit.net",
+   "title": "Decision Intelligence Product Manager",
+   "company": "Morson Talent",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://www.recruit.net/job/decision-intelligence-product-manager-jobs/BD8A0EA1B5FAED84",
+   "posted": "2026-12-15T00:00:00+00:00",
+   "salary": "",
+   "description": "Lead Decision Intelligence product strategy remotely at OPG, connecting cyber security stakeholders with data-driven delivery and adoption. This 100% remote role requires product leadership and analytics expertise. OPG seeks an experienced Product Manager to guide its Decision Intelligence data product. You will connect business, technical, and client perspectives while supporting cyber security and corporate functions. The work spans product vision, stakeholder needs, agile delivery, compliance, and measurable adoption. Key Responsibilities: Define the product vision, strategy, and roadmap Align product goals with cyber security business objectives Translate stakeholder needs into requirements and user stories Lead ideation, design, implementation, and delivery Track success metrics and improve product adoption Requirements: Bachelor\u2019s degree in business, computer science, engineering, or related field Five-plus years managing data, analytics, or decision intelligence products Experience delivering complex data-driven products from concept to adoption Strong analytical, communication, and stakeholder management abilities Familiarity with agile, data governance, cloud, AI/ML, or BI tools Shape OPG\u2019s Decision Intelligence product through strategy, stakeholder engagement, agile delivery, compliance, and adoption. #J-18808-Ljbffr"
+  },
+  {
+   "id": "jsearch:dGNXNmJ4VXJ0UUlUX3hfVUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZamMzZVVrM1NEaGZPWEE1Y0hST1ZXdE9SWFZvTjNGQmFrWTRlbFJGTWtKWVRUYzBRM0pvVW1wWlUzbGplSGhrTWxrMldXRnZSbmgwTkZoRGNscEthMTloVFhsU1VWQkpVVkJ1TlRsWWF6UlJTVkpOV0dkM05FUkhZMGRPUVdsRU5uZHhUMFZ3TTNCQ05GWTNjV1JOUVU1UExXWXdPRVIzZHpWWFFtTXdWRkpHVjJ4dGRHNFNGMjFQU1doaE5WQlJRemQ1Vm5kaWExQTFMUzFIYzBGakdpSkJTRTR3UlRkRmNFMTZTakYzYUhkdmEwTnZibUpMYUdSMVN6WlRWRFJZTFRkMzpkODUyZjk1Yw",
+   "source": "jsearch",
+   "publisher": "Toronto Jobs Expertini",
+   "title": "Senior Payments Product Manager Toronto",
+   "company": "Corpay Cross Border",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://toronto.ca.expertini.com/job/senior-payments-product-manager-toronto-toronto-corpay-cross-border-3875-16997109/",
+   "posted": "2026-12-15T00:00:00+00:00",
+   "salary": "",
+   "description": "Corpay seeks a Senior Product Manager in Toronto to lead virtual accounts, payment rails, and banking integrations within its Cross Border business. This senior product management role spans discovery, delivery, and continuous improvement across virtual accounts and MCA capabilities. You will manage integrations with banks, BaaS providers, schemes, clearing networks, and payment-rail partners. The work includes requirements, testing, launch readiness, reconciliation, and operational controls. Key Responsibilities: Lead discovery through workshops, feedback, data, and market research Deliver banking products from scope through post-launch improvements Manage epics, user stories, requirements, milestones, and delivery risks Coordinate testing, certification, pilots, launches, monitoring, and defect closure Coach junior Product Managers through complex integration delivery Requirements: Significant product management experience in payments or financial technology Experience delivering virtual accounts, payments, collections, or reconciliation capabilities Experience with bank, clearing, scheme, or payment-rail integrations Strong discovery, Agile backlog management, and launch planning skills Knowledge of APIs, SWIFT, or ISO 20022 messaging preferred Bring payments expertise and integration leadership to Corpay\u2019s virtual-account portfolio, supporting delivery, testing, reconciliation, and continuous product improvement. #J-18808-Ljbffr"
+  },
+  {
+   "id": "jsearch:ZFZoQjZSSUp4b1RZQ1BGOEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWGhtYm1kVlExWjFMVzVaVjFOWGNWOXBUVXBDVWpCNFpreFZaV3hYUlRkM2EwMXpOVWg2VUhacmNtaGtXR2MzZDBoSE4wd3plbFoxYTBGUGRHY3dSamxOT1Uxa1dXeElaekpCY2s0d1pGUmxZelZLTTBrNGMxUkdZVlYxUmxoNE5IZFdZVUYxWjAxaVJtSlJXbnBDVUdKb2JITkxaMTk1Y2t0bmJFTTJiR0pTZGpGRk9FNFNGMjFsU1doaE56WnhTRFJsYnpWT2IxQnFUMU41TWtGdkdpSkJTRTR3UlRkR2VrWkRieTFUT1VkT1FUTTRhRmMzYm1WMlpFcFphbEpLTWt4MzoxNWE0MGEwZQ",
+   "source": "jsearch",
+   "publisher": "Recruit.net",
+   "title": "Enterprise ERP Business Product Manager",
+   "company": "University Health Network",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://www.recruit.net/job/enterprise-erp-business-product-manager-jobs/E32A772B55A400B7",
+   "posted": "2026-12-15T00:00:00+00:00",
+   "salary": "",
+   "description": "Drive business product direction for enterprise ERP at UHN, using governance, roadmap planning, and consensus-building to advance Finance capabilities. This full-time Finance ERP Product Manager shapes SAP product governance and coordinates priorities within the Finance Business Innovation Office. You will establish collective recommendations, facilitate stakeholder decisions, and maintain clear business and technical accountabilities. The position also supports BIO assessments, implementations, and portfolio priorities involving SAP integrations. Key Responsibilities: Establish and facilitate cross-functional Finance SAP governance Document decisions, ownership, risks, limitations, and transitions Prioritize changes by value, risk, urgency, and user impact Coordinate solution reviews, business testing, and readiness activities Connect ERP priorities with capability and transformation roadmaps Requirements: Undergraduate degree or equivalent education and experience Product ownership, business analysis, ERP, or enterprise application experience Experience building roadmaps, backlogs, requirements, and acceptance criteria Cross-functional governance and stakeholder-management experience Relevant CPA, CBAP, PMP, SAP, or product certification is an asset Advance UHN Finance operations through enterprise ERP governance, product direction, stakeholder alignment, and disciplined portfolio coordination. #J-18808-Ljbffr"
+  },
+  {
+   "id": "jsearch:QVBKYXRHLXR2UXBNV2hHQkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZUzFIUVU1dFpGVjRjMWhCWVU1dldEaHJObFV0ZG5CeVowZHVhV3huU3pKU1Z6aGpUa3N0TlhCeVdWWkVlWFJNYlhOWlZYaEVVaTE0V0MxdVZuQlBWUzFCT0hkQldFVTBTazk1WDJzeWFFOVVNV3RuZFVRdFdXWTRlRXBUTVVaUWVYTkJURTV4VkdOc1FuSlZOR3hvVEVNNGFWbDVhMDB0ZG1sWlUxbDVVMmxyYkhremNuWVNGMjFsU1doaE56WnhTRFJsYnpWT2IxQnFUMU41TWtGdkdpSkJTRTR3UlRkSE5WQTFSRE5MVm1GQ1ozcE1lRlJyVUhCbE9EWlNaaTFNTXpKQjpmYzgzZTg4Nw",
+   "source": "jsearch",
+   "publisher": "Talent.com",
+   "title": "Insurance Data Product Manager - AI/ML & GTM Strategy",
+   "company": "Tiger Analytics",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://ca.talent.com/view?id=640743810162819878",
+   "posted": "2026-12-14T00:00:00+00:00",
+   "salary": "",
+   "description": "Tiger Analytics is an advanced analytics consulting firm recognised for our deep expertise in Data Science, Machine Learning, and AI. Our partnerships with Fortune 100 companies enable us to tackle complex business challenges and drive value through innovative analytical solutions. We are looking for an experienced Product Manager to lead the strategy, development, and go-to-market execution of data products within the Insurance domain. This role requires strong product ownership, stakeholder management, and hands-on collaboration with engineering and analytics teams. Key Responsibilities \u2022 Product Strategy & Roadmap: Own and execute the product vision, strategy, and roadmap for technology-enabled actuarial and insurance solutions, aligning product priorities with business objectives. \u2022 Actuarial & Insurance Domain: Understand actuarial and insurance business functions, including pricing, underwriting, reserving, risk modeling, claims analytics, and financial forecasting, and translate business challenges into technology solutions. \u2022 Product Requirements: Define product capabilities, user requirements, and business use cases, translating complex actuarial and insurance needs into clear product requirements, user stories, and acceptance criteria. \u2022 Product Metrics: Define and track product OKRs, KPIs, and adoption metrics to measure business impact, platform performance, and user engagement. \u2022 Technical Collaboration: Partner closely with engineering, data science, analytics, and actuarial teams to develop, validate, and showcase proof of concepts, prototypes, and product demos. \u2022 Stakeholder Management: Collaborate with business leaders, actuaries, insurance SMEs, and technical teams to prioritize requirements, manage dependencies, and ensure successful product delivery. \u2022 Go-to-Market & Adoption: Drive go-to-market initiatives, product awareness, stakeholder engagement, and adoption of platform capabilities across enterprise teams. \u2022 Governance & Compliance: Ensure products align with applicable insurance and financial services regulatory, compliance, data privacy, and risk management requirements. \u2022 Executive Communication: Communicate product strategy, roadmap progress, business outcomes, and key decisions to senior leadership and stakeholders. \u2022 Continuous Improvement: Gather user feedback, identify opportunities for product enhancements, and continuously improve platform capabilities based on business needs and industry developments. \u2022 Experience in Technical Product Management, Product Management, or Platform Product Management, preferably within insurance, actuarial, financial services, or risk analytics. \u2022 Strong understanding of actuarial and insurance concepts, such as pricing, underwriting, reserving, claims, risk assessment, or actuarial modeling. \u2022 Demonstrated experience translating business and domain-specific requirements into technical product features, user stories, and product roadmaps. \u2022 Experience working with engineering, data science, analytics, and business teams to deliver technology-enabled products. \u2022 Familiarity with data platforms, analytics solutions, AI/ML-enabled products, or actuarial modeling systems. \u2022 Experience defining product OKRs/KPIs, measuring adoption, and communicating product value to stakeholders. \u2022 Strong communication, stakeholder management, prioritization, and problem-solving skills. \u2022 Understanding of insurance or financial services governance, regulatory, and compliance considerations. Significant career development opportunities exist as the company grows. The position offers a unique opportunity to be part of a small, fast-growing, challenging, and entrepreneurial environment, with a high degree of individual responsibility. Tiger Analytics provides equal employment opportunities to applicants and employees without regard to race, color, religion, age, sex, sexual orientation, gender identity/expression, pregnancy, national origin, ancestry, marital status, protected vetera"
+  },
+  {
+   "id": "jsearch:VFRJbndfX1lBNFgwenVSbkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVlZqZVZJNFdVSXpkRGR1YWxOYVgxUmthREJsYkhwSmQxaG1UelV0Y1dWdFNFcFRlV04wYm1kRWVUa3lUR0prU20xSFdESmZSa0p1ZUcxeFREQnBaRU5WVDFWclRHTXlaVEpGZWxWalJGWlFjSFZsYVd0WllrNDVWMFI1TkRoUWMzcGphVFJaUkdkSlMxbHRhMEZNUzNOMGNrUkNRbFpSWkdGaWFITTVNR2wwWW5KaU5YY1NGMjFsU1doaE56WnhTRFJsYnpWT2IxQnFUMU41TWtGdkdpSkJTRTR3UlRkSFJVVjBaa3MxYUdWSFpFcHZVR0pWY2pWUFNFWnRZemxTUTJWUjoxNGYyZGUzOA",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Data & BI Product Lead | Hybrid Toronto",
+   "company": "ShyftLabs",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://www.jobleads.com/ca/job/data-bi-product-lead-hybrid-toronto--toronto--e5532bbb3c4ddfd150b8b332b1286464f",
+   "posted": "2026-12-14T00:00:00+00:00",
+   "salary": "$110K\u2013$130K a year",
+   "description": "ShyftLabs is hiring a Product Manager \u2013 Data & Business Intelligence to support data-driven products and BI solutions for a leading enterprise client. The role spans Tax & Finance, Consumer Reporting, Shopify feature rollouts, and upcoming launches, connecting business stakeholders with data engineering, analytics, and technical delivery teams. Candidates should bring at least three years of product management experience and familiarity with BI platforms and product tools."
+  },
+  {
+   "id": "jsearch:WS1YZmRwNlVFVjNsUkxtbEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbW95ZUhWaGFqRkhTa1Z3UjA4elpuUnpVazVYYzJsQ1EwUnJjMDVsUkVWSU5XcHpWVTFSWld0VGFGbzNMWGx1TlhacGJpMTNkRlpDWHpSRFMybEtkMlo2WVc5WVptVlllVm8wVUVOWmVFVjBNVUpWZW14dExXTkRRMTl1VTBGWVFVVldVMHRqU3pCblRtZGpSbmxUYTJnMGFHSmhaRnB5U1VoMVkyTTNRVzFEUTBSc2JsTVNGMjVQU1doaE5WQnlURTlYY0hWaVdWQXRaRU56YzFGbkdpSkJTRTR3UlRkR2RqWlNRMjVhYjAxVFlsOTZkSGRpU1VnNU1IUnZSMTkwUTBWMzpkYjBmYjIzNw",
+   "source": "jsearch",
+   "publisher": "Careers At Autodesk",
+   "title": "Principal Product Manager, Flow Studio (GenAI Products)",
+   "company": "Autodesk",
+   "location": "Ontario   (+19 others), Canada",
+   "remote": false,
+   "url": "https://jobs.autodesk.com/careers/job/1443153040334-principal-product-manager-flow-studio-genai-products--amer-united-states-new-york-remote?domain=autodesk.com",
+   "posted": "2026-12-14T00:00:00+00:00",
+   "salary": "",
+   "description": "Job Requisition ID # 25WD92702 25WD92702, Principal Product Manager, Flow Studio (GenAI Products) L\u2019affichage de poste en fran\u00e7ais suivra! / The French job posting follows Position Overview As the Principal Product Manager for Flow Studio, you\u2019ll help turn product strategy into action. You\u2019ll connect teams across Autodesk, translate emerging GenAI opportunities and customer needs into clear priorities, and help drive products and capabilities from strategy through launch. You\u2019ll work closely with Product, Engineering, UX, Marketing, Sales, Legal, Trusted AI, and customers\u2014bringing clarity to complex initiatives, removing blockers, and keeping teams aligned in a fast-moving AI landscape. This is an opportunity to work hands-on with emerging generative AI technology and help shape how it transforms visual effects and content creation. Location: East Coast Canada or US (Remote) Responsibilities * Translate Flow Studio\u2019s product strategy and emerging GenAI opportunities into clear roadmaps, priorities, decisions, and action * Keep priorities, dependencies, risks, owners, and next steps visible across teams * Engage with customers and partners to understand how AI is changing creative workflows and turn feedback, usage patterns, and market signals into actionable insights * Experiment hands-on with leading AI tools and track new models, competitors, workflows, and capabilities to identify implications for Flow Studio * Coordinate Product, Engineering, UX, Marketing, Sales, Legal, Trusted AI, and other stakeholders to keep initiatives moving * Partner with go-to-market teams on positioning, readiness, enablement, dependencies, and launch execution * Navigate a large, matrixed organization, surface risks early, drive decisions, and escalate when needed * Build executive-ready presentations and narratives that simplify complex product and AI topics and drive alignment Minimum Qualifications * 8+ years of experience in product management, product operations, program leadership, or a related role * Strong knowledge of generative AI and AI-powered creative workflows, with hands-on experience using modern image, video, animation, performance, AI filmmaking and AI production tools * Experience bringing AI/ML or other technically complex products from concept through production and launch * Proven ability to lead complex, cross-functional initiatives across Product, Engineering, Marketing, Sales, Legal, governance, and customer-facing teams * Strong product judgment and the ability to translate strategy into actionable plans, manage competing priorities, and make pragmatic trade-offs * Exceptional written, verbal, and presentation skills, including executive-level storytelling * A highly organized, proactive working style and a track record of creating clarity and momentum in fast-moving environments * Commitment to responsible AI development and effective partnership with Legal, Trusted AI, and governance teams * Media & Entertainment, VFX, animation, gaming, or creative technology experience is required * Bachelor\u2019s degree in Business, Engineering, Computer Science, or equivalent experience Preferred Qualifications * Familiarity with Flow Studio, Autodesk Production Management, Maya, Unreal Engine, Blender, or similar creative production tools * Experience with Agile/Scrum and large, matrixed organizations * Familiarity with cloud platforms such as AWS or Azure, analytics, 3D graphics, or rendering pipelines ______________________________________________________________________________________________________________ 25WD92702, Chef de produit principal, Flow Studio (produits d\u2019IA g\u00e9n\u00e9rative) Aper\u00e7u du poste En tant que chef de produit principal pour Flow Studio, vous contribuerez \u00e0 concr\u00e9tiser la strat\u00e9gie produit. Vous assurerez la coordination entre les \u00e9quipes d\u2019Autodesk, traduirez les nouvelles opportunit\u00e9s li\u00e9es \u00e0 l\u2019IA g\u00e9n\u00e9rative et les besoins des clients en priorit\u00e9s claires, et contribuerez \u00e0 faire \u00e9voluer les produits et leurs f"
+  },
+  {
+   "id": "jsearch:bnljd3dmdEs1b3A5RHVOYUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXazVqVTFGM1pUUk1jMlJxYmtweFQyMXdNM1ZoUjFkTlRuUTNZall3ZUdZNFIxaFZla056VkRabWNsOVZjRlI2T0dWRWFXWTJURTVyVGpWVVQyNXhZbWxMUTBOTVUyMVlSRGwwWjJ0RVVWRkVkWGhxV0VsMFpYWk5lVjlET0dGbVdVcHFTVVo0TWxSU1oxUlFWSGxXY3pONWVsUTNSbEY2V2twMVdtRkhPRXBEVVRCelNHb1NGMjFQU1doaE5WQlJRemQ1Vm5kaWExQTFMUzFIYzBGakdpSkJTRTR3UlRkR1JsOWhhVE42UlhsZk1FSTVVSEZVY1RCM0xWOUZiRm8yYUVwUjpjMTJiMDk2ZA",
+   "source": "jsearch",
+   "publisher": "LinkedIn",
+   "title": "Senior Product Manager, Consumer Payments",
+   "company": "Affirm",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://ca.linkedin.com/jobs/view/senior-product-manager-consumer-payments-at-affirm-4475988650",
+   "posted": "2026-12-13T00:00:00+00:00",
+   "salary": "",
+   "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About The Product Team The Product team listens to our customers\u2019 needs and translates those insights into a clear product vision. The team works closely with design, engineering, and analytics to build scalable financial products that empower people to manage their money with confidence. We rely on empathy, curiosity, and business sense to prioritize features and improve experiences. Our role is to lead with clarity, support cross-functional execution, and champion the user in every decision. About The Role The Consumer Payments team powers how customers successfully make payments to Affirm. As a Senior Product Manager, you will create new payment experiences that make repaying easier, improve payment success, and define how payments are processed safely and cost-effectively. This is a highly cross-functional role that sits at the intersection of Product, Engineering, Analytics, Finance, Design, and Partnerships. What You\u2019ll Do We are looking for a curious, collaborative Senior Product Manager to improve how customers pay with Affirm. \u2022 We are looking for a curious, collaborative Senior Product Manager to improve how customers pay with Affirm \u2022 Focus on the customer, uncovering where paying breaks down through research and data, and sharing those insights across the team \u2022 Create new payment experiences that make repaying easier, working with Design and Analytics from discovery to launch \u2022 Design and run experiments that improve conversion, payment success, and cost \u2022 Shape how payments are processed safely and cost-effectively, weighing performance and risk \u2022 Be a trusted partner to Product, Engineering, Finance, Design, and Partnerships, exploring new opportunities together, evaluating their impact, and defining sequencing \u2022 Drive an ambitious roadmap that delivers customer and business outcomes by identifying the highest-impact bets and presenting strategy to senior leaders What We Look For \u2022 5+ years of product management experience \u2022 Analytical rigor: you are comfortable in the data and use experiment results and customer research to make product decisions \u2022 Curiosity about customers: you have strong instincts for where an experience breaks down and the drive to fix it \u2022 Experience holding informed conversations with engineers about how systems work and the tradeoffs they carry \u2022 A track record of taking products from discovery through launch and iteration, including turning ambiguous or conflicting inputs into a clear plan \u2022 Clear communication and influence: you explain tradeoffs well and build trust and alignment across Product, Engineering, Finance, Design, and Partnerships, including senior leaders, without needing formal authority \u2022 Bonus points for experience in payments, fintech, or e-commerce Base Pay Grade - N Equity Grade - 6 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company). CAN base pay range per year: $153,000 - $213,000 This posting is for an existing vacancy. Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding "
+  },
+  {
+   "id": "builtin:13379764",
+   "source": "builtin",
+   "publisher": "Built In",
+   "title": "Senior Manager, Product Management",
+   "company": "In-Store Retail Media - Walmart Global Tech",
+   "location": "Toronto, ON",
+   "remote": false,
+   "url": "https://builtintoronto.com/job/senior-manager-product-management-store-retail-media/13379764",
+   "posted": null,
+   "salary": "",
+   "description": "Senior Manager, Product Management - In-Store Retail Media - Walmart Global Tech | Built In Toronto Toronto Global Tech Hub BuiltIn.com is the global destination for tech professionals. builtin.com Popular Tech Hubs United States Austin Boston Chicago Colorado Los Angeles New York City Seattle San Francisco Australia Sydney Melbourne Canada Calgary Montreal Ottawa Quebec Toronto Vancouver India Bengaluru Chennai Delhi Hyderabad Kolkata Mumbai Pune Ireland Dublin Singapore Singapore United Kingdom London Cambridge Manchester Birmingham Bristol Industries Aerospace & Defense Construction & Trades Energy & Utilities Healthcare Hospitality Life Sciences Manufacturing Retail Transportation Companies Jobs Articles Can't find your company? Create a company profile. View All Jobs Join Log In For Employers Hire on Built In Post a Job Walmart Global Tech Jobs Senior Manager, Product Management - In-Store Retail Media Walmart Global Tech Senior Manager, Product Management - In-Store Retail Media Posted Yesterday Be an Early Applicant Hybrid Mississauga, ON, CAN Senior level Hybrid Mississauga, ON, CAN Senior level Leads strategy and execution for Walmart\u2019s global in-store retail media platform, overseeing product vision, roadmaps, MVPs, launches, and multi-market scaling. Owns customer and market problems, prioritizes requirements, partners with Engineering, Design, Analytics, Operations, and business teams, and uses data, experimentation, and customer insights to guide decisions. Mentors product peers, influences technical direction, and drives measurable business and customer outcomes. The summary above was generated by AI Position Summary... As a Senior Manager, Product Management for In-Store Retail Media at Walmart, you will help lead strategy and execution for complex products, driving end-to-end outcomes from discovery through value realization. You will focus on the global platform that powers in-store retail media, i.e. you will design, build and scale the shared solution that lets screens, audio, apps and experiences run on one foundation and launch in new markets by configuration. This role requires deep customer and technical insight, strong stakeholder leadership, and the ability to define multi-quarter product vision and roadmaps. You will collaborate cross-functionally to prioritize initiatives, leverage data-driven decision making, and incorporate emerging technologies. Acting as a recognized authority, you will influence product direction, mentor peers, and ensure alignment with broader business objectives to deliver impactful solutions that enhance customer and operational success. About the team: The team leads product strategy and execution for in-store retail media, delivering impactful outcomes through data-driven decision making and stakeholder collaboration. By integrating customer insights with emerging technology expertise, the team defines product vision and roadmaps for the screens, audio, apps and experiences that reach shoppers in our stores and clubs. Working cross-functionally, it develops innovative solutions that make in-store media as easy to plan, buy and measure as digital media. Emphasizing rigorous discovery, prioritization, and performance measurement, team members mentor peers to advance product management practices. Focused on operational excellence and strategic growth, the team plays a key role in expanding Walmart's product portfolio and market presence. What you'll do... 12 Month Contract Position Shape and drive multi-quarter product strategy for the global platform across multiple related products, leveraging deep domain expertise and data-driven insights. Own complex customer and market problems and product requirements, ensuring alignment with business goals and technical feasibility. Develop and manage comprehensive product roadmaps through MVP creation, launch planning, and long-term evolution, including the standards and capabilities that let new markets onboard efficiently. Build a de"
+  },
+  {
+   "id": "builtin:13366913",
+   "source": "builtin",
+   "publisher": "Built In",
+   "title": "Product Management Manager, GBT Buying & Buying Operations",
+   "company": "The TJX Companies, Inc.",
+   "location": "Toronto, ON",
+   "remote": false,
+   "url": "https://builtintoronto.com/job/product-management-manager-gbt-buying-buying-operations/13366913",
+   "posted": null,
+   "salary": "",
+   "description": "Product Management Manager, GBT Buying & Buying Operations - The TJX Companies, Inc. | Built In Toronto Toronto Global Tech Hub BuiltIn.com is the global destination for tech professionals. builtin.com Popular Tech Hubs United States Austin Boston Chicago Colorado Los Angeles New York City Seattle San Francisco Australia Sydney Melbourne Canada Calgary Montreal Ottawa Quebec Toronto Vancouver India Bengaluru Chennai Delhi Hyderabad Kolkata Mumbai Pune Ireland Dublin Singapore Singapore United Kingdom London Cambridge Manchester Birmingham Bristol Industries Aerospace & Defense Construction & Trades Energy & Utilities Healthcare Hospitality Life Sciences Manufacturing Retail Transportation Companies Jobs Articles Can't find your company? Create a company profile. View All Jobs Join Log In For Employers Hire on Built In Post a Job The TJX Companies, Inc. Jobs Product Management Manager, GBT Buying & Buying Operations The TJX Companies, Inc. Product Management Manager, GBT Buying & Buying Operations Posted Yesterday Be an Early Applicant In-Office Mississauga, ON, CAN Senior level In-Office Mississauga, ON, CAN Senior level Leads strategic product initiatives across global buying and buying operations technology. Owns epics from discovery through delivery, adoption, and value realization; defines product strategies, roadmaps, requirements, priorities, and success measures. Partners with business, architecture, engineering, QA, and delivery teams to resolve dependencies, manage risks, improve product practices, and deliver measurable business value. Builds senior stakeholder relationships and drives modernization across complex retail systems and processes. The summary above was generated by AI TJX Companies At TJX Canada, every day brings new opportunities for growth, exploration, and achievement. You\u2019ll be part of our vibrant team that embraces diversity, fosters collaboration, and prioritizes your development. Whether you\u2019re working in our Distribution Centers, Corporate Offices, or Retail Stores\u2014WINNERS, HomeSense, and Marshalls, you\u2019ll find abundant opportunities to learn, thrive, and make an impact. Come join our TJX family\u2014a Fortune 100 company and the world\u2019s leading off-price retailer. Here at TJX Canada, we are an equal opportunity employer committed to the inclusion and accommodation of all individuals. Job Description: We\u2019re looking for a(n) Product Management Manager, GBT Buying & Buying Operations to lead strategic initiatives that shape the future of Buying and Buying Operations technology across TJX\u2019s global business. This is an exciting opportunity to combine your techno-functional expertise, product leadership, and business knowledge to drive meaningful transformation and deliver measurable results. You\u2019ll take ownership of high-impact initiatives from discovery through delivery and adoption, influencing key decisions and collaborating with cross-functional partners. If you're a proactive, strategic thinker who thrives on solving complex challenges and turning ideas into business value, this is your opportunity to make a lasting impact! Why Work With Us? We value integrity, respect, and teamwork, encouraging a unique and inclusive culture. Immediate access to our Group Benefits package, including a Health Care Spending Account, Associate & Family Assistance Program, and various well-being resources Management Incentive Plan along with a robust Retirement Savings Program A competitive vacation package, paired with a Vacation Trade Program that allows you to opt in for an extra week. Enjoy Associate discounts at our stores, available to you and eligible family members. Comprehensive training and development resources designed to help you learn, grow, and succeed. Exciting career paths with growth opportunities and tuition reimbursement to support your career progression. What You\u2019ll Do: Own and drive multiple strategic epics across the full lifecycle, from discovery through delivery, adoption and value realization."
+  }
+ ]
+}
