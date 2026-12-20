@@ -1,0 +1,442 @@
+{
+ "run_at": "2026-12-20T10:42:43.787720+00:00",
+ "date": "2026-12-20",
+ "runs": [
+  "2026-12-20T104243Z"
+ ],
+ "source_counts_after_filters": {
+  "jsearch": 25,
+  "remoteok": 1,
+  "weworkremotely": 2,
+  "adzuna": 0,
+  "builtin": 3
+ },
+ "new_count": 10,
+ "diagnostics": {
+  "jsearch: product manager in Toronto, ON (ca)": {
+   "returned": 19,
+   "kept": 15,
+   "error": null,
+   "rejected_by": {
+    "title": 4
+   },
+   "rejected_samples": [
+    "[title] Product Marketing Manager, Revenue suite | Stripe, Inc. | Toronto, ON, Canada | 2026-12-17T00:00:00+00:00",
+    "[title] Senior Manager, AI Product Strategy | eBay | Toronto, ON, Canada | 2026-12-19T00:00:00+00:00",
+    "[title] Chef de Produit D\u00e9veloppement Senior (H/F) | Grass Valley | Toronto, ON, Canada | 2026-12-18T00:00:00+00:00",
+    "[title] Titulaire principal de produit | Accenture | Toronto, ON, Canada | 2026-12-18T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "product manager in Toronto, ON",
+     "cursor": "EvcGCrcGQUREYldlWTBZZkltbXBzZzdTSXgxSDBPQWZfb25nX25CRDhoT1BtTE5tWVV0a0p6YVdfMU9ZZlZySFVxY0Uwa3FXUWxzbzdKcTdJbnExRGdqbmw1SExrSndfUmc3TlRGNzZjZzNVNGt6UDQ2RXFFX0ZHaVpYbmowOFlQSjN5MDdvS001Tmp2WTdUaV91SXZWbExjdk94YnVuMnVFbkNqNG56SHIyY0I1UFZkVFJMelVNNGk1LWExQ0ZSRGZLbE1Yby1IWW5paWxUejU3dC1GQlQ5WEQzaml4UlZZVzhvdjQ5d1NzOFE4dTd6R2FFa09tX091eXhCQTRWYjBGd2tqd29QVllnOWpERURJbWJ0dnFjRkE3Rk1tMk9sV2x2dEFYQVVuQjhJMXVHUmI3RGZWNFFWRWZfNjUzb1RBU2w2NmxYM1lvRElVXzNPZGE5YjF2MVpRNTdVSmRqWjBhcVpweTFDMi1xNGFmR0V1eG9BNkV1aEJGWWJHTGY1YXVfZWExX0JYVmx3QlFzelpMUFNPTC1pU1YtdnZVWmxLMmNRZWZGTHJvT0JILWp6TWpaZ1FOVkdRZGZsVXdZS1dPNDJTZnBnTmg4bmt1eE45RENncU0zOC1sRUpOa3JIN19vRERVMzU0ek95bFZtQWJsaGZHT3JvSVA4VUVTYm9COFlUUGZHZHlmaVhScjZNdEx5eWRrNTBSV0hSQkdubEZOS3hLMjZCakwzMldlMXI2ZzNRUEF4b2JiWEY1N1d2ekhvSzkxNGZyMktmT1F5NkgzRlI1N2FQeVFSUG5aX2dzUkxybWJZQXhuazhUTkV4b0NZdU00OFRSMTdicW9BeUxtLTVBczRYeGg1eU9xNXpnXzEwYWdGR0RaZjNIR2dReVYySFR6Nm1EZFl0enR3MmRxdE5aNEM4WFJQVzBqYTI3ZF9ZSktlSDNZeEJzOFFBalI1N29BeU9WM3YyY0lGN2g2bXFtalQzcG5mTDZqUk9yM2xOcDBZa2gxUDRkZTNzY3E2OTNmQUF4OTc1SnpBTy1XNzdhUW84d0l3ZWlfQkRGajh3dDVjZTNGbTAxdVhXalJ4T1hzdmptYUpEbxIXSkxFbmE4eTdCSmV5bXRrUDMtNlFtQVUaIkFITjBFN0g0MjJWN0hOQzF2dFFwa3RiQ3ktLVhiUDUzaUE",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "ca",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10,
+    9
+   ]
+  },
+  "jsearch: remote product manager Canada (ca)": {
+   "returned": 10,
+   "kept": 1,
+   "error": null,
+   "rejected_by": {
+    "location": 6,
+    "title": 3
+   },
+   "rejected_samples": [
+    "[location] Product Manager, Direct Sales & Advertising Solutions | Playwire | Canada | 2026-12-18T00:00:00+00:00",
+    "[title] Distinguished Product Operations Manager - Canada remote | Autodesk | Vancouver, BC, Canada (Remote) | 2026-12-18T00:00:00+00:00",
+    "[location] Product Manager (Platform Experience) | Remarcable, Inc. | Vancouver, BC, Canada | 2026-12-17T00:00:00+00:00",
+    "[location] Product Manager - Data Platform | Enveritas |  | 2026-12-17T00:00:00+00:00",
+    "[location] [TEST] Product Management Consultant (f/m/x) | Product People - Talent Pool |  | 2026-12-17T00:00:00+00:00",
+    "[location] Senior Technical Product Manager \u2013 Microgrid Controller | Ulteig | Canada | 2026-12-19T00:00:00+00:00",
+    "[location] Staff Product Manager, Consumer Growth Loyalty | Affirm | Hamilton, ON, Canada | 2026-12-18T00:00:00+00:00",
+    "[title] Remote Creator Manager- Montreal, Quebec Canada | Grail Talent | St-Bruno-de-Montarville, Quebec  (+1 other), Canada (Remote) | 2026-12-18T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "remote product manager Canada",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "ca",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10
+   ]
+  },
+  "jsearch: senior product manager (us, remote)": {
+   "returned": 10,
+   "kept": 9,
+   "error": null,
+   "rejected_by": {
+    "title": 1
+   },
+   "rejected_samples": [
+    "[title] Remote Senior Product Design Manager | Referral Board | Anywhere (Remote) | 2026-12-19T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "senior product manager",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "work_from_home": true,
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "us",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10
+   ]
+  },
+  "remoteok": {
+   "returned": 99,
+   "kept": 1,
+   "error": null,
+   "rejected_by": {
+    "title": 97,
+    "location": 1
+   },
+   "rejected_samples": [
+    "[title] Principal Security Engineer \u00e2\u0080\u0093 Threat Detection & Response | CDW | US Only (Remote) | 2026-12-19T10:40:07+00:00",
+    "[title] Onboarding Engineer - MEXICO | CDW | North America (Remote) | 2026-12-19T10:20:08+00:00",
+    "[title] Software Engineer III - AI SDLC Engineer (Remote) | CrowdStrike | US Only (Remote) | 2026-12-19T10:00:07+00:00",
+    "[title] Sr. Product Operations Manager, Falcon Complete (Remote) | CrowdStrike | US Only (Remote) | 2026-12-19T09:20:07+00:00",
+    "[title] People Operations Lead | HighLevel | US Only (Remote) | 2026-12-19T08:20:07+00:00",
+    "[title] AI Solutions Specialist Editor | Thomson Reuters | US Only (Remote) | 2026-12-19T08:00:08+00:00",
+    "[title] Senior Recruiter | Directive | Toronto (Remote) | 2026-12-19T08:00:08+00:00",
+    "[location] Product Manager | Super Dispatch | Europe (Remote) | 2026-12-19T07:00:08+00:00"
+   ]
+  },
+  "weworkremotely": {
+   "returned": 188,
+   "kept": 2,
+   "error": null,
+   "rejected_by": {
+    "title": 108,
+    "location": 2,
+    "too old": 76
+   },
+   "rejected_samples": [
+    "[title] Software Product Engineer (Remote Opportunity) | VetsEZ | USA Only (Remote) | 2026-12-18T17:00:07+00:00",
+    "[location] Senior Product Manager, Gracenote Sports | The Nielsen Company | UK Only (Remote) | 2026-12-18T16:20:07+00:00",
+    "[title] Senior Engineering Manager, AI Foundations | Coinbase | Anywhere in the World (Remote) | 2026-12-13T18:33:50+00:00",
+    "[title] Senior Engineering Manager | Coinbase | Anywhere in the World (Remote) | 2026-12-13T18:33:44+00:00",
+    "[title] Staff Software, Engineering \u2013 Analytics Engineering, Core Data Science | Pinterest | Anywhere in the World (Remote) | 2026-12-13T18:31:35+00:00",
+    "[title] Staff Software Engineer, Infrastructure Data Engineering | Pinterest | Anywhere in the World (Remote) | 2026-12-13T18:31:35+00:00",
+    "[title] People Systems Recruiting Administrator | Stripe | Anywhere in the World (Remote) | 2026-12-12T18:32:55+00:00",
+    "[too old] Principal Product Manager, Tigris Agent Cloud | Dropbox | Anywhere in the World (Remote) | 2026-12-12T18:32:21+00:00"
+   ]
+  },
+  "builtin search 1": {
+   "returned": 0,
+   "kept": 0,
+   "error": null,
+   "rejected_by": {},
+   "rejected_samples": [],
+   "http_status": 200,
+   "links_found": 5
+  },
+  "builtin job pages": {
+   "returned": 5,
+   "kept": 3,
+   "error": null,
+   "rejected_by": {
+    "title": 2
+   },
+   "rejected_samples": [
+    "[title] Global Procure to Pay Systems Operations Lead -Senior Vice President",
+    "[title] GM, New Bets (0-1 products)"
+   ]
+  }
+ },
+ "jobs": [
+  {
+   "id": "jsearch:cEhlSXhxNm5NUXRTTDVJNUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVk5IVEdGMk5sTnhibmRUVFdSNGNVVTVTMHR2UVRka09XbzJMWGxUTUVobmJIbG9WSFpNYUdwRVFsQlpORU40YlVjNGVFWlhPWE55UWw5elJuWjVXVXczVkZCb1JXZFVlWEF3Y2tOTVRHWmFWRFpaVDBoNWJFcDRkMGcyTlhSNVRVZzVhRmxrZUMxM1VHWTNUakZ4U1RsUWVVcHRMVTlVVWxsNGJUWlpNVVJqU0hsek4zSVNGMHBNUlc1aE9IazNRa3BsZVcxMGExQXpMVFpSYlVGVkdpSkJTRTR3UlRkRk1FczFObTAzZWxvM1EwdFBYMnBmTWt3ME9HOTZPVEZ2YVdabjpkODhlYTg5MA",
+   "source": "jsearch",
+   "publisher": "LinkedIn",
+   "title": "Product Manager,  Inference Platform",
+   "company": "Cohere",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://ca.linkedin.com/jobs/view/product-manager-inference-platform-at-cohere-4383967878",
+   "posted": "2026-12-19T13:00:00+00:00",
+   "salary": "",
+   "description": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We\u2019re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! Role Overview We're seeking a senior product leader to own Cohere's Inference as a Service business end to end. The product is sovereign, self-serve inference: a mid-market or enterprise buyer picks a model, a region and a GPU size, and is running the same afternoon with no procurement cycle and no infrastructure of their own. You'll decide which open-weights and first-party models we serve, in which regions and on which hardware, set the rate card they sell at, and carry the revenue and margin that follow from those calls. You own the platform around that endpoint as well, from the console and dashboards a customer administers their deployment through to the catalog of first-party and third-party models behind it. You'll set the strategy and run the execution, which means choosing where to spend across serving efficiency, the self-serve console and regional capacity when all three want the same budget, and shipping the deployment framework that removes infrastructure barriers while holding the line on data residency, compliance and operational confidence. You'll do that across engineering, serving, finance, legal and GTM without formal authority over most of it, and you'll be accountable for the outcome rather than for the roadmap. The timing is most of the opportunity. Every serious company is deciding where its models will run and what it costs to keep them running, serving demand is climbing faster than anyone can rack hardware for it, and very few of those buyers are willing to hand their data to an operator who can read it. We are starting this business from a standing start, with the models, the silicon and the encryption already in place and almost no one else able to offer the combination. You would be taking a product to market in the window where that advantage is still ours, building one of Cohere's major revenue lines from its first customer onward, and shaping how a generation of companies buys AI it can actually trust. Responsibilities \u2022 Own the P&L for Inference as a Service: carry the revenue number, set the rate card, and keep blended margin above the floor as the catalog and the fleet grow. \u2022 Own the inference platform itself: the console and dashboards where customers see usage, spend, API keys, access control and attestation, and the value-add tooling that makes a managed endpoint worth more than a raw one. \u2022 Own the model inventory across first-party and third-party models: what enters the catalog, how it is grouped by provenance, what it is priced at, and when something is quantised, replaced or retired. \u2022 Set the roadmap and the investment case across serving efficiency, the self-serve surface and regional capacity, and make the call when those three compete for the same budget. \u2022 Build the commercial motion with GTM from the ground up: self-serve acquisition for the mid-market, a sales-led motion for enterprise, and the partnerships that monetise capacity we would otherwise leave idle. \u2022 Stay close to the market: talk to customers and developers about integration friction and unmet needs, track competitor pricing, catalogs and launches, and follow where models and "
+  },
+  {
+   "id": "jsearch:R1pjNWNtSUU4dkcwWnFUUEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbXRwYVRSVWVGOUlUVXczZW1oTVdrcFJXRlV0YTE4MGFra3dUMm8yYVV4cFZUUm5SVzFwTlZKM1ZEUlZkMnBzWkdodFgzZFhNSFJDV25GTmEyRTNhemhhV0RKWlduQjNYMFZyYjJSaGRFdG1ibmgyYTJKQ1VUWlBNblF3VGtoTFJEbHVRVlZTYUVaT2RWWmpOMlV5ZGxscFR6RmlMVFJPTjNwTk56RkxUVlpWVG1GUGIySVNGMDFpUlc1aE9FZzRUSFJZVkRWT2IxQjFTbUpKTkZGckdpSkJTRTR3UlRkR1VIVndYMHRuZDNSSmVUUktRbFpzWWpKbE1qTTFhSEJmZGtOQjo1Mjk5OWY4YQ",
+   "source": "jsearch",
+   "publisher": "Jobgether",
+   "title": "Director/Senior Director - Product Management - Collections",
+   "company": "FICO",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://jobgether.com/offer/6b26792729a150d735866284-director-senior-director---product-management---collections",
+   "posted": "2026-12-19T12:00:00+00:00",
+   "salary": "164K\u2013258K a year",
+   "description": "This is a fully remote job, the offer is available from: United States FICO (NYSE: FICO) is a leading global analytics software company, helping businesses in 100+ countries make better decisions. Join our world-class team today and fulfill your career potential! The Opportunity As Senior Director, Product Management you will own the strategy, roadmap, and delivery of our collections solution set. Our collections solutions help lenders and servicers decide, in real time, the most effective way to engage each customer who is falling behind, balancing recovery, customer outcomes and affordability, operational cost, and regulatory requirements. You will turn market insight and client needs into differentiated, scalable offerings built on FICO's decisioning, analytics, and AI capabilities. What You\u2019ll Contribute \u2022 Define the vision, positioning, and multi-year roadmap for the collections solution set, including packaged offerings, accelerators, and platform integrations. \u2022 Prioritize the roadmap using client feedback, market trends, competitive analysis, and business value; make clear trade-offs and communicate them. \u2022 Build and maintain business cases, pricing and packaging inputs, and success metrics (adoption, revenue, client outcomes such as roll rates, cure rates, and cost to collect). \u2022 Write clear requirements, user stories, and acceptance criteria; partner with Engineering and Data Science through the full development lifecycle. \u2022 Drive release planning, go-live readiness, and quality, with attention to explainability, governance, fair treatment of customers, and responsible AI practices. \u2022 Identify and prioritize generative AI use cases within the collections solution set (for example agent assistance, conversation summarization, communication drafting, and strategy analysis), defining the guardrails, human oversight, and evaluation criteria needed to deliver them responsibly. \u2022 Coordinate with Professional Services and partners to ensure repeatable, scalable client implementations. \u2022 Engage with clients, prospects, analysts, and partners to validate use cases across the collections lifecycle, such as early-stage delinquency, treatment strategy and channel optimization, hardship and customer vulnerability, promise-to-pay and settlement, and agency and recovery management. \u2022 Equip Sales, Marketing, and Customer Success with product knowledge, demos, and use-case content, working within FICO's approved marketing review processes. \u2022 Track competitors, regulatory developments, and emerging technology (including generative AI and agentic approaches applied to collections and customer engagement) and translate them into product opportunities. \u2022 Define and monitor KPIs, including client adoption, time to value, uplift from collections strategies, and product health. \u2022 Ensure products meet FICO standards for security, privacy, compliance, and AI governance, and account for collections-related regulation and conduct expectations in target markets. What We\u2019re Seeking \u2022 Demonstrated experience with collections, recovery, credit risk, customer engagement, or decisioning technologies, or equivalent domain knowledge of the delinquency and collections lifecycle. \u2022 Expertise with collections platforms, real-time decision platforms, rules engines, optimization, or omnichannel communication and contact-center technologies. \u2022 Strong knowledge of machine learning and analytics concepts, and the ability to collaborate effectively with data scientists. \u2022 Extensive product management experience in enterprise software, analytics, or financial services technology. Proven record of taking products from concept through launch using agile methods. \u2022 Strong analytical, communication, and executive presentation skills, with the ability to influence without direct authority. \u2022 Experience in banking, consumer lending, credit cards, auto finance, mortgage servicing, telecommunications, or utilities, within regulated environments. \u2022 Hands-on ability with "
+  },
+  {
+   "id": "jsearch:T3hxdERnSkhuRHJpNXBXeEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2RZZFhFeGRWaFlWMTlZUmtsUU9EWnJkM1F5U1ZKVVZEZGhOMTl3UkUweU1YY3hjVmxKWkZwVWJYRjVNa05IV2kxNVNsYzBlVnBxY0daRFFrSTFVbU0xZW05WGQyWmxZblZaYkZCWmRIVkNZbVl3VTFWME4ydDFSMWhKU21Vd1RHVk5WblZHTlU1eGIzVk5hVzB6YlVkWU5sUndZa3BUWnpSSGVVNUdUMHh4TjNWWlJIUVNGMHBNUlc1aE9IazNRa3BsZVcxMGExQXpMVFpSYlVGVkdpSkJTRTR3UlRkR01WY3hhVWM0WW5NM1EzUlFPVlJEUjA1cFgyeDJNbUkyV1RSbjpkMGRiNzRkMA",
+   "source": "jsearch",
+   "publisher": "Jobrapido.com",
+   "title": "Product Manager Vice President - Receivables",
+   "company": "Unspecified",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://ca.jobrapido.com/jobpreview/1620780625470423040",
+   "posted": "2026-12-19T00:00:00+00:00",
+   "salary": "",
+   "description": "As a Product Manager in Receivables, you are an integral part of the team that innovates new product offerings and leads the end-to-end product life cycle. We are looking for a Receivables Product Man..."
+  },
+  {
+   "id": "jsearch:bWpXLWZyMWNxVXdEYXBaVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalpLT0VVNGFVUlViRUZ6ZEdsRk16VXROMlU1T1hodVQwazBSV3hXYlZWMVZVdFRlVzVQYlU0MFZtVmpiVFI1VjJOcFdEVlFRakk0Vkd4NFNFeFZlRVpEVkZaS2JVeFJYM3BGWnpRNFZXNXlMVlpLU2xGWE9VMDVTVEJ5TVc1UlZuWlFlVE50YzNsUFZXaHdUVGRGU0c5YVlYWjVOalZUYVZoYWRuUlpiRkJRV2paaE5EZ1NGMHBNUlc1aE9IazNRa3BsZVcxMGExQXpMVFpSYlVGVkdpSkJTRTR3UlRkRk1VUlRMVUV6VVc1ZlIzbFRiRlV5VWpaWFZqWlBUMHhtYld4Ujo3YmRkMDY1Zg",
+   "source": "jsearch",
+   "publisher": "Learn4Good",
+   "title": "Product Manager; AI",
+   "company": "Procom",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://www.learn4good.com/jobs/toronto/canada/business/5735166766/e/",
+   "posted": "2026-12-19T00:00:00+00:00",
+   "salary": "",
+   "description": "Position: Product Manager (AI) Product Manager (AI): On behalf of our Financial Services client, Procom is searching for a Product Manager for a permanent role. This position is a hybrid position with 3 days onsite at our client\u2019s Toronto office. Product Manager (AI) - Job Description: The Product Manager will be responsible for leading the direction, delivery, and adoption of AI-enabled mortgage workflows. This role involves developing a product roadmap and working closely with cross-functional teams to ensure successful product outcomes. Product Manager (AI) - Responsibilities: \u2022 Own the product vision, strategy, roadmap, backlog, release plan, and success measures for AI-enabled mortgage workflows. \u2022 Develop a deep understanding of operational workflows and identify opportunities for automation and product improvements. \u2022 Translate business objectives into clear product requirements and user stories. \u2022 Lead decision-making with the Business SME and the AI Engineering Lead. \u2022 Define baselines and track product outcomes to guide investment and backlog choices. \u2022 Coordinate end-to-end delivery across multiple teams and stakeholders. \u2022 Plan and lead user validation, pilots, and change adoption. \u2022 Use data and feedback to continuously improve workflows and contribute to the broader AI Factory. Product Manager (AI) - Mandatory Skills: \u2022 Bachelor\u2019s degree in business, engineering, computer science, information systems, design, or related discipline. \u2022 6+ years of progressive product management experience. \u2022 Ability to translate operational workflows into clear product roadmaps. \u2022 Experience working with cross-functional teams in agile or iterative environments. \u2022 Strong analytical skills to prioritize work and measure outcomes. \u2022 Practical understanding of AI-enabled products and related trade-offs. \u2022 Strong stakeholder leadership and communication skills. Product Manager (AI) \u2013 Nice-to-Have Skills: \u2022 Experience in financial services or mortgage lending. \u2022 Experience with AI-assisted product management tools. \u2022 Understanding of regulated technology environments. \u2022 Experience with broker channels and third-party partnerships. \u2022 Familiarity with change management practices. Product Manager (AI) \u2013 Assignment Length: This is a permanent position. Product Manager (AI) - Start Date: ASAP. Product Manager (AI)- Assignment Location: Toronto, Ontario, Canada. This is a hybrid position with 3 days in the office."
+  },
+  {
+   "id": "jsearch:cWhYSUlYZTFVWUw0R1FpV0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVXRvYUU4eU1GcGFTVUZEV214M1lXcDVMVzA0WVhNNFlYbHVibVptTjNRMVNFeGZjbnBxV1RKU1IxaEhhaTFqTm01SVRXMVhaMmcwZEVjMWRqWnVXbFowYUVsR2JFVllkVFEzV0hKUGMxQlpTV2xxVEdVeWRrNWpUVFJoY2poc01GcG5hbGs1WjJZeE9ITkNNbGw2WTJRemFYcE5VRVV6ZFRBelJXeG9VVFkyTVhKcVlYY1NGMDFpUlc1aE9FZzRUSFJZVkRWT2IxQjFTbUpKTkZGckdpSkJTRTR3UlRkSVUyZEhTVzF2VmxGRFdYSlpWMUJtTlVoVlZsQjFTVXRRY205QjozOWU3NmE4OQ",
+   "source": "jsearch",
+   "publisher": "Jobgether",
+   "title": "Senior Product Manager, Payments",
+   "company": "Tekmetric",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://jobgether.com/offer/6b25faab29a150d7358436a9-senior-product-manager-payments",
+   "posted": "2026-12-19T00:00:00+00:00",
+   "salary": "",
+   "description": "This is a fully remote job, the offer is available from: United States About Tekmetric Tekmetric is the all-in-one, cloud-based software helping auto repair shops run smarter, grow faster, and serve customers better. Built by a shop owner and shaped by the needs of the industry, Tekmetric brings together innovation, real-world experience, and a thriving community to help shops thrive - not just survive. From running a shop, to securing payments to engaging customers, our platform simplifies operations so shop owners can focus on what really matters: delivering exceptional service, earning trust, and growing sustainably. Officially founded in Houston in 2017, Tekmetric has grown from a single shop\u2019s vision to the industry\u2019s leading solution - all by staying true to our values of transparency, integrity, innovation, and a service-first mindset. But we\u2019re not just building shop management software. We\u2019re building a movement. We\u2019re empowering repair shops to rise above the daily grind, create meaningful connections with their customers, and lead the industry forward - one interaction at a time. Come build with us. Join the journey. Shape the future of auto repair. Working the Tekmetric Way At Tekmetric, we\u2019re building a culture where winning matters - not for ego, but because when our customers win, we win together. We move fast, stay curious, and take full ownership of our results \u2014 no excuses, no finger-pointing. If you thrive in ambiguity, take initiative, and view honest feedback as fuel for growth, you\u2019ll feel right at home here. We\u2019re direct but respectful, ambitious yet grounded, and collaborative at every level. Everyone leads through impact and is encouraged to speak up, share ideas, and challenge assumptions (even your manager\u2019s). This is a place for builders, not bystanders. Success here takes focus, follow-through, and a willingness to roll up your sleeves \u2014 but if you\u2019re driven by meaningful work and real results, it\u2019s deeply rewarding. You\u2019ll join a team that cares about the work, supports one another, and takes smart risks to achieve bold goals. Be yourself, stay mission-focused, and you\u2019ll thrive. If that energizes you, we can\u2019t wait to meet you. Where We Work: At Tekmetric, great work happens anywhere, but great teams are built through intentional connection. We offer hybrid and remote work models based on your proximity to our office hubs. Because we value in-person collaboration, travel is an expected part of every role. We come together several times a year for team and company-wide offsites to align on goals and strengthen relationships. Attendance at these events is expected and fully supported. What You\u2019ll Do Tekmetric is seeking a Senior Product Manager to own how auto repair shops get paid. You will own the payment acceptance experience end to end \u2014 the methods shops can accept, what each one costs, how quickly shops get approved to process, and how risk and disputes are handled. This is a role for someone who is energized by precision: the work rewards people who go find the answer in the data rather than wait for someone to bring it to them. You will partner closely with our General Manager of Payments, who owns the commercial relationships and the risk, operations, and support functions that sit behind the product. Key Responsibilities: \u2022 Build a Leading Payments Experience: Own the whole of what a shop experiences as Tekmetric Payments, and hold it to the standard of a best-in-class standalone provider: getting approved and onboarded without friction, taking payment at the counter and online, getting the money settled to the shop on time, having risk and disputes handled without drama, and seeing clearly what was collected, what it cost, and what is still outstanding. Each of these is a product in its own right, and your job is to make them add up to one experience a shop owner would choose on merit. \u2022 Expand Payment Method Coverage: Identify, prioritize, and launch new payment methods so shops can acc"
+  },
+  {
+   "id": "jsearch:cGJqYzl1YndXRWMxNkM4X0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV0pOY1d4NFkybHhhSFZqZDJWUVNFeEllWGd0WlhOYVVtMUxOSE5DVGtoWlYwRTNaVEJEVjE4eVNuQjFWREEzZVRSR00zbFlkV1pEWHpWU1dYUnlPV1JzU0dsWU5YQm5jM05JVUdGalpFeE9kSGRDVDFGMlh6aEJVbUpvVURGdlVVbFRkRUZ4UjJaQmQzVXdkVFpmVWxOeGRuSnZNa0pEY2kxWWRVUlJNWFZMT0VZdE5XTVNGMHBNUlc1aE9IazNRa3BsZVcxMGExQXpMVFpSYlVGVkdpSkJTRTR3UlRkSFducFRkVU5IVG05dVdtaDZUSFpwYlc5U1RESXhSSFZ5T0dSQjplOWQ2M2NmNw",
+   "source": "jsearch",
+   "publisher": "Jobs",
+   "title": "Director, Technical Product Management \u2013 Digital Platforms & Data - Apply",
+   "company": "Recrute Action",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://ca.jobsora.com/job-56236729371",
+   "posted": "2026-12-18T00:00:00+00:00",
+   "salary": "",
+   "description": "Director, Technical Product Management \u2013 Digital Platforms & Data Discover an exciting opportunity in the insurance sector with our client, where digital innovation, product strategy, and technology transformation come together. Help shape the future of digital investment platforms, enhance advisor experiences, and advance scalable, data-driven solutions that support business growth and modernization. What is in it for you: \u2022Salaried: $70-80 per hour. \u2022Incorporated Business Rate: $85-95 per hour. \u2022Contract duration: Approximately 12 months. \u2022Permanent employment: Potential for conversion to a permanent position based on performance. \u2022Work model: Hybrid, with 3 days on-site per week. \u2022Work schedule: Full-time, 37.5 hours per week. Responsibilities: Digital Product Strategy and Leadership \u2022Develop and execute digital product strategies, future-state visions, and roadmaps supporting Retail and Institutional businesses. \u2022Lead strategic planning, prioritization, and sequencing of product initiatives while balancing business needs, technical dependencies, and modernization objectives. \u2022Identify opportunities to enhance digital experiences for retail advisors across secure and public websites. \u2022Translate business priorities into scalable product capabilities, actionable roadmaps, and measurable outcomes. \u2022Provide strategic direction, technical guidance, and support to Product Managers and existing teams. \u2022Establish clear product ownership, service expectations, and adoption measures for digital platforms and integration capabilities. Data and Technical Product Management \u2022Oversee data, API, and integration capabilities supporting digital investment products and experiences. \u2022Collaborate with Engineering, Architecture, Data, and Platform teams to define requirements, technical dependencies, and integration solutions. \u2022Support initiatives involving fund data, enterprise data platforms, and system-to-system integrations. \u2022Identify and resolve data quality, accuracy, lineage, and integration issues, including missing or incorrect fund information. \u2022Coordinate the integration of new funds, investment products, and external data sources across digital platforms. \u2022Evaluate data flows between external providers, enterprise platforms, APIs, and downstream applications. \u2022Translate complex technical challenges into clear business implications and strategic recommendations. Digital Transformation and Modernization \u2022Define and advance the future-state evolution of digital products, data platforms, and integration capabilities. \u2022Assess existing products, tools, data sources, and integrations to identify opportunities for simplification, reuse, and modernization. \u2022Partner with Technology and Architecture teams to develop API-led integrations, cloud-enabled platforms, and reusable services. \u2022Support the transition from legacy systems and point-to-point integrations toward scalable, shared capabilities. \u2022Balance ongoing operational requirements with long-term transformation objectives while maintaining continuity of critical business capabilities. Stakeholder Engagement and Collaboration \u2022Build strong partnerships across Product, Technology, Data, Architecture, Operations, Risk, Legal, and business teams. \u2022Collaborate with stakeholders across Canada and the United States to align priorities and resolve complex challenges. \u2022Facilitate cross-functional decision-making involving competing priorities and technical dependencies. \u2022Communicate product strategies, business implications, and recommendations to senior leadership. \u2022Promote accountability, collaboration, and alignment across Retail, Institutional, and shared platform initiatives. What you will need to succeed: Required qualifications \u2022Bachelor's degree or equivalent experience in product, technology, data, or a related field. \u202210+ years of experience in product management, technical product ownership, or a related field. \u20225+ years of experience in a leadership role. \u20227-9 years of highly relevant"
+  },
+  {
+   "id": "jsearch:eWVwVkcydGQ3c0J3REEwR0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbU54WkVOdllXNWtPVTUyVTNkd1FVNDNRVmRNWjNZNWFFdDZNV1ZhYkdjM2VFbG5NbWd0TmxkRlIwWkhZV0k0UkhsR1QxcFdMVmxWT0dWc09VZGtXVTk0WHpaT09EUkNWbnBWWkZkeU1tbHZaMUJ5WWxoU1VXUTFSM2xIVldKRlowVnljMFJRTUZwWFQzRkRMVll0WjB4aVRtaDNTV1p6T0hWT2REQjRTbTUxU0cxdU1tc1NGMHBpUlc1aE5FZFlSRzgzU1dkTVVWQjNaRmh0Y1ZFNEdpSkJTRTR3UlRkSVpub3dkRmx6Y0ZsaFVHbzVSM2RSVW10MWMzbEJhV3haV0VOUjpmYmIyMTk1NQ",
+   "source": "jsearch",
+   "publisher": "LinkedIn",
+   "title": "Technical Product Manager, Echo MS",
+   "company": "SCIEX",
+   "location": "Vaughan, ON, Canada",
+   "remote": false,
+   "url": "https://ca.linkedin.com/jobs/view/technical-product-manager-echo-ms-at-sciex-4503933266",
+   "posted": "2026-12-18T00:00:00+00:00",
+   "salary": "",
+   "description": "Bring more to life. Are you ready to accelerate your potential and make a real difference within life sciences, diagnostics and biotechnology? At SCIEX, one of Danaher\u2019s 15+ operating companies, our work saves lives\u2014and we\u2019re all united by a shared commitment to innovate for tangible impact. You\u2019ll thrive in a culture of belonging where you and your unique viewpoint matter. And by harnessing Danaher\u2019s system of continuous improvement, you help turn ideas into impact \u2013 innovating at the speed of life. As part of SCIEX, you will help to influence life changing research and outcomes, while accelerating your potential. For more than 50 years, we have been empowering our customers to solve the most impactful analytical challenges in quantitation and characterization through ground-breaking innovation and outstanding reliability and support. You will be part of a winning team, enabled by DBS, that is passionate about helping life science experts around the world get to answers they can trust. Learn about the Danaher Business System which makes everything possible. The Technical Product Manager, Echo MS is responsible for the technical product management of the Echo MS+ platform (including configurations with ZenoTOF 7600, ZenoTOF 8600 and 6500+ systems), with additional technical support for HPLC/LC product work. This individual-contributor role is hands-on, leading technical evaluations, benchmarking and validation of acoustic ejection, open port interface (OPI) sampling and high-throughput workflows, and translating the findings into product requirements, launch proof points and roadmap input. This position reports to the Director, Mass Spectrometry Product Management and is part of the Mass Spectrometry Product Management team within Product, Marketing & Growth (PMG) and will be on-site in Concord ON, Canada. In This Role, You Will Have The Opportunity To \u2022 Jointly own the technical product management of Echo MS+, leading technical evaluations, benchmarking, workflow demonstrations, validation studies and troubleshooting for high-throughput acoustic ejection and OPI-MS workflows. \u2022 Provide technical product management support for HPLC/LC work, including technical evaluation, benchmarking, performance verification and troubleshooting, and the integration of LC and HPLC solutions with SCIEX mass spectrometers. \u2022 Develop the proof points and launch-readiness data, such as throughput, carryover, sample-matrix tolerance and data quality, that support Echo MS+ launches and roadmap decisions, while supporting concept development and technology-gate progression through to launch, clearly documenting technical risks, requirements and evidence. \u2022 Translate technical findings, customer and field feedback and validation outcomes into clear product requirements and recommendations, including data acquisition and processing needs in SCIEX OS, and provide technical input to integrated roadmaps. \u2022 Partner with R&D, Product Strategy, Market Verticals, the Centre of Excellence, Demo Labs, Quality/QARA, Manufacturing, Service and external technology and OEM partners; contribute technical input to roadmap, demo-readiness, launch and customer-validation reviews; and escalate cross-functional trade-offs. The Essential Requirements Of The Job Include \u2022 Bachelor\u2019s degree in Chemistry, Analytical Chemistry, Engineering, Physics, Life Sciences or a related technical discipline (advanced degree preferred). \u2022 At least five years of experience in technical product management, applications, product development, analytical instrumentation, mass spectrometry or HPLC. \u2022 Strong hands-on knowledge of LC-MS/MS and HPLC workflows, ideally including high-throughput screening, ADME or compound QC, with the ability to lead technical evaluations, benchmarking, validation protocols and troubleshooting. \u2022 Demonstrated experience delivering technical work through a stage-gate new product development process, including requirements definition, validation and launch readines"
+  },
+  {
+   "id": "jsearch:VjM1WGVxNGJvTGtoa1BRbkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbHB0UldOYU5uWkNjRWRuUW5WQ1IwWmFkMW80U2tkWFdsZFhPWFZXUjFCRGJsQkZNRU5KWVhBdGRVdFBOMUJZYWtadWNISk1jMGd5TTBwT04xOVJjbFJ4T1hSclp5MVhjakJzYVRFNWVXbHJPVk16WWxGVE5FNVlZekE0YVhoR05uUkZhRVpXTmtKWlVubGlPSGxUWkRWT2JHdG5iVVZtTUZGb2FVSXpZMHczYzFWd1NTMFNGMDFpUlc1aE9FZzRUSFJZVkRWT2IxQjFTbUpKTkZGckdpSkJTRTR3UlRkSVZFbEVTM0pzVG1reVdVWTVPWGxJZW1ob1RqaE9iRzFuWWxOMzphM2VhYjkzMg",
+   "source": "jsearch",
+   "publisher": "DailyRemote",
+   "title": "Senior Product Manager, Marketing, Alpha-1 Antitrypsin Deficiency (AATD)",
+   "company": "Sanofi",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://dailyremote.com/remote-job/senior-product-manager-marketing-alpha-1-antitrypsin-deficiency-aatd-6085107",
+   "posted": "2026-12-18T00:00:00+00:00",
+   "salary": "",
+   "description": "Job Title: Senior Product Manager, Marketing, Alpha-1 Antitrypsin Deficiency (AATD) \u2022 Location: Cambridge, MA About the Job The Senior Product Manager, Marketing, Alpha-1 Antitrypsin Deficiency (AATD) holds four core areas of accountability: (1) helping drive a \"One Sanofi\" approach to key opinion leaders (KOLs) by compliantly coordinating cross-functional visibility into the objectives and timing of engagements; (2) supporting day-to-day operations across the Alpha-1 marketing team, including HCP and patient workstreams; (3) contributing to key field-facing pieces, such as the interactive visual aid (iVA) and whitepapers, from both an unbranded and, pending US FDA approval of Sanofi's investigational asset for AATD, a branded perspective; and (4) supporting key field-facing workstreams, such as regional advisory boards and/or visiting professor series. This position will be based in Cambridge, MA, and will report to the Head of Marketing for AATD and US Launch Lead. We are an innovative global healthcare company, committed to transforming the lives of people with immune challenges, rare diseases and blood disorders, cancers, and neurological disorders. From R&D to sales, our talented teams work together, revolutionizing treatment, continually improving products, understanding unmet needs, and connecting communities. We chase the miracles of science every single day, pursuing progress to make a real impact on millions of patients around the world. About Sanofi: We\u2019re an R&D-driven, AI-powered biopharma company committed to improving people\u2019s lives and delivering compelling growth. Our deep understanding of the immune system and innovative pipeline \u2013 enables us to invent medicines and vaccines that treat and protect millions of people around the world. Together, we chase the miracles of science to improve lives. Main Responsibilities 1. One Sanofi Approach to External Stakeholders \u2022 Help establish a compliant \"One Sanofi\" approach to external stakeholders, specifically KOLs, by coordinating across internal Sanofi groups, including Global and US as well as HQ and field teams, to provide cross-functional visibility into the high-level objectives and timing of engagements \u2022 Partner with teams to support the \"One Sanofi\" presence at key touchpoints such as congresses, advisory boards, and other key forums for KOL engagement 2. Alpha-1 Marketing Team Operations \u2022 Support day-to-day operations across the Alpha-1 marketing team, including HCP and patient workstreams\u2014e.g., advisory boards, webinars, patient education programs \u2022 Partner closely with marketers as well as field enablement manager(s) to ensure materials are reflective of market insights, developed efficiently, and achieve their intended impact 3. Development of Key Field Pieces \u2022 Support the development of key field-facing pieces, such as the interactive visual aid (iVA) and whitepapers, partnering closely with marketers, cross-functional colleagues, and agency partners to help ensure strategic and scientific accuracy \u2022 Partner closely with vendors to ensure on-time and on-budget delivery of high-value work 4. Support of Key Field Workstreams \u2022 Support the planning and execution of field-facing workstreams, such as regional advisory boards and visiting professor series, in partnership with marketers, field enablement, EBI, and cross-functional colleagues, ensuring compliance with the Medical, Legal, and Regulatory Review Committee process and the PhRMA Code. \u2022 Coordinate logistics, timelines, and vendor deliverables for these workstreams, and capture learnings to inform future programs. About You Basic Qualifications: \u2022 Bachelor's degree \u2022 3+ years of experience in pharmaceutical, biotech, and/or healthcare marketing, brand management, product management, project management or strategy roles. Prefererred Qualifications: \u2022 Background supporting KOL engagements or similar external stakeholder engagements; demonstrated ability to work cross-functionally \u2022 Experience developin"
+  },
+  {
+   "id": "jsearch:Q2NRX1dtV1JKd3NpTU5kb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZalpVVWpBM2NUaFJiMHc1Vms1ZlQwMU5Ua0ZvYzFwVFdXSllNbGt5VTBoalQzUnlSRGRMYVdWbGJVTjRRM1pUWTE5MlpXWm9RbTQxV0cxZlRYcE1USEo2Vm5GSFJHcEhNall4Vms1SllrOWxNWEJVZVdGMU5IbE5iV1ZLUWxScVpFMUhaMEY2WkRab1lqVlJlRmg2TkVWdFoybG9UVlU1WlhwTWREaEhlRWxJVmxwZlpqTVNGMHBpUlc1aE5FZFlSRzgzU1dkTVVWQjNaRmh0Y1ZFNEdpSkJTRTR3UlRkSWNWWk9WMFUyVVhkM1FYSkRlRmhPZUVkUlVGaG5hR1JYYzFoUjphZWRlODM4NQ",
+   "source": "jsearch",
+   "publisher": "Equinix Careers",
+   "title": "Senior Product Manager, Interconnection & Network Services",
+   "company": "Equinix",
+   "location": "Toronto, ON  (+1 other)",
+   "remote": false,
+   "url": "https://careers.equinix.com/senior-product-manager-interconnection-network-services/job/JR-164851",
+   "posted": "2026-12-17T00:00:00+00:00",
+   "salary": "",
+   "description": "Who are we? Equinix is the world\u2019s digital infrastructure company\u00ae, shortening the path to connectivity to enable the innovations that enrich our work, life and planet. A place where bold ideas are welcomed, human connection is valued, and everyone has the opportunity to shape their future. A career at Equinix means being at the center of shaping what comes next and amplifying customer value through innovation and impact. You\u2019ll work across teams, influence key decisions, and help shape the path forward. You\u2019ll find belonging, purpose, and a team that welcomes you\u2014because when you feel valued, you\u2019re empowered to do your best work. Job Summary Equinix is the world's digital infrastructure company\u00ae, providing the infrastructure and connectivity that enables businesses to connect and scale globally. As a Product Manager, you'll work with customers and partners to understand what they need to connect, where they run into friction, and what they expect from the service once it's live. You'll turn those needs into priorities and work with Engineering, Architecture and Operations to deliver capabilities Equinix can deploy and support at scale. We are looking for a Product Manager, Interconnection & Network Services with a strong networking background to help define, build and evolve Equinix's next generation of interconnection products and capabilities. You'll bring enough networking knowledge to evaluate design options with Architecture and Engineering, balance customer experience, resiliency, operations, cost and time to market, and define what the service needs to deliver. Responsibilities Product Strategy, Requirements & Roadmap \u2022 Contribute to the roadmap and backlog, using customer evidence, product performance and commercial opportunity to set priorities. \u2022 Translate customer and business needs into clear product requirements, capabilities and use cases. \u2022 Develop Product Requirements Documents, Product Release Briefs, user stories and acceptance criteria. \u2022 Partner with Engineering and Architecture to assess feasibility, design options, dependencies and technical trade-offs. \u2022 Make priority and sequencing decisions within the agreed scope, weighing customer value against engineering effort, dependencies and operational impact. Network & Technical Product Development \u2022 Serve as the Product Management partner to Network Architecture, Network Engineering, Software Engineering and Operations. \u2022 Develop a working understanding of the network architectures supporting Equinix products and identify opportunities to improve the product and customer experience. \u2022 Evaluate technical options based on customer experience, scalability, resiliency, operations, cost and time to market. \u2022 Participate in architecture and technical design reviews, representing product and customer requirements. \u2022 Identify technical dependencies and constraints early in the product development lifecycle. \u2022 Turn complex network capabilities into clear, repeatable product offerings. Customer & Use-Case Discovery \u2022 Engage customers, cloud providers, network service providers and ecosystem partners to understand connectivity requirements, service friction and desired outcomes. \u2022 Document customer use cases and translate them into repeatable product requirements. \u2022 Work with Solutions Architects, Sales and Business Development on customer discovery and solution validation. \u2022 Validate product concepts with customers before, during and after development. \u2022 Use customer feedback and product usage data to identify roadmap improvements. Product Development & Delivery \u2022 Partner with Engineering and Architecture from product discovery through development, testing and launch. \u2022 Define functional and non-functional requirements in partnership with technical teams. \u2022 Participate in backlog refinement, sprint planning and other Agile development activities as appropriate. \u2022 Develop test scenarios and coordinate product acceptance and user acceptance testing. \u2022 Work with Networ"
+  },
+  {
+   "id": "jsearch:clMxYXotbWVCVEhXbllzQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbGxUU2tVelYxbHBXREJxYzJSVVluTkJUMWhMUjJaTWJYWmhWRFpDTnpOVmRuUlJaRGczVGw5dmFsQjZXbGRDUjBodVJIbE1Za1JpYWpBNVEzaFJjakowVTNKdlVFRlFjVWRxT0hKa1NHcHJibGhwTjJ0WmVYZGliVzVPUVZrNGVqZGFRemxrVjE5bFUyTlBMV2t4TTJneUxUWnhPR1JFZVhWR1VVRnVkRXhtU0V0dGVGZ1NGMDFpUlc1aE9FZzRUSFJZVkRWT2IxQjFTbUpKTkZGckdpSkJTRTR3UlRkRlkxVjFkUzFpYzFneVptVTNPVmgzTTNsQ09XUk9WVVJXTkRWbjoxNjY3ZDFjOA",
+   "source": "jsearch",
+   "publisher": "LinkedIn",
+   "title": "Senior Product Manager, Growth",
+   "company": "Engine",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://www.linkedin.com/jobs/view/senior-product-manager-growth-at-engine-4478583919",
+   "posted": "2026-12-17T00:00:00+00:00",
+   "salary": "",
+   "description": "About Engine Engine is the AI-native platform for intelligent travel. For a decade, Engine has built the proprietary technology and supply behind modern business travel, serving over 40,000 customers and nearly 2 million travelers, along with leading travel and AI companies that build on Engine's infrastructure. One system powers business travel, group travel, human agents, and AI agents. That work has earned Engine recognition as TravelTech's Reservation Platform of the Year (2026), a spot on Inc.'s Power Partners list (2026), and one of Built In's Best Places to Work (2020\u20132026). We're looking for bold, ambitious people to help redefine how businesses manage and experience travel. Working here, you can expect exponential growth, an ambitious pace, full ownership, and high-caliber colleagues who push you to do the best work of your career. Every hire raises the bar. Come outpace the ordinary and build the future of travel with us. Your Mission As part of the Engine team, you'll play a vital role in an environment where innovation meets collaboration. Here's what you'll take charge of: \u2022 Own Product-Led Growth: Craft and execute experimentation-driven strategies across onboarding, activation, retention loops, and monetization. You'll move the metrics that matter most: activation rate, time to value, product-qualified leads, net dollar retention, and expansion revenue. \u2022 Build AI-Powered Experiences: Collaborate with engineering, design, data, and go-to-market partners to apply LLMs, predictive logic, and smart automation that reduce friction, personalize the journey, and get customers to value faster. \u2022 Grow Every Account: Drive cross-sell and attach across hotels, flights, cars, and groups, and adoption of Direct Bill, FlexPro, and Rewards at the moment of need. Keep accounts booking through quiet stretches and team changes. \u2022 Connect Product and Sales: Spot high-intent moments in the product and get those accounts to the right sales or account team fast, so self-serve and human help work as one motion. \u2022 Lead Experimentation at Scale: Form hypotheses, design and run A/B tests, and partner with data teams to turn results into action. Test early, learn fast, and scale what works across Engine's travel and spend management platform. \u2022 Align and Influence: Translate complex ideas into clear, compelling plans, rally cross-functional stakeholders around shared goals, and make sure every growth feature delivers a seamless, high-impact experience for Engine customers. What You'll Bring to Engine We're looking for someone who's ready to make an impact and grow alongside us: \u2022 Experience: 5+ years of hands-on product management experience, ideally for a self-serve or product-led B2B product. You've owned a conversion or revenue metric and moved metrics in at least two of acquisition, activation, expansion, and retention. \u2022 Skills: You're a problem-solver with strong analytical and experimentation skills. You're comfortable designing tests, interpreting results, and turning data into decisions, and you thrive in fast-paced, innovative environments. \u2022 Tech-Savvy: You understand how to apply AI to prototype, ship small fixes, and interrogate data. You're fluent in experimentation/analytics tools, e.g. Amplitude, LaunchDarkly, SQL. \u2022 Mindset: You're deeply curious, outcome-focused, and ready to roll up your sleeves, collaborate, and deliver results that matter. \u2022 Influence: You translate complex ideas into clear, compelling plans and drive alignment across engineering, design, data, sales, account management, and marketing. Applications for this role will be accepted through 02/08/2027 or until the role is filled. We encourage you to apply early, as we may begin reviewing applications before the deadline. Compensation The range below is our good-faith estimate for the role. Where you land within it depends on your experience, skills, and location. In addition to a competitive base salary, all roles receive equity. Your recruiter will shar"
+  }
+ ]
+}
