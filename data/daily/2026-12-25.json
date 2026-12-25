@@ -1,0 +1,480 @@
+{
+ "run_at": "2026-12-25T12:01:45.699554+00:00",
+ "date": "2026-12-25",
+ "runs": [
+  "2026-12-25T120145Z"
+ ],
+ "source_counts_after_filters": {
+  "jsearch": 24,
+  "remoteok": 7,
+  "weworkremotely": 5,
+  "adzuna": 0,
+  "builtin": 1
+ },
+ "new_count": 13,
+ "diagnostics": {
+  "jsearch: product manager in Toronto, ON (ca)": {
+   "returned": 18,
+   "kept": 12,
+   "error": null,
+   "rejected_by": {
+    "title": 6
+   },
+   "rejected_samples": [
+    "[title] Senior Manager, Product Design, Service Delivery | Clio | Toronto, ON, Canada | 2026-12-23T00:00:00+00:00",
+    "[title] Product Marketing Lead | DESIGNME Hair | Toronto, ON  (+1 other) | 2026-12-23T00:00:00+00:00",
+    "[title] Product Marketing Manager, Partnerships & Online Presence - Apply | lightspeedhq | Toronto, ON, Canada | 2026-12-23T00:00:00+00:00",
+    "[title] Production Manager - Leather Factory - Apply | Roots | Toronto, ON, Canada | 2026-12-23T00:00:00+00:00",
+    "[title] Director-Product Strategy | eBay | Toronto, ON, Canada | 2026-12-25T00:00:00+00:00",
+    "[title] Lead Technical Product Owner, Salesforce | Manulife | Waterloo, ON  (+1 other) | 2026-12-25T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "product manager in Toronto, ON",
+     "cursor": "EvYGCrcGQUREYldlYi15RmlUSUkzQV84Y1FBYWtnRnRldjBOQzVRMF9zb2dMQVhuSmdzNjMzMEJJS19jcUxQVkN3NzVoMU5zQnE4ZFQ0Vm1BOWdZX0NrdUU5YmxsZVRTajZxekNrQkdtSE1sUk5sM2k1WXhfbVdCVnpFeUNJNlcwU1B1Yi1zTG96WURPRVJoZkY4dzBxUVBMekxqZjluVkxIM2hyQmpjRy1TaThVeWJZLVlsNG5sSGpZSm81VUNwVVJIV1ZPaXprXzgxMzNtVk5HWk81elZkNm5PSnZoQWJIWjZJaktQN1ZhZldidzhGcjFrWk9QMzd1VUFha3Q1WS1FWGtJSGVYRGNqWlVXNkg0OUxJTklvcG9XQ01CRTZKb0Y2Q2xibkwtMUZZNGtpaFI3Z2FReW9sWGhPLXBQckRUaGxNNmN0UWVqOVBuRDgtdEdMaUJTU0pxbWlwVlozU3BKV3F0SGNVVC1jbk9ERXIyRlVrZ3JfVW0taFpETG9PTG93dl9ZNFpvR21uT3gwMlJ4cHF6MlhsdVJLRFdKcXBRMFlDc0lhNWFpeXdDTGlCVXpyaF9IeVhEOXVwXzN0QW9HdF9PM2Z1TzJBNG1LQzE2NG44cURKaE5oWTNrT3R2MVlZWTZtWkNiMkwwMzVlVlVyWGZrOXM4Z2l5eU53Skx4Z3NLY085TjBYcGtkbFF6R2ZZS0ZkQ0dhX25PeXdkTk1vVlpRQXBfRmx4LTlkVGVFYUdRSU92UFpXOEZFcGdhc3cxZlpWaHZCa3NtWG8wUFdwYlpTbFlNZGp6WFF1Vk56OE5NTmYzSmNsQ0Q5MEgtcVBBRklwS0R2dGhnOUdHOHhUTk5GczNKVlV2dThNVWdkRGwxa2FLcFRRWUpZQnZweGRhTFlJRk9uZGxMdzczYlVzVG5lV3pwaWxlb0dVazM3cGttbHhfWmdyT1pqNjdTY0VzY3F3UmtvOVhXV2ZGaXkwc0VLZFl5alFaazh1VF83QldwaURRWHdCVl9YMmRZQThrUEpYSGhXZ1hLMElHYjkwWVA3NDc1QWY0TjJKSjNacDY1S0t4SnVfczNZZmt6QXVpaTBwdUEtMlFuYxIWS1ZzdWE4R09QSmFyNU5vUDM5M2xXQRoiQUhOMEU3RXRRbUdyTnBHaFdrclNnS0pzejZTeVJDcjVFQQ",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "ca",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10,
+    8
+   ]
+  },
+  "jsearch: remote product manager Canada (ca)": {
+   "returned": 10,
+   "kept": 3,
+   "error": null,
+   "rejected_by": {
+    "location": 6,
+    "title": 1
+   },
+   "rejected_samples": [
+    "[location] Product Manager, Partnerships | Jobfern | Sweden | 2026-12-23T00:00:00+00:00",
+    "[location] Technical Product Manager, AI \u2013 PromoMats \u2013 Commercial Content | Veeva Systems |  | 2026-12-22T00:00:00+00:00",
+    "[location] Product Manager, Agent Harness & Modelling | Cohere | Montreal, Quebec, Canada | 2026-12-22T00:00:00+00:00",
+    "[location] Growth Product Manager | Jobfern | South Korea | 2026-12-23T00:00:00+00:00",
+    "[location] Product Manager, Recruiting & Commercial Strategy | Jobfern | Netherlands | 2026-12-23T00:00:00+00:00",
+    "[title] Senior Manager, Voice of Customer & Product Excellence | Jobfern | Netherlands | 2026-12-23T00:00:00+00:00",
+    "[location] MR Product Manager, Canada | GE HEALTHCARE | Manitoba   (+5 others), Canada | 2026-12-25T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "remote product manager Canada",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "ca",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10
+   ]
+  },
+  "jsearch: senior product manager (us, remote)": {
+   "returned": 10,
+   "kept": 9,
+   "error": null,
+   "rejected_by": {
+    "title": 1
+   },
+   "rejected_samples": [
+    "[title] Associate Product Manager (Virtual, Full Time) | WEALTHCOUNSEL LLC | Anywhere (Remote) | 2026-12-22T00:00:00+00:00"
+   ],
+   "response_shape": {
+    "top_keys": [
+     "status",
+     "request_id",
+     "parameters",
+     "data"
+    ],
+    "data_keys": [
+     "jobs",
+     "cursor"
+    ],
+    "parameters": {
+     "query": "senior product manager",
+     "num_pages": 1,
+     "date_posted": "3days",
+     "work_from_home": true,
+     "employment_types": [
+      "FULLTIME"
+     ],
+     "country": "us",
+     "language": "en"
+    },
+    "job_keys": [
+     "job_id",
+     "job_title",
+     "employer_name",
+     "employer_logo",
+     "employer_website",
+     "job_publisher",
+     "job_employment_type",
+     "job_employment_types",
+     "job_apply_link",
+     "job_apply_is_direct",
+     "apply_options",
+     "job_description",
+     "job_is_remote",
+     "job_posted_at",
+     "job_posted_at_timestamp",
+     "job_posted_at_datetime_utc",
+     "job_location",
+     "job_city",
+     "job_state",
+     "job_country",
+     "job_latitude",
+     "job_longitude",
+     "job_benefits",
+     "job_benefits_strings",
+     "job_google_link",
+     "job_salary",
+     "job_salary_string",
+     "job_min_salary",
+     "job_max_salary",
+     "job_salary_period",
+     "job_highlights",
+     "job_onet_soc",
+     "job_onet_job_zone",
+     "employer_reviews",
+     "job_uid"
+    ]
+   },
+   "pages": [
+    10
+   ]
+  },
+  "remoteok": {
+   "returned": 100,
+   "kept": 7,
+   "error": null,
+   "rejected_by": {
+    "title": 93
+   },
+   "rejected_samples": [
+    "[title] Program Manager, Shop Builder | Xsolla | UK Only (Remote) | 2026-12-24T10:40:20+00:00",
+    "[title] AI/ML Engineer | Solvative | Asia (Remote) | 2026-12-24T08:20:20+00:00",
+    "[title] Senior Incident Response Technical Program Manager | NVIDIA | US Only (Remote) | 2026-12-24T06:00:22+00:00",
+    "[title] Associate General Counsel, Global Trade | NVIDIA | US Only (Remote) | 2026-12-24T05:40:21+00:00",
+    "[title] Security Advisor II, Falcon Complete (Remote) | CrowdStrike | US Only (Remote) | 2026-12-24T05:20:21+00:00",
+    "[title] Sr. Intel Public Relations Specialist (Remote) | CrowdStrike | US Only (Remote) | 2026-12-24T04:40:22+00:00",
+    "[title] Order Operations Analyst | Juniper Square | US Only (Remote) | 2026-12-24T04:20:21+00:00",
+    "[title] Customer Reliability Engineer | Vultr | US Only (Remote) | 2026-12-24T04:00:21+00:00"
+   ]
+  },
+  "weworkremotely": {
+   "returned": 168,
+   "kept": 5,
+   "error": null,
+   "rejected_by": {
+    "title": 98,
+    "location": 5,
+    "too old": 60
+   },
+   "rejected_samples": [
+    "[title] Client Executive - Phoenix, AZ | CDW | USA Only (Remote) | 2026-12-23T22:20:21+00:00",
+    "[title] CashFlow Central Program Manager | Fiserv | USA Only (Remote) | 2026-12-23T21:20:21+00:00",
+    "[title] Technical Consultant | Fiserv | Asia Only (Remote) | 2026-12-23T18:40:22+00:00",
+    "[title] Principal Program Manager - Migrations | Snowflake | Canada Only (Remote) | 2026-12-23T13:00:53+00:00",
+    "[title] Tax Advisory AI Solutions Specialist | Thomson Reuters | USA Only (Remote) | 2026-12-22T23:20:21+00:00",
+    "[title] AI Sales Specialist - Telco & Cable | Red Hat | USA Only (Remote) | 2026-12-22T20:00:21+00:00",
+    "[title] Staff Machine Learning Engineer, Ads | Reddit | USA Only (Remote) | 2026-12-22T12:00:09+00:00",
+    "[location] Staff Product Manager, Authentication | GitLab | UK Only (Remote) | 2026-12-22T11:20:07+00:00"
+   ]
+  },
+  "builtin search 1": {
+   "returned": 0,
+   "kept": 0,
+   "error": null,
+   "rejected_by": {},
+   "rejected_samples": [],
+   "http_status": 200,
+   "links_found": 2
+  },
+  "builtin job pages": {
+   "returned": 2,
+   "kept": 1,
+   "error": null,
+   "rejected_by": {
+    "title": 1
+   },
+   "rejected_samples": [
+    "[title] Head of Payments, Manulife Bank"
+   ]
+  }
+ },
+ "jobs": [
+  {
+   "id": "jsearch:VEk1b0hRZ3BFYTBGaXdfOEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXWFV6Um1ZM05qaE9aVnBsU1ZWRlpIVlRZa0ZIVXpKc1dXcDFabnBZT1hoV1YzTTNXVk13Ykd4S2VXNDRkSEJ3ZGxWdFMwMUZlVm94U0VVdFpFaHpjRE54VGtSRlYzRmtTMTh4Tkc4eWJqZHNVRlZzYlZwbE5YbENWMXBtT0haTE9HMUxVa3RKVTFwUlJWOXRUVWRLUzBGUWJHWkxPSGRqVm01R1lscGtXR05vVGpoSlUyNFNGa3RXYzNWaE9FZFBVRXBoY2pWT2IxQXpPVE5zVjBFYUlrRklUakJGTjBoUFJUSjFZMWhoV0Y5NlpGVkpXSFJ5WmxSNVFqQmxSRkJsWTBFOmVmMzU2NDE1",
+   "source": "jsearch",
+   "publisher": "LinkedIn",
+   "title": "Product Manager/Builder, Catering",
+   "company": "PAR Technology",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://ca.linkedin.com/jobs/view/product-manager-builder-catering-at-par-technology-4489265667",
+   "posted": "2026-12-25T09:00:00+00:00",
+   "salary": "",
+   "description": "For over four decades, PAR Technology Corporation (NYSE: PAR) has been a leader in restaurant technology, empowering brands worldwide to create lasting connections with their guests. Our innovative solutions and commitment to excellence provide comprehensive software and hardware that enable seamless experiences and drive growth for over 100,000 restaurants in more than 110 countries. Embracing our \"Better Together\" ethos, we offer Unified Customer Experience solutions, combining point-of-sale, digital ordering, loyalty and back-office software solutions as well as industry-leading hardware and drive-thru offerings. To learn more, visit partech.com or connect with us on LinkedIn, X (formerly Twitter), Facebook, and Instagram. Product Manager/Builder, Catering For over four decades, PAR Technology Corporation (NYSE: PAR) has been a leader in restaurant technology, empowering brands worldwide to create lasting connections with their guests. Our innovative solutions and commitment to excellence provide comprehensive software and hardware that enable seamless experiences and drive growth for over 100,000 restaurants in more than 110 countries. Embracing our \u201cBetter Together\u201d ethos, we offer Unified Customer Experience solutions, combining point-of-sale, digital ordering, loyalty and back-office software solutions as well as industry-leading hardware and drive-thru offerings. To learn more, visit partech.com or connect with us on LinkedIn, X (formerly Twitter), Facebook, and Instagram. Position Description You will be the \u201cCEO\u201d of Catering. The number one metric you will be measured on is growth in usage and annual recurring revenue (ARR) for Catering as a product and module. PAR is hiring a Product Manager/Builder to take Catering from a module inside PAR Ordering to a category-leading product. This is a zero-to-one, then one-to-scale mandate: you will define what catering should be for enterprise and multi-unit restaurant brands, design it, prototype it, ship it, and grow it. Catering is one of the highest-value occasions in restaurants, with larger tickets, repeat business customers, and predictable demand. Today, brands stitch it together across marketplaces such as ezCater, DoorDash for Business, and Uber Eats, point solutions, phone orders, and spreadsheets. The category is moving fast, and the window to define a first-party catering experience is open now. We intend to win it with a product that brands own, integrated with PAR POS, PAR Payments, PAR Punchh, and the rest of PAR\u2019s unified commerce platform. We are not looking for a traditional product manager who writes specifications and waits. We are looking for a builder who can move from understanding a business problem, to shaping the solution, to designing the experience, to putting something working in front of real users, and then iterating on what they learn. PAR Ordering is PAR Technology\u2019s digital ordering platform, powering online, mobile, kiosk, and catering ordering for restaurant and hospitality brands. As part of PAR\u2019s unified commerce platform, it helps operators drive incremental revenue, streamline operations, and deliver a consistent guest experience across every channel. The role is weighted toward product and design, with an approximate focus of 55% product, 35% design, and 10% engineering. You do not need to be an expert designer, product manager, and engineer at once. You do need deep strength in product and design and the willingness to step into code when the problem calls for it. Position Location: Remote (U.S.), with the option to work hybrid from a PAR office Reports To VP/Director of Product Management, PAR Ordering What We\u2019re Looking For \u2022 5+ years of experience building digital products in product management, product design, or a hybrid hands-on product role, including at least one product taken from zero to real customers and revenue. \u2022 Demonstrated design skill, supported by a portfolio of flows and high-fidelity user interfaces you designed y"
+  },
+  {
+   "id": "jsearch:cEwxT2pyNHFDUVJXbThLdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVkUzZFhwb1YzUmZOV2syWVRGSWNuWmplbUl5TVdGd1ZYVTVWa1pmWTNGQlZtcFliRk52UlRKMmJVRm1kVWM1TmxRelJsRlpiWE5oWDNrdFJUUTRSR2RFWVc1VFUwcFlOazF2UTJ0bmVqVnFhMDFJWWpGeE5IRlBkbXREVTNKR05IQm9XVTh3YlVGUFUyRTRWWE5FZGtSM2F6UmxRakZDVTNabUxXUkNVa2hEYlZGT1NGZ1NGMUZzYzNWaE56ZENRblJ1VVRWT2IxQXROMHRCYVZFd0dpSkJTRTR3UlRkSVUwMU5ibVZTY0hKUmNWazVTVEZ1VldOcFJuRm9SWEJPVTNsMzoxYmVkZGEwMQ",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Senior Product Manager, Fleet AI Cameras & Connected Devices",
+   "company": "Royper Royco LLC",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://www.jobleads.com/us/job/senior-product-manager-fleet-ai-cameras-connected-devices--united-states--e5fa3ec42da5957581eac12ccc8999470",
+   "posted": "2026-12-25T00:00:00+00:00",
+   "salary": "150K\u2013200K a year",
+   "description": "Motive is hiring a Senior Product Manager, Connected Devices, to own the Vehicle Gateway and AI Dashcam product end to end. The role covers hardware, firmware, device software, GPS tracking, vehicle telematics, and reliability across devices already deployed in customer fleets. You will lead roadmap decisions and new product introductions, work with engineering and manufacturing teams, and turn customer and installer needs into requirements."
+  },
+  {
+   "id": "jsearch:bjUzalJHdWtqTUM3UGFnWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1pqVEcxeWNqSTBSRXBhTmtOWmJUTkdkbkJsVmtweWNETnNjRUp4ZWxkVlRIaGxRMlk0Ym5SelJ6WXdVRjlQVlZrMFlUSkdUM05QVTI1b1dIb3hZVUZMVW5wZmJYUlRaVVZFVVVOSk5uZFljbnBCZFhGd05ETkxMVTlmUW0wdFEyWnNhbFZTVjFWdWFrNUxNMmxNVG1GNk9HcEhkMkpZU3pCbVREQXhlV2RqWVRCSE1Hb1NGMUZzYzNWaE56ZENRblJ1VVRWT2IxQXROMHRCYVZFd0dpSkJTRTR3UlRkSVkzQnZXRkkyTTFsNk5XSjJSMkpNWTNoSFJFTnFTMHN3V0RWUjoyNjI3N2JlNg",
+   "source": "jsearch",
+   "publisher": "Jobgether",
+   "title": "Senior Product Manager, Admin Experience and Identity",
+   "company": "PreVeil Inc",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://jobgether.com/offer/6b2d56f229a150d735a3d295-senior-product-manager-admin-experience-and-identity",
+   "posted": "2026-12-24T17:00:00+00:00",
+   "salary": "155K\u2013210K a year",
+   "description": "This is a fully remote job, the offer is available from: United States PreVeil is a fast-growing tech company transforming secure communication and compliance for the modern enterprise. Our encrypted email and file sharing platform combines end-to-end encryption with a simple user experience and has been named PC Magazine\u2019s Best Encrypted Email and File Sharing Solution five years running. Trusted by more than 3,000 defense contractors, PreVeil has become the gold standard for protecting sensitive information and achieving compliance efficiently. We\u2019re profitable, growing 100% year-over-year, and building for the long term. Our customers succeed through their administrators. The admin is the person who rolls out PreVeil, brings users on board, sets policy, keeps the organization audit-ready, and manages the whole system. When the admin succeeds, the whole organization does, and so do we. PreVeil is hiring a Senior Product Manager to own every capability tied to the admin persona: the admin console, identity, and the other products built for the people who deploy, manage, and administer PreVeil. Admins are users too, and we want their experience to be as thoughtful and easy to use as anything we build for end users. This is a high-ownership role on a lean, fast-moving team. You\u2019ll sit at the intersection of customer insight, product excellence, and business goals, deciding what we build, why, and how we ship it, in close partnership with top-tier engineers, designers, and company leaders. What You\u2019ll Own \u2022 The admin console: The full admin experience, from first deployment and user onboarding to policy, settings, reporting, and day-to-day management. \u2022 Identity: How organizations and users sign in, get provisioned, and recover access, and how PreVeil fits into the identity systems customers already run. \u2022 Products for the admin persona: The broader set of offerings that help admins, and the partners who support them, deploy, manage, and succeed with PreVeil. \u2022 Admin success: Time to value, deployment success, and support burden: the measures that show whether admins can run PreVeil with confidence. \u2022 The roadmap: Set direction for your area, prioritize ruthlessly, and keep engineering, design, and go-to-market aligned on what matters most and why. \u2022 Specs and delivery: Write sharp product specs, break complex problems into clear MVPs, and drive initiatives from discovery through launch. What Success Looks Like at 6 Months A prioritized roadmap for the admin console and identity is in place and aligned with engineering, design, and leadership. Admin success metrics (time to value, deployment success, and support burden) are baselined and tracked, with the first improvements shipped against them. At least one meaningful improvement to how admins deploy, onboard users, or manage PreVeil day to day has shipped. There\u2019s a clear, agreed identity strategy: which sign-in, provisioning, and directory integrations matter most and in what order. You have direct relationships with a core set of admins and partners, and their voice is shaping product decisions. Working with Support and Customer Success, you\u2019ve identified the top drivers of admin support requests and have a plan to reduce them. Ideal Candidate Profile What you bring \u2022 7+ years of product management experience, owning products end-to-end from strategy through launch through business outcomes \u2022 Enterprise B2B SaaS experience, including admin-facing, identity, security, or platform products \u2022 You treat admins as users: a track record of shipping admin experiences that are easy to use and widely adopted, not just feature-complete \u2022 Strong technical fluency: you understand APIs, system architecture, and technical tradeoffs, and hold your own in engineering and architecture discussions \u2022 Deep customer understanding: you learn how admins think, work, and struggle, and turn that into product decisions \u2022 First-principles, root-cause thinking: you keep asking why until you understand "
+  },
+  {
+   "id": "jsearch:NnZxd1VRd1FNQUhSZDNPR0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbE5ITWpCSVlVRjFjRE5GVTBORllVUjJkblpsUm5OVk4zRTJNVVptTW10RFZqRjRVVTVhYzJsalNrVm9kbXcyVmt4c05HcEhVblZWYVVFNGVYSm5ibmhsYzFCd2JWUnBOMWRSYzFwMlp6YzBSbVZyYlUxTVZtUjVjR1ExWkRkZlYxa3pPV1pmZDBObVIxQldkM1J1ZEhwQmIwNVNhMnhHWm1GWWRWUjVOREV0Y21zM1Ztc1NGa3RXYzNWaE9FZFBVRXBoY2pWT2IxQXpPVE5zVjBFYUlrRklUakJGTjBoNldVcExZbmhzTmxwak1WTkhZamREWms5TE4zQlBkMEpSUTFFOmEyM2U4MWJl",
+   "source": "jsearch",
+   "publisher": "LinkedIn",
+   "title": "Product Manager, Agent Harness & Modelling",
+   "company": "Cohere",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://ca.linkedin.com/jobs/view/product-manager-agent-harness-modelling-at-cohere-4387100734",
+   "posted": "2026-12-24T16:00:00+00:00",
+   "salary": "",
+   "description": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We\u2019re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! About Cohere And North Cohere is revolutionizing enterprise AI with North, an agentic AI platform designed to securely deploy AI agents and automations within organizations' infrastructure. North empowers employees to streamline workflows, automate repetitive tasks, and unlock actionable insights while ensuring data privacy and compliance. North combines cutting-edge generative and search models with customizable integrations to drive productivity and innovation at scale. Role Overview We are seeking an Agent Harness Product Manager to own the execution layer that makes North agents reliable, capable, and production-ready. This is a role that sits at the intersection of three domains: Agent Loop and Execution. Own the core agent runtime: tool orchestration, parallel execution, sub-agent delegation, sandbox code execution, and failure recovery. You will define how North agents plan and act across long, multi-step workflows and ensure the execution environment is robust enough for the most demanding enterprise tasks. You are expected to engage at the implementation level, contributing to architecture decisions alongside engineering rather than simply handing off requirements. Context Engineering. Own how our Agents manage the context window as a deliberately controlled resource. This includes progressive disclosure of tools and skills, context compaction and summarization, offloading of large payloads to a persistent filesystem, and the instrumentation that keeps agents oriented across extended trajectories. Model-Scaffolding Co-evolution. Own the feedback loop between North's harness and the Modeling Team. This PM is the connective tissue that makes that possible: ensuring harness design decisions are validated by Modeling before they are built, that evals are the shared bridge between both teams, and that as the harness evolves the model evolves with it. Responsibilities \u2022 Define and own the roadmap for North's agent harness, including the agent loop, context engineering layer, tool orchestration, sandbox execution, and sub-agent delegation \u2022 Serve as the primary interface between North engineering and Cohere's Modeling team, ensuring new harness capabilities are validated before being built and that neither team paints itself into a corner \u2022 Own North's agentic evaluation framework, ensuring evals are compatible with both the North harness and Modeling's training infrastructure, and that they serve as a reliable bridge between product and research \u2022 Engage enterprise customers to surface real-world agentic failures and translate findings into concrete product and model requirements \u2022 Partner with the agentic expert modeling team to define goals that maximize the impact of our models and prioritize model capabilities and evals most critical for delivering on those goals. Establish a clear roadmap for our agentic modeling capabilities. \u2022 Stay current with the open-source and commercial agent ecosystem and drive adoption decisions that keep North's architecture aligned with emerging standards. Requirements \u2022 5+ years of product management experience as a research PM, in agentic AI systems,, "
+  },
+  {
+   "id": "remoteok:1139507",
+   "source": "remoteok",
+   "publisher": "remoteok",
+   "title": "CUDA Python Technical Product Manager",
+   "company": "NVIDIA",
+   "location": "US Only (Remote)",
+   "remote": true,
+   "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
+   "posted": "2026-12-24T06:20:22+00:00",
+   "salary": "",
+   "description": "Are you passionate as we are about distributing software and build system in production environments? CUDA Distribution makes NVIDIA\u00e2\u0080\u0099s CUDA Toolkit, libraries, and developer tools available across operating systems, CPU architectures, and package ecosystems! The work we focus on spans release strategy, packaging standards, and partner enablement, with a focus on making CUDA easier to install, validate, and adopt! As a Technical Product Manager for CUDA Distribution, you will work closely with internal engineering teams, the open-source community, and external developers to define and prioritize features, ensure compatibility with the CUDA ecosystem, and streamline GPU programming for millions of developers worldwide. What you\u00e2\u0080\u0099ll be doing: Drive the CUDA distribution roadmap across Nix and NixOS, Python wheels and Conda, native platform installers, and emerging package channels. Translate developer, customer, and framework needs into product requirements, package inventories, platform support and QA matrices, and delivery achievements. Partner with Kitmaker, CUDA component teams, driver and QA teams, and downstream frameworks to align package availability, compatibility, and we release timing from partner drops through general availability. Define repository channels, versioning rules, and a repeatable distribution contract for prerelease drops so teams can agree on what ships, in what format, and with what support expectations. Advance ecosystem adoption through upstream packaging standards, reference environments, partner licensing, developer education, and measurable onboarding and validation. What we need to see: Bachelor of Science in Electrical Engineering or Computer Science or equivalent experience. 8+ years proven experience in a similar or related role with demonstrated ability in driving developer infrastructure Technical product management for developer infrastructure, including customer discovery, product requirements documents, release sign-off, and cross-team prioritization. Working knowledge of native package distribution, including Python wheels, ABI and architecture constraints, Linux distros, Conda, Nix dependency metadata, and package redistribution. Ability to reason across CUDA Toolkit, driver, library, and framework release cycles and make tradeoffs involving compatibility, package size, signing limits, QA coverage, cost, and launch readiness. Experience turning ambiguous partner requests into testable outcomes, including performance parity, platform coverage, and package availability. Ways to stand out from the crowd: Lead packaging work upstream with open-source maintainers and framework partners, including Python packaging proposals and hardware-aware wheel selection. Build repeatable ways to measure adoption and readiness, such as component onboarding dashboards, package download analysis, and reference-workload performance tracking. Handle ecosystem work that spans engineering and business decisions, including foundation sponsorship, CI capacity, licensing, and developer communication. If you thrive with solving problems and are passionate about distributing software, we'd love to hear from you! Join us to craft the future of GPU programming. With highly competitive salaries, a comprehensive benefits package, and an excellent engineering work culture, NVIDIA is widely considered to be one of the industry's most desirable employers. Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are: 157,500 USD \u00e2\u0080\u0093 312,000 USD for Level 4; and 195,000 USD \u00e2\u0080\u0093 377,000 USD for Level 5. You will also be eligible for equity and benefits . Applications for this job will be accepted at least until December 19, 2026. This posting is for an existing vacancy.\u00c2 NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity "
+  },
+  {
+   "id": "remoteok:1139480",
+   "source": "remoteok",
+   "publisher": "remoteok",
+   "title": "Head of Product and Technology Finance",
+   "company": "Zoom",
+   "location": "US Only (Remote)",
+   "remote": true,
+   "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-and-technology-finance-zoom-1139480",
+   "posted": "2026-12-23T20:00:21+00:00",
+   "salary": "",
+   "description": "What You Can Expect As Head of Product & Technology Finance, you will shape how Zoom invests more than $1B each year across product, engineering, security, DevOps and infrastructure. Day to day, you will partner with senior Product and Technology leaders on strategic plans, budgets, forecasts and analysis, and lead the Finance team that supports them. This role reports to the Corporate and Technology Divisional CFO. Candidates without 15+ years of experience in FP&A, corporate strategy, management consulting or business operations, including 5+ years supporting a product or engineering organization, will not be a fit for this role. You will have room to keep learning, work across teams and turn complex numbers into clear decisions. About the Team The Finance team supports Product, Engineering, Security and DevOps, the groups that build and run Zoom\u00e2\u0080\u0099s platform. Together, they turn spend and investment data into insight that guides where Zoom invests. Their work helps leaders make confident decisions that support Zoom\u00e2\u0080\u0099s growth and its customers. Responsibilities Lead and develop the Finance team that supports Product, Engineering, Security and DevOps Partner with senior Product and Technology leaders as their trusted finance advisor while they build and execute strategy and business plans Own planning for R&D and technology spend, including headcount, opex, capex, and cloud, data center and AI infrastructure capacity Collaborate with DevOps and Sourcing on vendor and contract decisions, including renewals, multi-year commitments and build-versus-buy tradeoffs Build cost attribution and unit economics by product, including COGS, gross margin and R&D as a percent of revenue Prepare Board and Executive Management presentations with your business partners Structure and evaluate business problems, design and implement actionable recommendations, and define and monitor KPIs Improve planning processes, drive automation and streamline deliverables What We\u00e2\u0080\u0099re Looking For 15+ years of experience in FP&A, corporate strategy, management consulting or business operations, including 5+ years supporting a product or engineering organization; enterprise software and B2B or subscription finance preferred Experience with cloud or infrastructure cost management, FinOps or COGS modeling preferred Bachelor\u00e2\u0080\u0099s degree in Finance, Accounting or Economics with strong knowledge of accounting principles, including software development cost capitalization; MBA preferred Proven track record of recruiting, building and leading high performing teams, with the integrity and forethought to act transparently and consistently Ability to work cross-functionally, influence at all levels and partner with executive management using strong business and financial acumen Strong project management skills and the ability to multitask effectively in a fast-paced, quickly changing environment Excellent communication skills, with the ability to distill complex issues to the points that matter, and experience with systems such as Anaplan, Oracle, Snowflake, or other BI tools Salary Range or On Target Earnings: $184,300.00 - $403,200.00 In addition to the base salary and/or OTE listed Zoom has a Total Direct Compensation philosophy that takes into consideration; base salary, bonus and equity value. Note: Starting pay will be based on a number of factors and commensurate with qualifications & experience. We also have a location based compensation structure; \u00c2 there may be a different range for candidates in this and other locations At Zoom, we offer a window of at least 5 days for you to apply because we believe in giving you every opportunity. Below is the potential closing date, just in case you want to mark it on your calendar. We look forward to receiving your application! Anticipated Position Close Date: 01/11/27 Ways of Working Our structured hybrid approach is centered around our offices and remote work environments. The work style of each role, Hybrid, Remote, or"
+  },
+  {
+   "id": "jsearch:MHFaZjhCam9ndlAxQVl3U0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXV1E0YTNsTmJIVmtjVlJDUlV0cWFGOUxlbXBxTTNGQ1ltSlpWRVJMYzB0SVptZ3RPVlF4Wm1aSU4xWTNaVlpZZFY5a1R5MVJWSE5HUVhKbmIzSXdVams1V1ZCVE0yWXlSa2s0VkZwRFNWRlpjbk5RZUU1M2RraFdaMEpvU1Vzd2IxRnhVV1EyVFVsSlFXSktielZOWkRZMGN5MUxaMWRDWm1oU2VtMWFOa3hSUkZwc1NuUVNGa3RXYzNWaE9FZFBVRXBoY2pWT2IxQXpPVE5zVjBFYUlrRklUakJGTjBac1dpMVNOMFZyU0hvelRqWTVMVmh3ZURGNGNYWm1UbTVuVTNjOmMzZWRkMzcz",
+   "source": "jsearch",
+   "publisher": "Scotiabank",
+   "title": "Senior AI Security Product Manager",
+   "company": "Scotiabank",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://jobs.scotiabank.com/job/Toronto-Senior-AI-Security-Product-Manager-ON/609256317/",
+   "posted": "2026-12-23T00:00:00+00:00",
+   "salary": "",
+   "description": "Requisition ID: 283112 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. The Team: The Enterprise Security Services team is a dynamic group of AI and cloud security professionals driving innovation and resilience across the organization\u2019s AI and cloud environments. Embedded within the Cloud & Platform Engineering (CAP) Program, the team plays a pivotal role in the Cloud Native Application Protection Platform (CNAPP) strategy, with a strong focus on Cloud Workload Protection Platform (CWPP), AI and Kubernetes Security Posture Management (KSPM). We work at the intersection of security, engineering, and compliance, collaborating closely with platform teams, architects, and risk stakeholders to define and enforce scalable, policy-driven controls. Our mission is to empower secure AI and cloud adoption through automation, transparency, and continuous improvement\u2014ensuring that security is not a blocker, but a built-in enabler of innovation. The Role: We are seeking a multiple Security Product Managers to join our Enterprise Security Services team; the role will focus on AI security (it does not require subject matter expertise on the topic as the role will work with engineers/architects). The ideal candidate has strong stakeholder engagement skills, to understand and consolidate organizational security requirements; govern and guide the delivery of next generation security products through large-scale transformation; develop and maintain a shared product framework including strategy, roadmap, budgeting, and processes in collaboration with engineers, architects, operations and control function teams. We\u2019re looking for a Product Manager to support our CNAPP portfolio, focusing on CWPP and KSPM capabilities. You\u2019ll help drive strategic execution, translate product goals into actionable roadmaps, manage backlogs, and collaborate with cross-functional teams to deliver security solutions that safeguard the Bank\u2019s digital infrastructure. Is this role right for you? In this role, you will: \u2022 Understand and define the objectives and scope of the product, clearly outline the problems and risks it solves. \u2022 Define the product strategy, including vendor selection, contract negotiation, define MVP and rollout plan \u2022 Build and maintain product vision roadmaps and facilitate communication on roadmap progress with stakeholders and clients \u2022 Manage and prioritize with a risk-based approach on the product backlog, new features, and enhancements \u2022 Facilitate forums and prepare the team for constructive collaboration sessions with cross-functional teams, technology and business channels, and control functions \u2022 Develop business cases based on the roadmap and priority, align with Technology, PMO, and Finance teams on the funding required, cost and benefit analysis, and cost allocation model \u2022 Define and report on overall product status, metrics, key achievements, next steps and risks with a data-driven approach \u2022 Drive collaboration between senior execs, platforms, product managers, IT owners, security and technology experts etc. \u2022 Work with CIO teams, platform teams, and SMEs to define timelines, migration strategy, funding estimates, strategic and tactical recommendations and spearhead socialization and buy-ins from stakeholders. Do you have the skills that will enable you to succeed in this role? We'd love to work with you if you have: \u2022 Minimum of a bachelor\u2019s degree (or equivalent) required \u2022 7+ years\u2019 experience in a Product Management (or equivalent) capacity required \u2022 5+ years\u2019 experience in Information Security or Information Technology \u2022 3+ years\u2019 experience in working with Regulatory, Compliance, Risk and Audit functions \u2022 Experience with cloud or application security platforms and tooling \u2022 Foundational understanding of cryptography, application architecture, solution architecture, infrastructure architecture \u2022 Excellent interpersonal and communication skills \u2022 Strong planning and organiza"
+  },
+  {
+   "id": "jsearch:OVhKUUx0YmZGdklQS2pDS0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXV2xDY1ZFM1R6TkVhVEUwT0ZkMWJtRjZkM1Z1Ym1WSFVtUk9TSEpqVDBNNE9UbHdkelp6VW5RNE5reEVRa0UwYTJKc2RIRkNkVEZtV0hZMVowUkxjRXMwU0RGU2J6TkpkM2hMYzNCMVR6QlNOM2hIZEcxWWJIQnJMVnBYZVVkclpEVTVUSE50Y1d4MlVGTnJSWE5WTUVNelkzTnhVbWRWT1UxSmFqTk1jWEZ6VFVsQ2MwNFNGa3N4YzNWaE9XcGtRM1pEZUhKMVJWQm9XVGROVVVFYUlrRklUakJGTjBjeGVWTlJURjlGYkRFMlVqSnFRVTQ1UVRoaFN6aGxkMWhWTTJjOmFiZDk2NWZi",
+   "source": "jsearch",
+   "publisher": "ClickaJobs",
+   "title": "Staff Product Manager, Core Experiences - $174,100 - $261,300 A Year",
+   "company": "Clio",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://ca.clickajobs.com/jobs/staff-product-manager-core-experiences-174-100-261-300-a-year?id=130000032",
+   "posted": "2026-12-23T00:00:00+00:00",
+   "salary": "",
+   "description": "Develop and execute product strategy for Clio's core experiences, managing the full product lifecycle from discovery to iteration, and collaborating with cross-functional teams to deliver cohesive user experiences."
+  },
+  {
+   "id": "jsearch:dzlSZjR4RFkzTU5wVkZidkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZbFJ1VTFFeVVuVldUbXQxYW01dk9UVlNiemxEYW5kbVkyZENRM0ZWTVZSbmFEZEhZMGxZVTBSNFZGVlFZMnhHV1hKbFdGZFBjalpDUjI0emFsb3habGMzVVRKTVlUazJjRjlmU1hGc1YxaEhTVE5MWTJ3eVZVdHVaa0Z3Y1dsRFgybG1NVGRUYjBSalEyMDVjbGd5YkhsRVExSkxTR3BIZUZGSVZGbHFRbUpvWVZBNFIwRVNGa3N4YzNWaE9XcGtRM1pEZUhKMVJWQm9XVGROVVVFYUlrRklUakJGTjBoTE1IVndVRUZHU3pkUmFFaGpiRWRJT1RSaE5raEhVMWhsUmtFOmQ2YzUxZThi",
+   "source": "jsearch",
+   "publisher": "Jobrapido.com",
+   "title": "Deposit Account Control Agreement (DACA) Product Manager, AVP",
+   "company": "Citigroup",
+   "location": "Toronto, ON, Canada",
+   "remote": false,
+   "url": "https://ca.jobrapido.com/jobpreview/8139530735770927104",
+   "posted": "2026-12-23T00:00:00+00:00",
+   "salary": "",
+   "description": "The Deposit Account Control Agreement (DACA) Product Manager, AVP, is an intermediate level position responsible for the development of product plans, strategies and tactics in coordination with the Product Management team. The Product Manager owns the end-to-end DACA client onboarding journey, from initial deal review to final agreement execution. As the DACA subject matter expert, the Product Manager guides and trains the Sales team, ensures setups are correctly configured in the relevant systems, and executes risk management controls consistently. The role coordinates with Legal and Risk to review and approve agreements, particularly complex or non-standard deals. Responsibilities: Assist in developing strategic product roadmaps and enhancements. Analyze competitive landscapes and surveys to identify trends, threats and opportunities. Participate in day-to-day product management, including delivery, client experience and communication. Help prioritize, negotiate and remove obstacles. Own DACA onboarding from deal review to agreement execution, with correct system configuration and consistent risk controls. Coordinate with Legal and Risk on agreement review and approval, particularly for complex or non-standard deals. Act as DACA subject matter expert, training and guiding the Sales team, and coach new team members. Implement team procedures and manage client problem resolution. Assess risk appropriately in business decisions, safeguarding Citigroup, its clients and assets. Comply with laws, regulations and Policy, apply sound ethical judgment, and escalate control issues transparently. Qualifications: 5-8 years of experience in product management and knowledge of marketing, credit, acquisitions, product development, and/or analytics Ability to work unsupervised and adjust priorities quickly as circumstances dictate Ability to work under pressure and manage deadlines or unexpected changes in expectations or requirements Consistently demonstrates clear and concise written and verbal communication Demonstrated analytical skills Demonstrated problem-solving and decision-making skills Education: Bachelor's/University degree or equivalent experience Job Family Group: Product Management and Development Job Family:Product Management Time Type:Full time Primary Location Full Time Salary Range:$88,240.00 - $132,360.00 Most Relevant Skills Please see the requirements listed above. Other Relevant Skills For complementary skills, please see above and/or contact the recruiter. Automated Processing and AI We use automated processing, including artificial intelligence, for our legitimate business interests (or our reasonable and appropriate business purposes) to identify and align the candidate's skills and abilities with a specific job opening. Additionally, if you so choose, or consent, we can match your skills and abilities to other suitable roles at Citi. Importantly, all our hiring processes and decisions, including determining your suitability for a role, are conducted, checked, and decided by individuals. Our automated processing and AI do not involve relying on automatic or autonomous decision-making. Please refer to any Jurisdictional Considerations, with specific provisions for your country (where relevant) for further details. This job opening is for an existing job vacancy. Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law. If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review Accessibility at Citi. View Citi\u2019s EEO Policy Statement and the Know Your Rights poster. 261009160"
+  },
+  {
+   "id": "jsearch:SHFXQTRBMjh3cWFEM09Mb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV041VUhSTk0wWXhhR3gxWmxaV2VGVlNiM0JTVVc5ZmJWWmpYM1ZIYUdreVJqQjZRM013Y2s5UU1saEZTRE15ZGxKWFdFazFRVWszYjFsdlZGSk9YM2hWVERJMlQwcEZhRFpvUVVKdGFsaDZNa1phUnpBM04wVkxSbVI0Y2t4VmIwRkZiWG8xYURGdFdXY3pkSGsxV2tNeVRWZ3hRV3RYVjI5eGVUQk9kbU5LTVZacFVqTVNGMUZzYzNWaE56ZENRblJ1VVRWT2IxQXROMHRCYVZFd0dpSkJTRTR3UlRkR1RUYzJjMGRyTW5GTldWaGZOV1ppTjBWTWVsRXhlbE5IVFRoMzphMjU1NTkxYQ",
+   "source": "jsearch",
+   "publisher": "Remote Rocketship",
+   "title": "Senior Product Manager, Airlines Crew Operations",
+   "company": "Corpay",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://www.remoterocketship.com/us/company/corpay-2/jobs/senior-product-manager-airlines-crew-operations-united-states-remote/",
+   "posted": "2026-12-23T00:00:00+00:00",
+   "salary": "",
+   "description": "Job Description: \u2022 Product management responsibilities for Airlines Crew Ops are indicated by the role title, but the posting provides no detailed duties \u2022 Corpay provides specialized payment solutions for fuel, general payables, toll, and lodging expenses \u2022 Corpay serves businesses and users in over 80 countries Requirements: \u2022 Successful completion of pre-employment screening may be required, including employment references, identity verification, criminal record checks, financial or sanctions screening, and other background checks relevant to the role and permitted by local law \u2022 Qualifications, skills, and experience are considered in compensation decisions Benefits: \u2022 Equal employment opportunities \u2022 Reasonable accommodation during the application or interview process \u2022 Additional compensation elements such as bonuses, incentives, benefits, or variable pay may apply where applicable"
+  },
+  {
+   "id": "jsearch:a0g2STI0clpOWDBjMWpINEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbVIzUkZBNE1USmFOelJoTkRob01FeHJlbWN4UkhVd2FrSmZiMWd6Y3kxTVdHOXdRMFU1VmxOUmIwUjJVbWhtTkcxaVNsRjVSbmxoUlRSemRWaGZkMWwxYzJGaE0wOU9kbEJ0VVdoclMxaHJhR0k0YjFaM1MzUlBWMDV3Ym1GUlZIWXhZMk5xT0hOeWFscHRZblZTTTNaNmRYQkJZVmRxVkdaUlJXSmlkazloYUhsTGNEY1NGMUZzYzNWaE56ZENRblJ1VVRWT2IxQXROMHRCYVZFd0dpSkJTRTR3UlRkSE5rcGhlbGN3WlVOcWFtOXZXVTFyWTJVMWRYUmZVVmxYWTFkQjo3ZWEyN2U0OQ",
+   "source": "jsearch",
+   "publisher": "Trabajo.org",
+   "title": "Sr. Product Manager, Strategic Growth \u2013 Data Capture Technologies",
+   "company": "Cardinal Health, Inc.",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://us.trabajo.org/job-2283-e6d95669e34c418ca377755f5a26dfd3",
+   "posted": "2026-12-22T00:00:00+00:00",
+   "salary": "",
+   "description": "Country-wide Remote US-Nationwide-FIELD Full time 20190557 Cardinal Health\u2122 WaveMark\u2122 Solutions, is a market leader in healthcare inventory automation and analytics providing a scalable, enterprise-level, cloud-based platform that integrates with clinical and financial systems. For more than 20 years, WaveMark\u2122 has helped health systems automate and simplify clinical and supply chain workflows, enabling clinicians to spend less time managing supplies and more time focused on patient care. Job Summary The Data Capture Technologies & Partnerships Senior Product Manager executes against the product portfolio strategy for technology partnerships and owns the data capture technology roadmap and outcomes for assigned data capture capabilities that expand or accelerate the product portfolio. The role defines partnership program criteria, evaluates potential partners and technologies, shapes joint value propositions and product integration approaches, and leads cross-functional execution from discovery and due diligence through pilot, launch, performance management, expansion, transition, or exit. This individual contributor leads through influence and has no direct reports. The role works in close partnership with Engineering, Architecture, Engineering Product Operations, Legal, Procurement, Information Security, Quality, Regulatory, Finance, Marketing, Customer Success, Sales, Operations, Data & Analytics, and external partners. Marketing leads VOC orchestration, launch activities, and launch metrics; Customer Success owns SBRs and collaborates with Product Management to translate customer health and value insights into product decisions. Responsibilities Partnership Strategy and Program Design \u2022 Execute against the product portfolio strategy by defining partnership programs, target capabilities, value propositions, and desired outcomes. \u2022 Own the partnership program framework, including selection criteria, intake, screening, prioritization, stage gates, and decision-record practices. \u2022 Maintain the technology partner landscape and opportunity pipeline; recommend engagement models with accountable business functions. Partner Evaluation and Due Diligence \u2022 Lead evidence-based evaluation of prospective partners for customer value, product maturity, technical and operational fit, scalability, security, privacy, quality, regulatory compliance, and financial viability. \u2022 Coordinate cross-functional due diligence and develop partner, build, buy, or defer recommendations that identify expected value, investment, timing, risks, and mitigation actions before commitments. \u2022 Define product scope, responsibilities, acceptance criteria, service expectations, data rights, and roadmap commitments for commercial agreements; Legal and Procurement retain authority for contract terms and supplier governance. Data Capture Product Roadmap \u2022 Own, prioritize, and maintain the data capture technology roadmap for assigned capabilities, aligned to the product portfolio strategy, customer workflows, and measurable product outcomes. \u2022 Translate customer and operational needs into product requirements, workflows, user stories, acceptance criteria, and integration requirements. \u2022 Align Engineering, Architecture, Core Product Management, and Platform Product Management on technical approaches, cross-product and partner dependencies, and roadmap trade-offs. Pilot, Integration, and Launch Execution \u2022 Lead proof-of-concept, prototype, alpha, beta, integration, validation, and usability activities with internal teams, customers, and partners. \u2022 Define pilot hypotheses, entry and exit criteria, success measures, evidence collection, and issue management; recommend scale, iteration, pause, or termination based on results. \u2022 Coordinate cross-functional product readiness and adoption planning with delivery teams, Customer Success, and Sales; provide product input to Marketing-led positioning, launch, enablement, and launch measurement. Partnership Governance and Lifecycl"
+  },
+  {
+   "id": "jsearch:dk50UjlaUzBnMk9YRTdkb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWGx2VVRkeWJtTk9TbVZVWWpRMlkxcHNORTlaZUhKTFQxSm5NbUkwYjBaMFVHTmFhVUUyYlhWSFV6ZFFVR1pUWTFobE1XVTFTekpPTkZsYU5FSnhhVkZSVGtzemIwSjBNMGxGVjFKUFQzQmtSRGd4T0hacGJXNHRiWE5DYUhKSVIwZHNibVZLWnpkU1QxOWtNSE5MTlV0bFgwdHNWRE5GY1ZoeFNHbzVUVUZ2YzJwVFNXOFNGMUZzYzNWaE56ZENRblJ1VVRWT2IxQXROMHRCYVZFd0dpSkJTRTR3UlRkR1VIRk5NeTFITXkxdlRDMXNaakpVWTE5MWEzbHlWbVZEY0V4Mzo0MTBhZGEyNw",
+   "source": "jsearch",
+   "publisher": "Jobs",
+   "title": "Senior Group Product Manager",
+   "company": "Harvey",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/harvey/98fe98e0-3a60-4ae7-85b6-bb0f97f726ec",
+   "posted": "2026-12-22T00:00:00+00:00",
+   "salary": "240K\u2013325K a year",
+   "description": "Why Harvey At Harvey, we\u2019re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we\u2019re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We\u2019re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth \u2014 personal, professional, and financial \u2014 is unmatched. Our team moves fast, takes ownership, and is deeply committed to the mission \u2014 operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you. At Harvey, the future of professional services is being written today \u2014 and we\u2019re just getting started. Role Overview We\u2019re looking for a Senior Group Product Manager to own one of the most foundational parts of our platform. You'll set the vision for this area, lead a small team of product managers, and partner closely with engineering, research and design. You\u2019ll be trusted to make fast, high-quality decisions, ship impactful features, work on the cutting edge of applied AI, and grow a team that embodies engineering excellence. We move with urgency, bias toward simplicity, and expect our leaders to be hands-on when needed. If you\u2019re energized by ownership, decisive execution, and solving real user problems, we'd love to hear from you. This role is based in San Francisco, CA. We use an in-person work model (3 days a week) and offer relocation assistance to new employees. What You'll Do \u2022 Own the product vision, strategy, and roadmap. \u2022 Lead, mentor and grow a small team of product managers, setting a high bar for product thinking and execution. \u2022 Partner deeply with engineering and research on system design, retrieval quality, and scale, making clear tradeoffs between speed, accuracy, and cost. \u2022 Work with customers, go-to-market and product teams across Harvey to turn customer needs into platform capabilities. \u2022 Define success metrics for quality, reliability and adoption, and use them to guide what the team builds next. What You Have \u2022 10+ years of product management experience, including leading complex platforms or data products. \u2022 3+ years of people management experience, leading product managers. \u2022 Ability to partner with engineers on technical architecture, with enough depth to challenge assumptions, propose solutions, and influence design. \u2022 A track record of shipping products at scale with high bars for quality, security and reliability. \u2022 Excellent communication and judgment, with comfort in ambiguity and a fast-moving environment. Compensation $240,000 - $325,000 USD Applications are accepted on a rolling basis. Depending on your location, an Applicant Privacy Notice may apply to you. You can find all of our Applicant Privacy Notices here. #LI-AD5 We are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output. Harvey is an equal opportunity employer and does not discriminate on the basis of race, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law. We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made by emaili"
+  },
+  {
+   "id": "jsearch:c2NyUFhlZF9iMkxHUHdxNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFptY2t4dFQzTjVkRXBGZDFKMFlYQlNUVFY2V1ZBeFYxSjJkWE15VGpWMlltMVBjbWhXTm1oSFNWTlVPSEJuZDBaeFZVdHRRbGxuVjA1TVoxVlVkbXRGU21oak1qSkphRWx3VDJOMU9FTmtkRlowYmtSVWJrVllSMk5SYWtacU5VTnVhM1ZVWDI5TFVFNWhXRXM0VEY5Zk5tbG1iVkJ6Y0MwNFZHdHJXbXhpVURsMlZFNFNGMUZzYzNWaE56ZENRblJ1VVRWT2IxQXROMHRCYVZFd0dpSkJTRTR3UlRkSFUxZHJiRzVWZVhrNU5GcHlkR0ZCVFhwdFZYVTFkRkJXZEVsMzphMjc4MTNlMw",
+   "source": "jsearch",
+   "publisher": "JobLeads",
+   "title": "Senior Product Manager, Data Platform - Implementation",
+   "company": "R1 RCM, Inc.",
+   "location": "Anywhere (Remote)",
+   "remote": true,
+   "url": "https://www.jobleads.com/us/job/senior-product-manager-data-platform-implementation--detroit--e9ef0036af59ed67ea23382fd802c4747",
+   "posted": "2026-12-22T00:00:00+00:00",
+   "salary": "79K\u2013195K a year",
+   "description": "Remote, USA R37 Full time R260000008631 At R1, we're transforming how healthcare works by combining nearly two decades of revenue cycle expertise with advanced technology, including analytics, AI, intelligent automation and workflow orchestration. We pair that technology with the irreplaceable expertise of our people to help hospitals, health systems and medical groups improve financial performance, simplify administrative complexity and create better experiences for patients and providers. All Together Better defines our culture and the way we work. We're a diverse, global team united by a shared mission to make healthcare work better for all. Across technology, operations and support functions, our people bring deep expertise, empathy and ingenuity to the work we do. Here, collaboration fuels progress, adaptability sparks innovation and every voice can help shape what's next for R1 and the future of healthcare. As our Senior Product Manager, Data Platform Implementation, you will own the product strategy and roadmap for implementation and adoption capabilities that enable R1's products and AI solutions to access reliable, standardized healthcare data. Working within R37, R1's AI innovation engine, you will help build the data foundation for an AI-native healthcare revenue operating system. You will partner with product, engineering, and implementation teams to simplify how shared data products are adopted, reduce deployment complexity, and accelerate the delivery of revenue cycle products and AI-powered solutions. Every day you will translate implementation challenges into scalable platform capabilities, coordinate cross-functional dependencies, and establish consistent standards for data access, onboarding, and deployment readiness. To thrive in this role, you must combine technical product management expertise, advanced SQL skills, healthcare revenue cycle knowledge, and strong cross-functional leadership with the ability to turn complex implementation needs into repeatable solutions that improve speed, quality, and adoption. Here's what you will experience working as a Senior Product Manager, Data Platform Implementation: \u2022 Own the product strategy and roadmap for Data Platform implementation and adoption capabilities, partnering with product, engineering, and delivery teams to prioritize requirements, manage dependencies, and distinguish reusable platform improvements from customer-specific implementation needs. \u2022 Own data contract coordination, onboarding standards, and implementation readiness frameworks, ensuring consistent data quality, access, governance, and compliance with healthcare privacy requirements, including HIPAA, business associate agreements, and applicable data-use restrictions. \u2022 Lead the coordination of platform adoption across revenue cycle products and AI solutions, translating consumer requirements into actionable platform enhancements and supporting integration through shared SQL and API access patterns, including R1's Common Access Data Model (CADM). \u2022 Partner with implementation leaders and internal tools teams to identify recurring deployment challenges, define requirements for self-service capabilities and workflow automation, and develop reusable playbooks, validation processes, dashboards, and readiness standards that improve implementation efficiency. \u2022 Define and track adoption and implementation metrics, including time to production, deployment predictability, data quality, rework, and consumer satisfaction, using measurable outcomes to prioritize platform investments, strengthen change management, and continuously improve the implementation experience. Required Skills: \u2022 Bachelor's degree in computer science, business, health information management, or a related field, with 5+ years of relevant experience or an equivalent combination of education and experience. \u2022 5+ years of experience in product management, technical program management, or solutions engineering, including 3+ years work"
+  }
+ ]
+}
